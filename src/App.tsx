@@ -11,6 +11,7 @@ import Resources from './pages/Resources'
 import Research from './pages/Research'
 import About from './pages/About'
 import NotFound from './pages/NotFound'
+import Compare from './pages/Compare'
 import CommunityHome from './community/CommunityHome'
 import DiscussionNew from './community/DiscussionNew'
 import DiscussionView from './community/DiscussionView'
@@ -31,6 +32,7 @@ export default function App() {
         <Route path="case/:id" element={<CaseDetail />} />
         <Route path="tracker" element={<Tracker />} />
         <Route path="tracker/:caseId" element={<Tracker />} />
+        <Route path="compare/:caseId" element={<Compare />} />
         <Route path="analysis" element={<Analysis />} />
         <Route path="analysis/:id" element={<Report />} />
         <Route path="provision/:id" element={<ProvisionPage />} />

@@ -40,7 +40,7 @@ function doPost(e) {
       case 'extract_text': {
         var id = String(req.driveFileId || '');
         if (!/^[A-Za-z0-9_-]{10,120}$/.test(id)) return json_({ ok: false, error: 'bad_file_id' });
-        var x = extractText_(id);
+        var x = extractText_(id, req.returnText === true);
         upsertDocument_({ drive_file_id: id, text_extraction_status: x.status, extracted_text_file_id: x.extractedTextFileId || null });
         recordJob_('extract-text', x.ok ? 'done' : 'failed', { error: x.ok ? null : x.error });
         return json_(x);

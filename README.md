@@ -87,4 +87,4 @@ Deployment status: the repository has **not** been created or pushed from this w
 - supabase/functions: verify-turnstile, ai-chat (DeepSeek), drive-request, drive-sync. npm run test:functions (set DEEPSEEK_API_KEY for the live checks).
 - apps-script: Drive folder tree, hash-based duplicate detection, OCR, sync to Supabase.
 - No secrets are committed. Public build values go in GitHub repository variables; see .env.example.
-- The GitHub repository has not been created and nothing has been pushed.
+- Hosted on GitHub Pages: https://sandeepjain2000.github.io/nyayalens/ (deployed by the workflow in .github/workflows/deploy.yml).

@@ -35,7 +35,7 @@ def run(browser, label, viewport):
     routes = ["/", "/search", "/tracker", "/tracker/attorney-general-v-satish", "/analysis", "/analysis/eval-attorney-general-v-satish",
               "/analysis/eval-dashrath-rupsingh-rathod", "/resources", "/research", "/about", "/case/attorney-general-v-satish",
               "/case/mumbai-train-blasts-2006", "/provision/pocso-7", "/provision/crpc-273",
-              "/ask", "/community", "/community/new", "/community/guidelines", "/account", "/notifications", "/moderation", "/admin/cases", "/admin/storage", "/community/d/00000000-0000-0000-0000-000000000000"]
+              "/compare/attorney-general-v-satish", "/ask", "/community", "/community/new", "/community/guidelines", "/account", "/notifications", "/moderation", "/admin/cases", "/admin/storage", "/community/d/00000000-0000-0000-0000-000000000000"]
     for r in routes:
         go(r)
         check(f"[{label}] route {r} renders heading", pg.locator("h1").count() >= 1)
@@ -116,6 +116,10 @@ def run(browser, label, viewport):
     check(f"[{label}] case page has a Discussion section with a not-configured note", pg.locator("#discussion").count() == 1 and "not switched on" in pg.locator("#discussion").inner_text())
     go("/analysis/eval-attorney-general-v-satish")
     check(f"[{label}] report links each observation to a discussion", pg.locator("a:has-text('Discuss this observation')").count() >= 5)
+    go("/compare/attorney-general-v-satish")
+    check(f"[{label}] compare page shows two or more courts and the AI question", pg.locator("article").count() >= 2 and "What exactly changed" in pg.inner_text("main"))
+    go("/case/attorney-general-v-satish")
+    check(f"[{label}] judgment cards show an examination level", "examined" in pg.inner_text("main") or "subsequent judgment" in pg.inner_text("main"))
     go("/")
     check(f"[{label}] header shows sign-in not configured (no fake login button)", pg.get_by_role("button", name="Continue with Google").count() == 0)
     # ---- timeline interactivity ----

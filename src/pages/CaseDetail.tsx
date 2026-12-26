@@ -4,7 +4,7 @@ import { useEffect } from 'react'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
 import { useRegion } from '../lib/RegionContext'
 import { useCourtMap } from '../lib/useCourts'
-import { formatDate, formatLooseDate } from '../lib/format'
+import { examinationLevel, formatDate, formatLooseDate } from '../lib/format'
 import { appealPath } from '../components/CaseCard'
 import { JudgmentDiscussions } from '../community/JudgmentDiscussions'
 import { Timeline } from '../components/Timeline'
@@ -40,6 +40,7 @@ export default function CaseDetail() {
           <p className="mono mt-3 text-muted">{c.caseNumber}</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link to={`/tracker/${c.id}`} className="btn">Open case tracker</Link>
+            {new Set((judgments ?? []).map((j) => j.courtId)).size >= 2 && <Link to={`/compare/${c.id}`} className="btn btn-ghost">Compare the courts' reasoning</Link>}
             {evaluation
               ? <Link to={`/analysis/${evaluation.id}`} className="btn btn-gold">Read the AI evaluation report</Link>
               : <span className="chip self-center">AI evaluation not yet prepared for this case</span>}
@@ -96,6 +97,7 @@ export default function CaseDetail() {
                     <span className="mono text-[0.8rem] text-muted">{formatDate(j.date, j.datePrecision)}</span>
                     {j.citation && <span className="chip">{j.citation}</span>}
                   </div>
+                  <p className={`mt-2 inline-block rounded-sm border bg-white px-2 py-0.5 text-xs font-semibold ${examinationLevel(j).tone === 'ok' ? 'border-ok/50 text-ok' : examinationLevel(j).tone === 'warn' ? 'border-warn/50 text-warn' : 'border-rule text-muted'}`}>{examinationLevel(j).label}</p>
                   <h3 className="mt-2 text-lg font-medium text-navy-900">{j.title}</h3>
                   <p className="mono text-[0.8rem] text-muted">{j.caseNumber}</p>
                   <p className="mt-2 text-sm"><strong>Outcome.</strong> {j.outcome}</p>

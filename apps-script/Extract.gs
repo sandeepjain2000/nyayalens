@@ -7,7 +7,7 @@
  * The extracted text is saved to Extracted-Text and its file id returned for the catalogue.
  */
 
-function extractText_(driveFileId) {
+function extractText_(driveFileId, returnText) {
   var file = DriveApp.getFileById(driveFileId);
   var mime = file.getMimeType();
   var text = '';
@@ -30,5 +30,6 @@ function extractText_(driveFileId) {
 
   var out = DriveApp.getFolderById(folderId_('Extracted-Text')).createFile(safeName_(file.getName()).replace(/\.[a-z0-9]+$/i, '') + '.txt', text, MimeType.PLAIN_TEXT);
   Drive.Files.update({ appProperties: { sourceFileId: driveFileId, kind: 'extracted-text' } }, out.getId());
-  return { ok: true, status: 'done', extractedTextFileId: out.getId(), characters: text.length };
+  // returnText lets the site pass the extracted text straight to the AI analysis (capped; the AI function applies its own cap too).
+  return { ok: true, status: 'done', extractedTextFileId: out.getId(), characters: text.length, text: returnText ? text.slice(0, 90000) : undefined, truncated: returnText ? text.length > 90000 : undefined };
 }

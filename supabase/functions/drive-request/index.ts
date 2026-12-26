@@ -23,7 +23,7 @@ Deno.serve(handle(async (req) => {
     try { checkFetchUrl(url, env('FETCH_ALLOWLIST')?.split(',').map((s) => s.trim()) ?? DEFAULT_ALLOWLIST) } catch (e) { throw new HttpError(422, 'source_rejected', e instanceof UrlRejected ? e.message : 'Rejected URL') }
     Object.assign(payload, { url, court: body.court, caseNumber: body.caseNumber, caseTitle: body.caseTitle, judgmentDate: body.judgmentDate, documentType: body.documentType, region: body.region })
   }
-  if (action === 'extract_text') payload.driveFileId = body.driveFileId
+  if (action === 'extract_text') { payload.driveFileId = body.driveFileId; payload.returnText = body.returnText === true }
 
   let result: Record<string, unknown>
   try {
@@ -40,7 +40,7 @@ Deno.serve(handle(async (req) => {
       document_type: body.documentType ?? null, source_url: body.url, drive_file_id: f.driveFileId, drive_folder_id: f.driveFolderId, mime_type: f.mimeType, file_size: f.fileSize, content_hash: f.contentHash, provenance: 'official' }
     const { data, error } = await serviceClient().rpc('service_upsert_document', { p: meta })
     if (error) return json(req, { ok: false, error: `Stored in Drive but the catalogue update failed: ${error.message.slice(0, 160)}`, retryable: true })
-    return json(req, { ok: true, document: data, duplicate: (data as { created?: boolean }).created === false })
+    return json(req, { ok: true, document: data, driveFileId: f.driveFileId, duplicate: (data as { created?: boolean }).created === false })
   }
   return json(req, { ok: true, result: { ...result, secret: undefined } })
 }))

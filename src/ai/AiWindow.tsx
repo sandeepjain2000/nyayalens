@@ -28,6 +28,7 @@ function Chat() {
   const { state } = useAuth()
   const { region, info } = useRegion()
   const cases = useAsync(() => repo.listCases(region), [region])
+  const judgments = useAsync(() => repo.listJudgments(), [])
   const [q, setQ] = useState('')
   const [turns, setTurns] = useState<{ q: string; a: string }[]>([])
   const [busy, setBusy] = useState(false)
@@ -37,21 +38,25 @@ function Chat() {
     e.preventDefault(); const question = q.trim(); if (!question) return
     setBusy(true); setErr(null)
     try {
-      const context = (cases.data ?? []).map((c) => ({ id: c.id, title: c.title, decided: c.decisionDate, status: c.status, summary: c.summary.slice(0, 400), acts: c.acts.slice(0, 4) }))
+      const byCase = new Map<string, typeof judgments.data>()
+      ;(judgments.data ?? []).forEach((j) => byCase.set(j.caseId, [...(byCase.get(j.caseId) ?? []), j]))
+      // The assistant sees the structured record the site holds: summary, issues, status, outcome of each judgment and the paragraphs that were actually read. It does not see full judgment text for bundled cases.
+      const context = (cases.data ?? []).map((c) => ({ id: c.id, title: c.title, decided: c.decisionDate, status: c.statusDetail, summary: c.summary, issues: c.issues, acts: c.acts.slice(0, 6), unverified: c.verification.unverified.slice(0, 4),
+        judgments: (byCase.get(c.id) ?? []).map((j) => ({ court: j.courtId, date: j.date, outcome: j.outcome, summary: j.summary.slice(0, 500), paragraphsRead: j.verifiedParagraphs.slice(0, 6).map((p) => ({ para: p.para, note: p.note })) })) }))
       const r = await callFunction<{ answer: string }>('ai-chat', { action: 'chat', question, context })
       setTurns((t) => [...t, { q: question, a: r.answer }]); setQ('')
     } catch (x) { setErr(friendlyError(x)) } finally { setBusy(false) }
   }
   return (
     <div className="space-y-4">
-      <p className="rounded-sm border border-rule bg-paper-2 p-3 text-sm">Ask about the {info.short} cases in the catalogue. The assistant answers only from the catalogue summaries sent with your question. It can be wrong: check every answer against the linked case and the original judgment.</p>
+      <p className="rounded-sm border border-rule bg-paper-2 p-3 text-sm">Ask about the {info.short} cases in the catalogue. The assistant answers only from the structured case records on this site (summaries, issues, outcomes and the paragraphs read), not from the full text of each judgment. It can be wrong: check every answer against the linked case and the original judgment.</p>
       <ul className="space-y-3" aria-live="polite">{turns.map((t, i) => (
         <li key={i} className="card p-4 text-sm"><p className="font-semibold text-navy-900">{t.q}</p><p className="reading mt-2 whitespace-pre-wrap !text-[0.98rem]">{t.a}</p><p className="mt-2 text-xs text-muted">AI-generated, not legal advice.</p></li>))}</ul>
       <form onSubmit={ask} className="space-y-2" aria-label="Ask NyayaLens">
         <label className="label" htmlFor="aq">Your question</label>
         <textarea id="aq" required minLength={3} maxLength={800} rows={3} className="field w-full" value={q} onChange={(e) => setQ(e.target.value)} placeholder="For example: which cases here deal with the right to privacy?" />
         {err && <p role="alert" className="text-sm text-warn">{err}</p>}
-        <button className="btn btn-gold" disabled={busy || cases.loading}>{busy ? 'Thinking…' : 'Ask'}</button>
+        <button className="btn btn-gold" disabled={busy || cases.loading || judgments.loading}>{busy ? 'Thinking…' : 'Ask'}</button>
       </form>
     </div>
   )
@@ -84,6 +89,8 @@ function Admin() {
   const [log, setLog] = useState<string[]>([])
   const [analysis, setAnalysis] = useState<AnalyzeOut | null>(null)
   const [analysisSaved, setAnalysisSaved] = useState(false)
+  const [driveFileId, setDriveFileId] = useState<string | null>(null)
+  const [extracted, setExtracted] = useState<{ text: string; chars: number; truncated: boolean } | null>(null)
   const note = (s: string) => setLog((l) => [...l, s])
   const run = async (label: string, fn: () => Promise<void>) => { setBusy(label); setErr(null); try { await fn() } catch (e) { setErr(friendlyError(e)) } finally { setBusy(null) } }
   const src = { url: url.trim() || undefined, pastedText: pasted.trim() || undefined }
@@ -108,11 +115,20 @@ function Admin() {
   })
   const store = () => run('Storing in Drive', async () => {
     const rec = draft?.record as Record<string, unknown> | undefined
-    const r = await callFunction<{ ok: boolean; error?: string; duplicate?: boolean }>('drive-request', { action: 'store_from_url', url: url.trim(), caseId: savedId, caseTitle: rec?.title, caseNumber: rec?.caseNumber, judgmentDate: rec?.decisionDate, court: ident?.candidates[0]?.court, documentType: 'final-judgment', region })
+    const r = await callFunction<{ ok: boolean; error?: string; duplicate?: boolean; driveFileId?: string }>('drive-request', { action: 'store_from_url', url: url.trim(), caseId: savedId, caseTitle: rec?.title, caseNumber: rec?.caseNumber, judgmentDate: rec?.decisionDate, court: ident?.candidates[0]?.court, documentType: 'final-judgment', region })
+    if (r.ok && r.driveFileId) setDriveFileId(r.driveFileId)
     note(r.ok ? (r.duplicate ? 'Document was already stored in Drive (not duplicated).' : 'Document stored in Drive and recorded in the catalogue.') : `Drive storage failed: ${r.error ?? 'unknown error'}`)
   })
+  const extract = () => run('Extracting text', async () => {
+    if (!driveFileId) throw new Error('Store the source document in Drive first.')
+    const r = await callFunction<{ ok: boolean; error?: string; result?: { status?: string; text?: string; characters?: number; truncated?: boolean } }>('drive-request', { action: 'extract_text', driveFileId, returnText: true })
+    const x = r.result
+    if (!r.ok || !x?.text) { note(`Text extraction did not produce usable text (${r.error ?? x?.status ?? 'unknown'}). Paste the judgment text instead; scanned or very large PDFs may need a different OCR tool.`); return }
+    setExtracted({ text: x.text, chars: x.characters ?? x.text.length, truncated: !!x.truncated })
+    note(`Extracted ${x.characters ?? x.text.length} characters of text from the stored document${x.truncated ? ' (the first 90,000 are used for analysis)' : ''}.`)
+  })
   const analyze = () => run('Analysing', async () => {
-    const r = await callFunction<AnalyzeOut>('ai-chat', { action: 'analyze', label: draft?.record.title, region, ...src })
+    const r = await callFunction<AnalyzeOut>('ai-chat', { action: 'analyze', label: draft?.record.title, region, ...(extracted ? { text: extracted.text } : src) })
     setAnalysis(r); note(`Analysis returned ${r.observations.length} observations (${r.dropped} dropped, ${r.quotesRemoved} unsupported quotes removed).`)
   })
   const saveAnalysis = () => run('Saving analysis', async () => {
@@ -121,7 +137,7 @@ function Admin() {
     if (error) throw new Error(error.message)
     setAnalysisSaved(true); note('Analysis saved as a DRAFT. Publish it from the Case library after reading it.')
   })
-  const reset = () => { setStep('input'); setIdent(null); setDraft(null); setJson(''); setSavedId(null); setLog([]); setAnalysis(null); setAnalysisSaved(false); setErr(null) }
+  const reset = () => { setStep('input'); setIdent(null); setDraft(null); setJson(''); setSavedId(null); setLog([]); setAnalysis(null); setAnalysisSaved(false); setErr(null); setDriveFileId(null); setExtracted(null) }
 
   return (
     <div className="space-y-5">
@@ -177,7 +193,8 @@ function Admin() {
           <p className="text-sm">Saved case <span className="mono">{savedId}</span>. <Link className="font-semibold text-navy-700 underline" to="/admin/cases">Open the Case library</Link> to publish, link related cases or archive.</p>
           <div className="flex flex-wrap gap-2">
             {url.trim() && <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void store()}>Store source document in Drive</button>}
-            {(url.trim() || pasted.trim()) && <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void analyze()}>Run AI analysis</button>}
+            {driveFileId && !extracted && <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void extract()}>Extract text from the stored document</button>}
+            {(extracted || url.trim() || pasted.trim()) && <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void analyze()}>{extracted ? 'Run AI analysis on the extracted text' : 'Run AI analysis'}</button>}
             <button type="button" className="btn btn-ghost" onClick={reset}>Add another case</button>
           </div>
           {analysis && (

@@ -44,7 +44,7 @@ Deno.serve(handle(async (req) => {
     if (error) throw new HttpError(429, error.message.includes('rate_limited') ? 'rate_limited' : 'not_allowed', error.message.includes('rate_limited') ? 'You have reached the hourly AI limit. Try again later.' : 'Not allowed')
     const question = typeof body.question === 'string' ? body.question.trim().slice(0, 800) : ''
     if (question.length < 3) throw new HttpError(400, 'bad_request', 'Ask a question')
-    const ctx = JSON.stringify(Array.isArray(body.context) ? body.context.slice(0, 40) : []).slice(0, 40_000)
+    const ctx = JSON.stringify(Array.isArray(body.context) ? body.context.slice(0, 40) : []).slice(0, 60_000)
     const answer = await deepseek({ apiKey: apiKey(), system: CHAT_SYSTEM, user: `CATALOGUE CONTEXT:\n${ctx}\n\nQUESTION: ${question}`, maxTokens: 700, temperature: 0.2 })
     return json(req, { answer, model: 'deepseek-chat' })
   }

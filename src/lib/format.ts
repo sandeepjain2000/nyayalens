@@ -88,3 +88,10 @@ export function versionOn(p: Provision, isoDate: string) {
   const hits = p.versions.filter((v) => (!v.effectiveFrom || v.effectiveFrom <= d) && (!v.effectiveTo || v.effectiveTo >= d))
   return hits[hits.length - 1]
 }
+
+/** How much of a judgment NyayaLens has actually examined. Derived from the record, never assumed: "full judgment examined" is not claimed because no record marks that. */
+export function examinationLevel(j: { verifiedParagraphs: unknown[]; originalUrl: string | null; textNote: string }): { label: string; tone: 'ok' | 'warn' | 'muted' } {
+  if (j.verifiedParagraphs.length > 0) return { label: `Judgment partially examined (${j.verifiedParagraphs.length} paragraphs read)`, tone: 'ok' }
+  if (/supreme court|reproduced|as described|as recorded|subsequent/i.test(j.textNote) || !j.originalUrl) return { label: 'Details taken from a subsequent judgment or secondary source', tone: 'warn' }
+  return { label: 'Case listing only: judgment text not examined', tone: 'muted' }
+}
