@@ -6,17 +6,16 @@ import { kindOfObservation, outcomeLabel } from '../lib/format'
 export const DISCLAIMER =
   'NyayaLens is an independent legal research and AI-assisted judicial analysis platform. Its observations are generated for research and educational purposes and do not constitute legal advice or a judicial determination. AI-generated analysis may contain errors and should be independently verified against original judicial records and authoritative legal sources. NyayaLens does not represent any court or government institution.'
 
+/** The NyayaLens mark (magnifier, scales of justice, open book) beside the site's own lettering. On the dark footer the navy parts of the mark would vanish, so it sits on a light tile there. */
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <span className="inline-flex items-center gap-2.5">
-      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
-        <rect width="64" height="64" rx="10" fill={light ? '#f6f1e6' : '#0a1530'} />
-        <circle cx="29" cy="29" r="13" fill="none" stroke="#c4a35a" strokeWidth="4" />
-        <path d="M39 39l11 11" stroke="#c4a35a" strokeWidth="5" strokeLinecap="round" />
-        <path d="M29 20v18M22 24h14" stroke={light ? '#0a1530' : '#f6f1e6'} strokeWidth="2.5" strokeLinecap="round" />
-      </svg>
+      <img
+        src={`${import.meta.env.BASE_URL}logo-mark.png`} alt="" width={52} height={40} decoding="async"
+        className={light ? 'h-9 w-auto rounded-md bg-paper px-1.5 py-1' : 'h-10 w-auto'}
+      />
       <span className={`font-display text-[1.45rem] font-semibold tracking-tight ${light ? 'text-paper' : 'text-navy-900'}`}>
-        Nyaya<span className="text-gold-500">Lens</span>
+        Nyaya<span className={light ? 'text-[#5aa9f0]' : 'text-[#0b6cd0]'}>Lens</span>
       </span>
     </span>
   )

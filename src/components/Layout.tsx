@@ -33,7 +33,7 @@ export function Layout() {
             <span className="font-semibold uppercase tracking-[0.12em] text-gold-300">Jurisdiction</span>
             <RegionSwitcher />
           </div>
-          <p className="hidden md:block"><span className="font-semibold text-gold-300">Early release.</span> Cases are real and source-linked. Evaluations are worked examples.{' '}
+          <p className="hidden md:block"><span className="font-semibold text-gold-300">Early release.</span> Cases are real and source-linked. Evaluations are AI-generated and labelled by how each was checked.{' '}
             <Link to="/about#status" className="underline decoration-gold-400 hover:text-white">What works today</Link></p>
         </div>
       </div>
