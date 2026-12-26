@@ -1,0 +1,55 @@
+{
+  "id": "riley-v-california-cell-phone",
+  "region": "US-CA",
+  "title": "Riley v. California (warrantless search of a cell phone seized on arrest)",
+  "shortTitle": "Riley v. California (cell phone search)",
+  "caseNumber": "No. 13-132 (U.S. Supreme Court), decided with United States v. Wurie, No. 13-212",
+  "caseNumbers": [
+    { "courtId": "ca-superior-unspecified", "number": "Number not captured", "role": "Trial; motion to suppress denied; conviction" },
+    { "courtId": "ca-coa-4-1", "number": "2013 WL 475242 (as cited in a headnote)", "role": "Court of Appeal affirmed" },
+    { "courtId": "scotus", "number": "No. 13-132 (with No. 13-212)", "role": "Certiorari to the Court of Appeal of California, Fourth Appellate District, Division One; decided June 25, 2014" }
+  ],
+  "domain": "Criminal",
+  "category": "Search and seizure",
+  "state": "California",
+  "districts": [],
+  "originCourtId": "ca-superior-unspecified",
+  "courtIds": ["ca-superior-unspecified", "ca-coa-4-1", "scotus"],
+  "petitioners": ["David Leon Riley"],
+  "respondents": ["State of California"],
+  "filingDate": null,
+  "decisionDate": "2014-06-25",
+  "status": "Concluded",
+  "statusDetail": "The Supreme Court reversed and remanded on 25 June 2014.",
+  "acts": ["Constitution of the United States"],
+  "provisionIds": ["us-amend-4"],
+  "keywords": ["Fourth Amendment", "cell phone", "search incident to arrest", "digital privacy", "warrant"],
+  "judges": ["Roberts C.J. (opinion of the Court)", "Alito J. (concurring in part and concurring in the judgment)"],
+  "summary": "David Riley moved to suppress evidence taken from his cell phone, which police had searched without a warrant after his arrest. The trial court denied the motion and he was convicted; the California Court of Appeal affirmed. The Supreme Court held that police generally may not, without a warrant, search digital information on a cell phone seized from an arrested person.",
+  "issues": [
+    "Whether police may, without a warrant, search digital information on a cell phone seized from an individual who has been arrested."
+  ],
+  "hasAnalysis": false,
+  "sources": [
+    { "id": "riley-justia", "label": "Riley v. California, 573 U.S. 373 (2014), syllabus and opinion", "url": "https://supreme.justia.com/cases/federal/us/573/373/", "publisher": "Justia", "kind": "repository" },
+    { "id": "riley-govinfo", "label": "U.S. Reports volume 573, page 373 (official reporter PDF)", "url": "https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-373.pdf", "publisher": "U.S. Government Publishing Office", "kind": "official" },
+    { "id": "riley-lsu", "label": "Opinion text with the court's disposition and panel", "url": "https://biotech.law.lsu.edu/cases/searches/riley.htm", "publisher": "LSU Law Center", "kind": "repository" }
+  ],
+  "verification": {
+    "level": "partly-verified",
+    "checkedOn": "2026-12-07",
+    "notes": [
+      "The trial court's denial and the conviction, the Court of Appeal's affirmance, the Court of Appeal division, the disposition (reversed and remanded), the authorship and the holding were read from the U.S. Reports PDF and the LSU and Justia listings.",
+      "The opinions were not read in full for this record."
+    ],
+    "unverified": [
+      "The trial court's county and date, and the California Supreme Court's action on review.",
+      "Date of the Court of Appeal decision."
+    ]
+  },
+  "timeline": [
+    { "id": "riley-e1", "courtId": "ca-superior-unspecified", "date": "", "datePrecision": "unknown", "kind": "trial-judgment", "title": "Trial court: motion to suppress denied; conviction", "detail": "Riley moved to suppress all evidence the police obtained from his cell phone. The trial court denied the motion and Riley was convicted.", "sourceIds": ["riley-govinfo"], "verified": true },
+    { "id": "riley-e2", "courtId": "ca-coa-4-1", "date": "", "datePrecision": "unknown", "kind": "final-judgment", "title": "Court of Appeal affirms", "detail": "The California Court of Appeal, Fourth Appellate District, Division One, affirmed the conviction.", "outcome": "affirmed", "outcomeNote": "Conviction affirmed.", "sourceIds": ["riley-govinfo", "riley-lsu"], "verified": true },
+    { "id": "riley-e3", "courtId": "scotus", "date": "2014-06-25", "datePrecision": "day", "kind": "final-judgment", "title": "U.S. Supreme Court reverses and remands", "detail": "Chief Justice Roberts delivered the opinion of the Court. The police generally may not, without a warrant, search digital information on a cell phone seized from an arrested person, unless an exception such as exigent circumstances applies. No. 13-132 was reversed and remanded; in No. 13-212 the judgment below (728 F.3d 1) was affirmed.", "caseNumber": "No. 13-132 (with No. 13-212)", "outcome": "reversed-or-vacated", "outcomeNote": "California judgment reversed; remanded.", "judgmentId": "scotus-2014-06-25-riley", "sourceIds": ["riley-justia", "riley-lsu"], "verified": true }
+  ]
+}

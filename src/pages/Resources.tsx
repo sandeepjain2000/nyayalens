@@ -1,10 +1,12 @@
 import { repo } from '../data'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
+import { useRegion } from '../lib/RegionContext'
 import { Container, Disclaimer, PageHeader } from '../components/ui'
 
 export default function Resources() {
   useDocumentTitle('Legal Resources')
-  const { data } = useAsync(() => repo.listResources(), [])
+  const { region } = useRegion()
+  const { data } = useAsync(() => repo.listResources(region), [region])
   return (
     <>
       <PageHeader eyebrow="Legal resources" title="The public sources behind the analysis">

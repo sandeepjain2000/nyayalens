@@ -31,12 +31,16 @@ function ObservationCard({ o, evalo, provisions, precedents, sources, judgmentTi
           {o.provisionIds.map((id) => { const p = provisions.get(id); return p ? <Link key={id} className="chip hover:border-gold-500" to={`/provision/${id}`}>{p.instrument.split(',')[0].replace(/\(.*$/, '').trim()}, {p.section}</Link> : null })}
         </dd></>)}
         {o.precedentIds.length > 0 && (<><dt className="label !mb-0 pt-0.5">Precedent</dt><dd className="space-y-0.5">
-          {o.precedentIds.map((id) => { const p = precedents.get(id); return p ? <span key={id} className="block"><em>{p.name}</em> {p.citation && <span className="mono text-muted">{p.citation}</span>} <span className="text-xs text-muted">({p.authority === 'persuasive' ? 'persuasive' : p.authority === 'binding-on-HC' ? 'binding on High Courts' : 'cited in the judgment'})</span></span> : null })}
+          {o.precedentIds.map((id) => { const p = precedents.get(id); return p ? <span key={id} className="block"><em>{p.name}</em> {p.citation && <span className="mono text-muted">{p.citation}</span>} <span className="text-xs text-muted">({p.authority === 'persuasive' ? 'persuasive' : p.authority === 'binding-on-HC' ? 'binding on lower courts' : 'cited in the judgment'})</span></span> : null })}
         </dd></>)}
         <dt className="label !mb-0 pt-0.5">Source</dt>
         <dd className="space-y-0.5">{o.sourceIds.map((id) => { const s = sources.get(id); return s ? <span key={id} className="block"><SourceLink source={s} /></span> : null })}</dd>
         {o.limitation && (<><dt className="label !mb-0 pt-0.5">Limitation</dt><dd className="text-muted">{o.limitation}</dd></>)}
       </dl>
+      <p className="mt-3 text-sm">
+        <Link className="font-semibold text-navy-700 underline decoration-gold-400" to={`/community/new?case=${encodeURIComponent(evalo.caseId)}&obs=${encodeURIComponent(o.id)}&report=${encodeURIComponent(evalo.id)}`}>Discuss this observation</Link>
+        <span className="text-muted"> (a community discussion, kept separate from this analysis)</span>
+      </p>
       <p className="sr-only">Observation {o.id} of report {evalo.id}</p>
     </article>
   )
@@ -57,7 +61,7 @@ export default function Report() {
   const precMap = useMemo(() => new Map((precedents ?? []).map((p) => [p.id, p])), [precedents])
   const srcMap = useMemo(() => new Map((c?.sources ?? []).map((s) => [s.id, s])), [c])
   const jMap = useMemo(() => new Map((judgments ?? []).map((j) => [j.id, j])), [judgments])
-  const judgmentTitle = (jid: string) => { const j = jMap.get(jid); return j ? `${courts.get(j.courtId)?.shortName ?? ''}, ${formatDate(j.date, j.datePrecision)}` : jid }
+  const judgmentTitle = (jid: string) => { if (!jid) return 'the source judgment text'; const j = jMap.get(jid); return j ? `${courts.get(j.courtId)?.shortName ?? ''}, ${formatDate(j.date, j.datePrecision)}` : jid }
 
   if (loading) return <Container className="py-12"><Loading /></Container>
   if (!ev || !c) return <Container className="py-12"><Empty title="Report not found"><Link className="font-semibold text-navy-700" to="/analysis">Back to AI Analysis</Link></Empty></Container>
@@ -81,7 +85,7 @@ export default function Report() {
         <Container className="py-8 sm:py-10">
           <BackLink to="/analysis">AI Analysis</BackLink>
           <div className="mt-4 flex flex-wrap items-center gap-2">
-            <span className="chip border-gold-500 bg-gold-100 text-gold-600">Worked example, not a live AI output</span>
+            <span className="chip border-gold-500 bg-gold-100 text-gold-600">{ev.status === 'ai-generated' ? 'AI-generated, administrator-reviewed draft' : 'Worked example, not a live AI output'}</span>
             <span className="chip">Prepared {formatLooseDate(ev.preparedOn)}</span>
           </div>
           <h1 className="mt-4 max-w-4xl text-[1.8rem] font-medium leading-tight text-navy-900 sm:text-4xl">{ev.title}</h1>
@@ -137,7 +141,7 @@ export default function Report() {
           </section>
 
           <section className="space-y-3"><H n="s6" t="6. Important precedents" />
-            <ul className="space-y-2">{ev.precedentIds.map((pid) => { const p = precMap.get(pid); return p ? <li key={pid} className="card p-3 text-sm"><p><em className="font-medium">{p.name}</em> {p.citation && <span className="mono text-muted">{p.citation}</span>}</p><p className="mt-1 text-muted">{p.court}. {p.authority === 'persuasive' ? 'Persuasive authority.' : p.authority === 'binding-on-HC' ? 'Binding on High Courts.' : 'Cited in argument or in the judgment.'}</p><p className="mt-1">{p.principle}</p><p className="mt-1 text-xs text-muted">{p.sourceNote}</p></li> : null })}</ul>
+            <ul className="space-y-2">{ev.precedentIds.map((pid) => { const p = precMap.get(pid); return p ? <li key={pid} className="card p-3 text-sm"><p><em className="font-medium">{p.name}</em> {p.citation && <span className="mono text-muted">{p.citation}</span>}</p><p className="mt-1 text-muted">{p.court}. {p.authority === 'persuasive' ? 'Persuasive authority.' : p.authority === 'binding-on-HC' ? 'Binding on lower courts.' : 'Cited in argument or in the judgment.'}</p><p className="mt-1">{p.principle}</p><p className="mt-1 text-xs text-muted">{p.sourceNote}</p></li> : null })}</ul>
           </section>
 
           <section className="space-y-4"><H n="s7" t="7. The court's reasoning (as reported)" />

@@ -1,26 +1,26 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { repo } from '../data'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
 import { useCourtMap } from '../lib/useCourts'
+import { useRegion } from '../lib/RegionContext'
 import { formatLooseDate, outcomeHelp, outcomeLabel } from '../lib/format'
 import { Timeline } from '../components/Timeline'
 import { Container, DefList, Empty, Loading, OutcomeBadge, PageHeader, VerificationBadge } from '../components/ui'
-import type { OutcomeType } from '../types'
-
-const OUTCOMES: OutcomeType[] = [
-  'slp-dismissed-no-reasons', 'slp-dismissed-with-reasons', 'leave-granted-appeal-decided', 'appeal-allowed', 'appeal-dismissed', 'modified-or-remanded',
-]
 
 export default function Tracker() {
   useDocumentTitle('Case Tracker')
   const { caseId } = useParams()
   const nav = useNavigate()
   const courts = useCourtMap()
-  const { data: cases, loading } = useAsync(() => repo.listCases(), [])
+  const { region, info, setRegion } = useRegion()
+  const { data: cases, loading } = useAsync(() => repo.listCases(region), [region])
+  const { data: linked } = useAsync(() => (caseId ? repo.getCase(caseId) : Promise.resolve(undefined)), [caseId])
+  // opening a case from the other jurisdiction switches the jurisdiction with it
+  useEffect(() => { if (linked && linked.region !== region) setRegion(linked.region) }, [linked, region, setRegion])
   const [filter, setFilter] = useState('')
 
-  const selected = cases?.find((c) => c.id === caseId)
+  const selected = linked && linked.region === region ? linked : cases?.find((c) => c.id === caseId)
   const list = useMemo(() => {
     const f = filter.trim().toLowerCase()
     return (cases ?? []).filter((c) => !f || `${c.title} ${c.caseNumber} ${c.caseNumbers.map((n) => n.number).join(' ')}`.toLowerCase().includes(f))
@@ -70,7 +70,7 @@ export default function Tracker() {
               </div>
 
               <h3 className="mb-4 text-2xl text-navy-900">Timeline</h3>
-              <Timeline key={selected.id} events={selected.timeline} courts={courts} sources={selected.sources} />
+              <Timeline key={selected.id} events={selected.timeline} courts={courts} sources={selected.sources} region={selected.region} />
             </>
           ) : (
             <Empty title="Choose a case to see its timeline">Select any of the {cases?.length ?? 0} cases on the left.</Empty>
@@ -86,11 +86,11 @@ export default function Tracker() {
             <div className="card p-5">
               <h3 className="text-lg text-navy-900">Outcome types</h3>
               <ul className="mt-3 space-y-2.5">
-                {OUTCOMES.map((o) => (
+                {info.outcomes.map((o) => (
                   <li key={o}><OutcomeBadge outcome={o} /><p className="mt-1 text-xs text-muted">{outcomeHelp[o]}</p></li>
                 ))}
               </ul>
-              <p className="mt-3 text-xs text-muted">Interim stays, writ judgments and legislative steps are tagged “{outcomeLabel.other}”.</p>
+              <p className="mt-3 text-xs text-muted">Interim stays, writ or state-law rulings and legislative steps are tagged “{outcomeLabel.other}”.</p>
             </div>
           </div>
         </section>

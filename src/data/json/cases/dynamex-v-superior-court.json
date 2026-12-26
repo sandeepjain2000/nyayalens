@@ -1,0 +1,59 @@
+{
+  "id": "dynamex-v-superior-court",
+  "region": "US-CA",
+  "title": "Dynamex Operations West, Inc. v. Superior Court (the ABC test for worker classification)",
+  "shortTitle": "Dynamex v. Superior Court",
+  "caseNumber": "S222732 (California Supreme Court); (2018) 4 Cal.5th 903",
+  "caseNumbers": [
+    { "courtId": "ca-superior-la", "number": "Number not captured", "role": "Trial court (Los Angeles County)" },
+    { "courtId": "ca-coa-unspecified", "number": "(2014) 230 Cal.App.4th 718", "role": "Court of Appeal decision on review" },
+    { "courtId": "ca-supreme", "number": "S222732; (2018) 4 Cal.5th 903", "role": "Decided April 30, 2018" }
+  ],
+  "domain": "Civil",
+  "category": "Employment law: worker classification",
+  "state": "California",
+  "districts": ["Los Angeles"],
+  "originCourtId": "ca-superior-la",
+  "courtIds": ["ca-superior-la", "ca-coa-unspecified", "ca-supreme"],
+  "petitioners": ["Dynamex Operations West, Inc."],
+  "respondents": ["Superior Court of Los Angeles County (real parties in interest: delivery drivers)"],
+  "filingDate": null,
+  "decisionDate": "2018-04-30",
+  "status": "Concluded at Supreme Court, legislative follow-up",
+  "statusDetail": "The California Supreme Court decided the case unanimously on 30 April 2018. The Legislature then codified and extended the ABC test in Assembly Bill 5 (2019). Later legislation and ballot measures are outside this record.",
+  "acts": ["California Industrial Welfare Commission wage orders", "California Labor Code"],
+  "provisionIds": ["ca-ab5"],
+  "keywords": ["ABC test", "independent contractor", "employee", "wage order", "AB 5", "worker classification"],
+  "judges": ["Cantil-Sakauye C.J. (opinion of the Court)"],
+  "summary": "The question was what standard decides whether a worker is an employee or an independent contractor for purposes of California wage orders. In a unanimous decision the California Supreme Court adopted a presumption that a worker is an employee, placing the burden on the hiring entity to show otherwise under the three-factor \"ABC\" test. The Legislature responded with AB 5, which codified the test and extended it beyond wage orders.",
+  "issues": [
+    "What standard applies to classify workers as employees or independent contractors for California wage orders.",
+    "Whether the hiring entity bears the burden of showing independent contractor status."
+  ],
+  "hasAnalysis": false,
+  "sources": [
+    { "id": "dyn-justia", "label": "Dynamex Operations West, Inc. v. Superior Court, S222732 (Cal. 2018)", "url": "https://law.justia.com/cases/california/supreme-court/2018/s222732.html", "publisher": "Justia", "kind": "repository" },
+    { "id": "dyn-ab5", "label": "AB 5 (2019-2020): the Legislature's findings on Dynamex", "url": "https://leginfo.legislature.ca.gov/faces/billCompareClient.xhtml?bill_id=201920200AB5&showamends=false", "publisher": "California Legislative Information", "kind": "official" },
+    { "id": "dyn-labor", "label": "California Labor and Workforce Development Agency: AB 5 statute", "url": "https://www.labor.ca.gov/ab5-statute/", "publisher": "California Labor and Workforce Development Agency", "kind": "official" },
+    { "id": "dyn-hk", "label": "Holland and Knight: AB 5 codifies and expands the ABC test", "url": "https://www.hklaw.com/en/insights/publications/2019/09/new-california-law-codifies-and-expands-strict-abc-test", "publisher": "Holland & Knight", "kind": "news" }
+  ],
+  "verification": {
+    "level": "partly-verified",
+    "checkedOn": "2026-12-07",
+    "notes": [
+      "The decision date (30 April 2018), unanimity, number (S222732), the Court of Appeal citation (2014) 230 Cal.App.4th 718, the Los Angeles Superior Court respondent, and the opinion's author come from the Justia listing, AB 5's own findings and the LexisNexis opinion snippet.",
+      "The opinions were not read in full for this record."
+    ],
+    "unverified": [
+      "The Court of Appeal district and division, and the trial court's date and ruling.",
+      "Who the real parties in interest were (stated here as delivery drivers from general knowledge).",
+      "Enactment and effective dates of AB 5 and later amendments (dates given as 2019 and 2020 in provisions are from general knowledge)."
+    ]
+  },
+  "timeline": [
+    { "id": "dyn-e1", "courtId": "ca-superior-la", "date": "", "datePrecision": "unknown", "kind": "trial-judgment", "title": "Los Angeles Superior Court", "detail": "The matter arose in the Superior Court of Los Angeles County, which is the named respondent in the California Supreme Court proceeding. The trial court's ruling and date are not captured.", "sourceIds": ["dyn-justia"], "verified": true },
+    { "id": "dyn-e2", "courtId": "ca-coa-unspecified", "date": "2014", "datePrecision": "year", "kind": "final-judgment", "title": "Court of Appeal decision", "detail": "Dynamex Operations West, Inc. v. Superior Court (2014) 230 Cal.App.4th 718 is the Court of Appeal decision cited in the record. Its holding was not read for this record.", "caseNumber": "(2014) 230 Cal.App.4th 718", "sourceIds": ["dyn-justia"], "verified": true },
+    { "id": "dyn-e3", "courtId": "ca-supreme", "date": "2018-04-30", "datePrecision": "day", "kind": "final-judgment", "title": "California Supreme Court: the ABC test", "detail": "In a unanimous opinion by Chief Justice Cantil-Sakauye the Court adopted a presumption that a worker who performs services for a hirer is an employee for purposes of California wage orders, placing the burden on the hiring entity to establish independent contractor status under the ABC test.", "caseNumber": "S222732", "outcome": "other", "outcomeNote": "State supreme court decision adopting a standard.", "judgmentId": "ca-supreme-2018-04-30-dynamex", "sourceIds": ["dyn-justia", "dyn-ab5", "dyn-labor"], "verified": true },
+    { "id": "dyn-e4", "courtId": "ca-supreme", "date": "2019", "datePrecision": "year", "kind": "legislative", "title": "Legislature enacts AB 5", "detail": "AB 5 states that the California Supreme Court issued a unanimous decision in Dynamex on 30 April 2018, and expands the ABC test beyond wage orders to Labor Code violations, unemployment insurance and workers' compensation (Holland and Knight, September 2019).", "sourceIds": ["dyn-ab5", "dyn-hk"], "verified": true }
+  ]
+}

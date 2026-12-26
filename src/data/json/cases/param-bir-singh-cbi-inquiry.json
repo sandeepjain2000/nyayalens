@@ -1,28 +1,60 @@
 {
   "id": "param-bir-singh-cbi-inquiry",
+  "region": "IN-MH",
   "title": "Param Bir Singh v. State of Maharashtra (CBI preliminary inquiry; State and former Home Minister's challenge dismissed)",
   "shortTitle": "Param Bir Singh v. State of Maharashtra",
   "caseNumber": "Bombay High Court order of 5 April 2021; Supreme Court order of 8 April 2021 (numbers not captured)",
   "caseNumbers": [
-    { "courtId": "bhc-unspecified", "number": "Number not captured", "role": "Petitions by Param Bir Singh and others seeking an independent inquiry" },
-    { "courtId": "sci", "number": "Special leave petitions (numbers not captured)", "role": "Challenges by the State of Maharashtra and Anil Deshmukh" }
+    {
+      "courtId": "bhc-unspecified",
+      "number": "Number not captured",
+      "role": "Petitions by Param Bir Singh and others seeking an independent inquiry"
+    },
+    {
+      "courtId": "sci",
+      "number": "Special leave petitions (numbers not captured)",
+      "role": "Challenges by the State of Maharashtra and Anil Deshmukh"
+    }
   ],
   "domain": "Criminal",
   "category": "Investigation and police accountability",
   "state": "Maharashtra",
-  "districts": ["Mumbai"],
+  "districts": [
+    "Mumbai"
+  ],
   "originCourtId": "bhc-unspecified",
-  "courtIds": ["bhc-unspecified", "sci"],
-  "petitioners": ["Param Bir Singh", "State of Maharashtra (before the Supreme Court)", "Anil Deshmukh (before the Supreme Court)"],
-  "respondents": ["State of Maharashtra", "Anil Deshmukh", "Param Bir Singh (before the Supreme Court)"],
+  "courtIds": [
+    "bhc-unspecified",
+    "sci"
+  ],
+  "petitioners": [
+    "Param Bir Singh",
+    "State of Maharashtra (before the Supreme Court)",
+    "Anil Deshmukh (before the Supreme Court)"
+  ],
+  "respondents": [
+    "State of Maharashtra",
+    "Anil Deshmukh",
+    "Param Bir Singh (before the Supreme Court)"
+  ],
   "filingDate": "2021",
   "decisionDate": "2021-04-08",
   "status": "Concluded",
   "statusDetail": "The special leave petitions were dismissed on 8 April 2021, leaving the High Court's direction for a CBI preliminary inquiry in place. Subsequent investigations and proceedings are outside this record.",
-  "acts": ["Constitution of India"],
+  "acts": [
+    "Constitution of India"
+  ],
   "provisionIds": [],
-  "keywords": ["CBI inquiry", "preliminary inquiry", "SLP dismissed", "police accountability", "independent agency"],
-  "judges": ["Hemant Gupta and S. K. Kaul (Supreme Court)"],
+  "keywords": [
+    "CBI inquiry",
+    "preliminary inquiry",
+    "SLP dismissed",
+    "police accountability",
+    "independent agency"
+  ],
+  "judges": [
+    "Hemant Gupta and S. K. Kaul (Supreme Court)"
+  ],
   "summary": "Allegations of corruption and misconduct were made by a former Mumbai Police Commissioner against the then Home Minister of Maharashtra. On 5 April 2021 the Bombay High Court directed a CBI preliminary inquiry. On 8 April 2021 the Supreme Court dismissed the State's and the Minister's petitions against that direction, saying the nature of the allegations and the persons involved needed an inquiry by an independent agency as a matter of public confidence.",
   "issues": [
     "Whether a preliminary inquiry by an independent agency could be directed on the allegations made.",
@@ -30,10 +62,34 @@
   ],
   "hasAnalysis": false,
   "sources": [
-    { "id": "pbs-hc", "label": "Param Bir Singh v. State of Maharashtra and Others (Bombay High Court, April 2021)", "url": "https://www.casemine.com/judgement/in/6073d9b09fca1942f4abfee5", "publisher": "Casemine", "kind": "repository" },
-    { "id": "pbs-livelaw", "label": "LiveLaw: Supreme Court dismisses appeals of Maharashtra government and Anil Deshmukh against CBI inquiry", "url": "https://www.livelaw.in/top-stories/anil-deshmukh-cbi-probe-supreme-court-param-bir-singh-corruption-preliminary-inquiry-sachin-waze-172304", "publisher": "LiveLaw", "kind": "news" },
-    { "id": "pbs-etlegal", "label": "ET Legal World: SC rejects petitions of Maharashtra government and Anil Deshmukh", "url": "https://legal.economictimes.indiatimes.com/news/industry/sc-rejects-petitions-of-maharashtra-govt-and-anil-deshmukh-cbi-probe-to-continue/81984129", "publisher": "ET LegalWorld", "kind": "news" },
-    { "id": "pbs-lawbeat", "label": "LawBeat: Bench of Justices Hemant Gupta and S. K. Kaul", "url": "https://lawbeat.in/top-stories/persona-parties-nature-allegations-requires-investigation-independent-agency-supreme", "publisher": "LawBeat", "kind": "news" }
+    {
+      "id": "pbs-hc",
+      "label": "Param Bir Singh v. State of Maharashtra and Others (Bombay High Court, April 2021)",
+      "url": "https://www.casemine.com/judgement/in/6073d9b09fca1942f4abfee5",
+      "publisher": "Casemine",
+      "kind": "repository"
+    },
+    {
+      "id": "pbs-livelaw",
+      "label": "LiveLaw: Supreme Court dismisses appeals of Maharashtra government and Anil Deshmukh against CBI inquiry",
+      "url": "https://www.livelaw.in/top-stories/anil-deshmukh-cbi-probe-supreme-court-param-bir-singh-corruption-preliminary-inquiry-sachin-waze-172304",
+      "publisher": "LiveLaw",
+      "kind": "news"
+    },
+    {
+      "id": "pbs-etlegal",
+      "label": "ET Legal World: SC rejects petitions of Maharashtra government and Anil Deshmukh",
+      "url": "https://legal.economictimes.indiatimes.com/news/industry/sc-rejects-petitions-of-maharashtra-govt-and-anil-deshmukh-cbi-probe-to-continue/81984129",
+      "publisher": "ET LegalWorld",
+      "kind": "news"
+    },
+    {
+      "id": "pbs-lawbeat",
+      "label": "LawBeat: Bench of Justices Hemant Gupta and S. K. Kaul",
+      "url": "https://lawbeat.in/top-stories/persona-parties-nature-allegations-requires-investigation-independent-agency-supreme",
+      "publisher": "LawBeat",
+      "kind": "news"
+    }
   ],
   "verification": {
     "level": "partly-verified",
@@ -49,7 +105,39 @@
     ]
   },
   "timeline": [
-    { "id": "pbs-e1", "courtId": "bhc-unspecified", "date": "2021-04-05", "datePrecision": "day", "kind": "final-judgment", "title": "Bombay High Court directs a CBI preliminary inquiry", "detail": "The High Court directed a CBI preliminary inquiry into the allegations made by Param Bir Singh against the then Home Minister (repository listing dated 5 April 2021; news reports).", "judgmentId": "bhc-2021-04-05-param-bir-singh", "outcome": "other", "outcomeNote": "Direction for a preliminary inquiry.", "sourceIds": ["pbs-hc", "pbs-livelaw"], "verified": true },
-    { "id": "pbs-e2", "courtId": "sci", "date": "2021-04-08", "datePrecision": "day", "kind": "slp", "title": "Supreme Court dismisses the State's and the Minister's petitions", "detail": "A Bench of Hemant Gupta and S. K. Kaul JJ. refused to entertain the challenge. The reported order says the nature of the allegations and the persons involved needed an inquiry by an independent agency, a matter of public confidence. This is a dismissal with brief reasons, not a decision on the merits of the allegations.", "outcome": "slp-dismissed-with-reasons", "outcomeNote": "Dismissed with brief reasons; no finding on the truth of the allegations.", "sourceIds": ["pbs-livelaw", "pbs-etlegal", "pbs-lawbeat"], "verified": true }
+    {
+      "id": "pbs-e1",
+      "courtId": "bhc-unspecified",
+      "date": "2021-04-05",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "Bombay High Court directs a CBI preliminary inquiry",
+      "detail": "The High Court directed a CBI preliminary inquiry into the allegations made by Param Bir Singh against the then Home Minister (repository listing dated 5 April 2021; news reports).",
+      "judgmentId": "bhc-2021-04-05-param-bir-singh",
+      "outcome": "other",
+      "outcomeNote": "Direction for a preliminary inquiry.",
+      "sourceIds": [
+        "pbs-hc",
+        "pbs-livelaw"
+      ],
+      "verified": true
+    },
+    {
+      "id": "pbs-e2",
+      "courtId": "sci",
+      "date": "2021-04-08",
+      "datePrecision": "day",
+      "kind": "slp",
+      "title": "Supreme Court dismisses the State's and the Minister's petitions",
+      "detail": "A Bench of Hemant Gupta and S. K. Kaul JJ. refused to entertain the challenge. The reported order says the nature of the allegations and the persons involved needed an inquiry by an independent agency, a matter of public confidence. This is a dismissal with brief reasons, not a decision on the merits of the allegations.",
+      "outcome": "slp-dismissed-with-reasons",
+      "outcomeNote": "Dismissed with brief reasons; no finding on the truth of the allegations.",
+      "sourceIds": [
+        "pbs-livelaw",
+        "pbs-etlegal",
+        "pbs-lawbeat"
+      ],
+      "verified": true
+    }
   ]
 }

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { repo } from '../data'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
+import { useRegion } from '../lib/RegionContext'
 import { dimensionLabel, dimensionLetter, dimensionOrder, kindOfObservation } from '../lib/format'
 import { Container, Disclaimer, PageHeader, ProvenanceChip, SectionTitle } from '../components/ui'
 import type { Dimension, ObservationKind } from '../types'
@@ -44,8 +45,9 @@ const KINDS: ObservationKind[] = ['verified-fact', 'legal-interpretation', 'ai-o
 
 export default function Analysis() {
   useDocumentTitle('AI Analysis')
-  const { data: evals } = useAsync(() => repo.listEvaluations(), [])
-  const { data: cases } = useAsync(() => repo.listCases(), [])
+  const { region, info } = useRegion()
+  const { data: evals } = useAsync(() => repo.listEvaluations(region), [region])
+  const { data: cases } = useAsync(() => repo.listCases(region), [region])
   const caseOf = (id: string) => cases?.find((c) => c.id === id)
 
   return (
@@ -58,7 +60,7 @@ export default function Analysis() {
         <div className="mb-10 rounded-sm border border-gold-400/70 bg-gold-100 p-5 text-sm leading-relaxed">
           <p className="font-semibold text-navy-900">What exists today</p>
           <p className="mt-1">
-            The two reports below are <strong>worked examples</strong>. They were drafted with AI assistance from the published judgment text, and every paragraph reference was read against that text. They are <strong>not produced by a live NyayaLens AI service</strong>: this static website has no backend, and no API keys are used or exposed. The interface, report structure and data model are ready for such a service to be connected later.
+            The static reports below are <strong>worked examples</strong> (reports an administrator publishes through the AI window are labelled separately). They were drafted with AI assistance from the published judgment text, and every paragraph reference was read against that text. They are <strong>not produced by a live NyayaLens AI service</strong>: this static website has no backend, and no API keys are used or exposed. The interface, report structure and data model are ready for such a service to be connected later.
           </p>
         </div>
 
@@ -68,7 +70,7 @@ export default function Analysis() {
             const c = caseOf(e.caseId)
             return (
               <article key={e.id} className="card card-hover flex flex-col p-5">
-                <p className="eyebrow">Worked example · {e.observations.length} observations</p>
+                <p className="eyebrow">{e.status === 'ai-generated' ? 'AI-generated draft, reviewed' : 'Worked example'} · {e.observations.length} observations</p>
                 <h3 className="mt-2 text-xl font-medium leading-snug text-navy-900">{e.title}</h3>
                 <p className="mt-2 flex-1 text-sm text-muted">{c?.summary}</p>
                 <p className="mt-3 text-xs text-muted">Prepared {e.preparedOn}. Limits listed in the report: {e.insufficient.length}.</p>
@@ -78,7 +80,8 @@ export default function Analysis() {
           })}
         </div>
         <p className="mt-4 text-sm text-muted">
-          The other {Math.max(0, (cases?.length ?? 0) - (evals?.length ?? 0))} tracked cases show “AI analysis not yet prepared”. NyayaLens does not display an evaluation unless its paragraph references have been checked.
+          {(evals?.length ?? 0) === 0 && <>No evaluation reports exist yet for {info.short}. </>}
+          The other {Math.max(0, (cases?.length ?? 0) - (evals?.length ?? 0))} tracked {info.short} cases show “AI analysis not yet prepared”. NyayaLens does not display an evaluation unless its paragraph references have been checked.
         </p>
 
         <div className="mt-16">

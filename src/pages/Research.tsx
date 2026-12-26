@@ -3,14 +3,16 @@ import { Link, useLocation } from 'react-router-dom'
 import { repo } from '../data'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
 import { useCourtMap } from '../lib/useCourts'
+import { useRegion } from '../lib/RegionContext'
 import { Container, Disclaimer, Empty, PageHeader } from '../components/ui'
 
 const uniq = (xs: string[]) => [...new Set(xs)].sort((a, b) => a.localeCompare(b))
 
 export default function Research() {
   useDocumentTitle('Research & Insights')
-  const { data } = useAsync(() => repo.listResearch(), [])
-  const { data: cases } = useAsync(() => repo.listCases(), [])
+  const { region } = useRegion()
+  const { data } = useAsync(() => repo.listResearch(region), [region])
+  const { data: cases } = useAsync(() => repo.listCases(region), [region])
   const courts = useCourtMap()
   const { hash } = useLocation()
   const [subject, setSubject] = useState('')

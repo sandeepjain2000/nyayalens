@@ -72,11 +72,11 @@ export function LevelChip({ level, children }: { level: CourtLevel; children: Re
 
 export function OutcomeBadge({ outcome }: { outcome: OutcomeType }) {
   const tone =
-    outcome === 'appeal-dismissed' || outcome === 'slp-dismissed-no-reasons' || outcome === 'slp-dismissed-with-reasons'
+    outcome === 'appeal-dismissed' || outcome === 'slp-dismissed-no-reasons' || outcome === 'slp-dismissed-with-reasons' || outcome === 'affirmed'
       ? 'border-navy-700 text-navy-800'
-      : outcome === 'appeal-allowed' || outcome === 'leave-granted-appeal-decided'
+      : outcome === 'appeal-allowed' || outcome === 'leave-granted-appeal-decided' || outcome === 'cert-granted-decided'
         ? 'border-ok text-ok'
-        : outcome === 'modified-or-remanded'
+        : outcome === 'modified-or-remanded' || outcome === 'reversed-or-vacated'
           ? 'border-warn text-warn'
           : 'border-muted text-muted'
   return <span className={`inline-flex rounded-sm border bg-white px-2 py-0.5 text-[0.72rem] font-semibold ${tone}`}>{outcomeLabel[outcome]}</span>

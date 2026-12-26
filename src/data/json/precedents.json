@@ -1,6 +1,7 @@
 [
   {
     "id": "indra-sawhney",
+    "region": "IN-MH",
     "name": "Indra Sawhney v. Union of India",
     "citation": "1992 Supp (3) SCC 217",
     "court": "Supreme Court of India (nine-judge Bench)",
@@ -11,6 +12,7 @@
   },
   {
     "id": "nagaraj",
+    "region": "IN-MH",
     "name": "M. Nagaraj v. Union of India",
     "citation": "(2006) 8 SCC 212",
     "court": "Supreme Court of India (Constitution Bench)",
@@ -21,6 +23,7 @@
   },
   {
     "id": "jarnail-singh",
+    "region": "IN-MH",
     "name": "Jarnail Singh v. Lachhmi Narain Gupta",
     "citation": "(2018) 10 SCC 396",
     "court": "Supreme Court of India (Constitution Bench)",
@@ -31,6 +34,7 @@
   },
   {
     "id": "bhaskaran",
+    "region": "IN-MH",
     "name": "K. Bhaskaran v. Sankaran Vaidhyan Balan",
     "citation": "(1999) 7 SCC 510",
     "court": "Supreme Court of India (two-Judge Bench)",
@@ -41,6 +45,7 @@
   },
   {
     "id": "praful-desai",
+    "region": "IN-MH",
     "name": "State of Maharashtra v. Dr. Praful B. Desai",
     "citation": "(2003) 4 SCC 601",
     "court": "Supreme Court of India",
@@ -51,6 +56,7 @@
   },
   {
     "id": "vodafone",
+    "region": "IN-MH",
     "name": "Vodafone International Holdings B.V. v. Union of India",
     "citation": "(2012) 6 SCC 613",
     "court": "Supreme Court of India",
@@ -61,6 +67,7 @@
   },
   {
     "id": "bifulco",
+    "region": "IN-MH",
     "name": "Bifulco v. United States",
     "citation": "447 U.S. 381 (1980)",
     "court": "Supreme Court of the United States",
@@ -71,6 +78,7 @@
   },
   {
     "id": "regina-h",
+    "region": "IN-MH",
     "name": "Regina v. H",
     "citation": "(2005) 1 WLR 2005 (as cited in the judgment)",
     "court": "Court of Appeal (England and Wales)",
@@ -81,6 +89,7 @@
   },
   {
     "id": "noor-aga",
+    "region": "IN-MH",
     "name": "Noor Aga v. State of Punjab",
     "citation": null,
     "court": "Supreme Court of India",

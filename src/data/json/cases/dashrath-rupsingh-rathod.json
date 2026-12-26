@@ -1,30 +1,80 @@
 {
   "id": "dashrath-rupsingh-rathod",
+  "region": "IN-MH",
   "title": "Dashrath Rupsingh Rathod v. State of Maharashtra (territorial jurisdiction for cheque dishonour complaints)",
   "shortTitle": "Dashrath Rupsingh Rathod v. State of Maharashtra",
   "caseNumber": "Criminal Appeal No. 2287 of 2009 (with Criminal Appeal Nos. 1593-1604 of 2014)",
   "caseNumbers": [
-    { "courtId": "jmfc-nagpur", "number": "Five complaints under Section 138 NI Act (numbers not captured)", "role": "Complaints dismissed for want of territorial jurisdiction (Crl. Appeal Nos. 1596-1600 of 2014)" },
-    { "courtId": "jmfc-aurangabad", "number": "Complaint under Section 138 NI Act (number not captured)", "role": "Process issued (Crl. Appeal No. 1604 of 2014)" },
-    { "courtId": "bhc-aurangabad", "number": "Writ petition (number not captured)", "role": "Challenge to issue of process (Crl. Appeal No. 1604 of 2014)" },
-    { "courtId": "sci", "number": "Criminal Appeal No. 2287 of 2009; Crl. Appeal Nos. 1593-1604 of 2014 (arising out of SLP (Crl.) Nos. 2077, 2112, 2117, 1308-1312 of 2009; 3762, 3943, 3944 of 2012; 59 of 2013)", "role": "Decided together by a three-Judge Bench" }
+    {
+      "courtId": "jmfc-nagpur",
+      "number": "Five complaints under Section 138 NI Act (numbers not captured)",
+      "role": "Complaints dismissed for want of territorial jurisdiction (Crl. Appeal Nos. 1596-1600 of 2014)"
+    },
+    {
+      "courtId": "jmfc-aurangabad",
+      "number": "Complaint under Section 138 NI Act (number not captured)",
+      "role": "Process issued (Crl. Appeal No. 1604 of 2014)"
+    },
+    {
+      "courtId": "bhc-aurangabad",
+      "number": "Writ petition (number not captured)",
+      "role": "Challenge to issue of process (Crl. Appeal No. 1604 of 2014)"
+    },
+    {
+      "courtId": "sci",
+      "number": "Criminal Appeal No. 2287 of 2009; Crl. Appeal Nos. 1593-1604 of 2014 (arising out of SLP (Crl.) Nos. 2077, 2112, 2117, 1308-1312 of 2009; 3762, 3943, 3944 of 2012; 59 of 2013)",
+      "role": "Decided together by a three-Judge Bench"
+    }
   ],
   "domain": "Criminal",
   "category": "Negotiable Instruments (cheque dishonour)",
   "state": "Maharashtra",
-  "districts": ["Nagpur", "Aurangabad"],
+  "districts": [
+    "Nagpur",
+    "Aurangabad"
+  ],
   "originCourtId": "jmfc-nagpur",
-  "courtIds": ["jmfc-nagpur", "jmfc-aurangabad", "bhc-aurangabad", "bhc-unspecified", "sci"],
-  "petitioners": ["Dashrath Rupsingh Rathod", "Complainants in the connected appeals"],
-  "respondents": ["State of Maharashtra", "Complainant / accused in the connected appeals"],
+  "courtIds": [
+    "jmfc-nagpur",
+    "jmfc-aurangabad",
+    "bhc-aurangabad",
+    "bhc-unspecified",
+    "sci"
+  ],
+  "petitioners": [
+    "Dashrath Rupsingh Rathod",
+    "Complainants in the connected appeals"
+  ],
+  "respondents": [
+    "State of Maharashtra",
+    "Complainant / accused in the connected appeals"
+  ],
   "filingDate": null,
   "decisionDate": "2014-08-01",
   "status": "Concluded at Supreme Court, legislative follow-up",
   "statusDetail": "Decided on 1 August 2014. Parliament is reported to have amended the Negotiable Instruments Act in 2015 on the same subject; that follow-up is NOT verified in this record.",
-  "acts": ["Negotiable Instruments Act, 1881", "Code of Criminal Procedure, 1973"],
-  "provisionIds": ["ni-138", "ni-142", "crpc-177"],
-  "keywords": ["Section 138", "cheque dishonour", "territorial jurisdiction", "JMFC", "Aurangabad Bench", "Nagpur"],
-  "judges": ["T. S. Thakur", "Vikramajit Sen (author)", "C. Nagappan"],
+  "acts": [
+    "Negotiable Instruments Act, 1881",
+    "Code of Criminal Procedure, 1973"
+  ],
+  "provisionIds": [
+    "ni-138",
+    "ni-142",
+    "crpc-177"
+  ],
+  "keywords": [
+    "Section 138",
+    "cheque dishonour",
+    "territorial jurisdiction",
+    "JMFC",
+    "Aurangabad Bench",
+    "Nagpur"
+  ],
+  "judges": [
+    "T. S. Thakur",
+    "Vikramajit Sen (author)",
+    "C. Nagappan"
+  ],
   "summary": "A batch of appeals, including matters from Magistrates' courts at Nagpur and Aurangabad and the Bombay High Court (Aurangabad Bench), raised where a Section 138 complaint must be filed. The Supreme Court held that the offence is committed on dishonour of the cheque and the Magistrate at that place is ordinarily the forum; the place of notice or presentation is not relevant.",
   "issues": [
     "Which court has territorial jurisdiction over a Section 138 complaint: place of presentation, notice, dishonour or payment?",
@@ -33,7 +83,13 @@
   ],
   "hasAnalysis": true,
   "sources": [
-    { "id": "dash-sc", "label": "Dashrath Rupsingh Rathod v. State of Maharashtra, Supreme Court, 1 August 2014 (full text)", "url": "https://indiankanoon.org/doc/100995424/", "publisher": "Indian Kanoon (repository of the Supreme Court judgment)", "kind": "repository" }
+    {
+      "id": "dash-sc",
+      "label": "Dashrath Rupsingh Rathod v. State of Maharashtra, Supreme Court, 1 August 2014 (full text)",
+      "url": "https://indiankanoon.org/doc/100995424/",
+      "publisher": "Indian Kanoon (repository of the Supreme Court judgment)",
+      "kind": "repository"
+    }
   ],
   "verification": {
     "level": "partly-verified",
@@ -51,11 +107,89 @@
     ]
   },
   "timeline": [
-    { "id": "dash-e1", "courtId": "jmfc-nagpur", "date": "", "datePrecision": "unknown", "kind": "trial-judgment", "title": "JMFC Nagpur: five complaints end for want of territorial jurisdiction", "detail": "A Delhi-based complainant's cheques, drawn on a Delhi bank, were presented and dishonoured at Nagpur. After hearing the complaints and recording evidence, the JMFC Nagpur acquitted the accused on the ground that it lacked territorial jurisdiction (para 24, Crl. Appeal Nos. 1596-1600 of 2014).", "sourceIds": ["dash-sc"], "verified": true },
-    { "id": "dash-e2", "courtId": "bhc-unspecified", "date": "", "datePrecision": "unknown", "kind": "final-judgment", "title": "Bombay High Court: acquittal set aside in part", "detail": "On the complainant's appeals the High Court of Bombay set aside the acquittal in part and ordered the complaints to be returned for filing before the proper court (para 24).", "outcome": "modified-or-remanded", "outcomeNote": "Complaints returned for filing in the proper court.", "sourceIds": ["dash-sc"], "verified": true },
-    { "id": "dash-e3", "courtId": "jmfc-aurangabad", "date": "", "datePrecision": "unknown", "kind": "interim-order", "title": "JMFC Aurangabad: process issued", "detail": "A complaint on a cheque drawn on a Delhi bank was presented at Aurangabad. The JMFC issued process and dismissed the accused's Section 203 CrPC application on the footing that process, once issued, could not be recalled that way (para 25).", "sourceIds": ["dash-sc"], "verified": true },
-    { "id": "dash-e4", "courtId": "bhc-aurangabad", "date": "", "datePrecision": "unknown", "kind": "final-judgment", "title": "Bombay High Court, Aurangabad Bench: issue of process set aside", "detail": "On a writ petition the Aurangabad Bench set aside the order issuing process and ordered the complaint returned for presentation before a competent court (para 25).", "outcome": "modified-or-remanded", "outcomeNote": "Complaint returned; jurisdiction of JMFC Aurangabad rejected.", "sourceIds": ["dash-sc"], "verified": true },
-    { "id": "dash-e5", "courtId": "sci", "date": "2014-08-01", "datePrecision": "day", "kind": "final-judgment", "title": "Supreme Court: territorial jurisdiction rule laid down", "detail": "A three-Judge Bench held that the offence under Section 138 stands committed on dishonour of the cheque, so the JMFC at that place is ordinarily the forum. The place where notice is issued or where the cheque is presented for encashment is not relevant to territorial jurisdiction, and the complainant is bound by Section 177 CrPC. Appeals 1594-1595 and 1601-1603 were dismissed (para 23); 1596-1600 were dismissed (para 24); 1604 was dismissed, with the Court noting that the High Court's reasoning on cause of action was misplaced while its conclusion stood (para 25).", "caseNumber": "Criminal Appeal No. 2287 of 2009 and connected appeals", "judgmentId": "sci-2014-08-01-dashrath", "outcome": "leave-granted-appeal-decided", "outcomeNote": "Leave granted in the special leave petitions; appeals decided on common reasoning, most dismissed, some with complaints returned for filing in the proper court.", "sourceIds": ["dash-sc"], "verified": true },
-    { "id": "dash-e6", "courtId": "sci", "date": "2015", "datePrecision": "year", "kind": "legislative", "title": "Reported statutory amendment (NOT VERIFIED)", "detail": "The Negotiable Instruments (Amendment) Act, 2015 is reported to have addressed territorial jurisdiction for Section 138 complaints. This entry is a pointer for further research only; it has not been checked against India Code for this record.", "sourceIds": [], "verified": false }
+    {
+      "id": "dash-e1",
+      "courtId": "jmfc-nagpur",
+      "date": "",
+      "datePrecision": "unknown",
+      "kind": "trial-judgment",
+      "title": "JMFC Nagpur: five complaints end for want of territorial jurisdiction",
+      "detail": "A Delhi-based complainant's cheques, drawn on a Delhi bank, were presented and dishonoured at Nagpur. After hearing the complaints and recording evidence, the JMFC Nagpur acquitted the accused on the ground that it lacked territorial jurisdiction (para 24, Crl. Appeal Nos. 1596-1600 of 2014).",
+      "sourceIds": [
+        "dash-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "dash-e2",
+      "courtId": "bhc-unspecified",
+      "date": "",
+      "datePrecision": "unknown",
+      "kind": "final-judgment",
+      "title": "Bombay High Court: acquittal set aside in part",
+      "detail": "On the complainant's appeals the High Court of Bombay set aside the acquittal in part and ordered the complaints to be returned for filing before the proper court (para 24).",
+      "outcome": "modified-or-remanded",
+      "outcomeNote": "Complaints returned for filing in the proper court.",
+      "sourceIds": [
+        "dash-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "dash-e3",
+      "courtId": "jmfc-aurangabad",
+      "date": "",
+      "datePrecision": "unknown",
+      "kind": "interim-order",
+      "title": "JMFC Aurangabad: process issued",
+      "detail": "A complaint on a cheque drawn on a Delhi bank was presented at Aurangabad. The JMFC issued process and dismissed the accused's Section 203 CrPC application on the footing that process, once issued, could not be recalled that way (para 25).",
+      "sourceIds": [
+        "dash-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "dash-e4",
+      "courtId": "bhc-aurangabad",
+      "date": "",
+      "datePrecision": "unknown",
+      "kind": "final-judgment",
+      "title": "Bombay High Court, Aurangabad Bench: issue of process set aside",
+      "detail": "On a writ petition the Aurangabad Bench set aside the order issuing process and ordered the complaint returned for presentation before a competent court (para 25).",
+      "outcome": "modified-or-remanded",
+      "outcomeNote": "Complaint returned; jurisdiction of JMFC Aurangabad rejected.",
+      "sourceIds": [
+        "dash-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "dash-e5",
+      "courtId": "sci",
+      "date": "2014-08-01",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "Supreme Court: territorial jurisdiction rule laid down",
+      "detail": "A three-Judge Bench held that the offence under Section 138 stands committed on dishonour of the cheque, so the JMFC at that place is ordinarily the forum. The place where notice is issued or where the cheque is presented for encashment is not relevant to territorial jurisdiction, and the complainant is bound by Section 177 CrPC. Appeals 1594-1595 and 1601-1603 were dismissed (para 23); 1596-1600 were dismissed (para 24); 1604 was dismissed, with the Court noting that the High Court's reasoning on cause of action was misplaced while its conclusion stood (para 25).",
+      "caseNumber": "Criminal Appeal No. 2287 of 2009 and connected appeals",
+      "judgmentId": "sci-2014-08-01-dashrath",
+      "outcome": "leave-granted-appeal-decided",
+      "outcomeNote": "Leave granted in the special leave petitions; appeals decided on common reasoning, most dismissed, some with complaints returned for filing in the proper court.",
+      "sourceIds": [
+        "dash-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "dash-e6",
+      "courtId": "sci",
+      "date": "2015",
+      "datePrecision": "year",
+      "kind": "legislative",
+      "title": "Reported statutory amendment (NOT VERIFIED)",
+      "detail": "The Negotiable Instruments (Amendment) Act, 2015 is reported to have addressed territorial jurisdiction for Section 138 complaints. This entry is a pointer for further research only; it has not been checked against India Code for this record.",
+      "sourceIds": [],
+      "verified": false
+    }
   ]
 }

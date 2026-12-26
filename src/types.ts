@@ -1,10 +1,14 @@
 // NyayaLens data model. These interfaces are the contract between the UI and any data source
 // (local JSON today; a PostgreSQL-backed API later). Keep UI code dependent on these types only.
 
+export type RegionId = 'IN-MH' | 'US-CA'
+
 export type CourtLevel = 'district' | 'high' | 'supreme'
 
 export interface Court {
   id: string
+  region: RegionId
+  tier: string // display name of the court tier, e.g. "Court of Appeal"
   name: string
   shortName: string
   level: CourtLevel
@@ -23,6 +27,10 @@ export type OutcomeType =
   | 'appeal-allowed'
   | 'appeal-dismissed'
   | 'modified-or-remanded'
+  | 'cert-denied'
+  | 'cert-granted-decided'
+  | 'affirmed'
+  | 'reversed-or-vacated'
   | 'other'
 
 export type EventKind =
@@ -82,6 +90,7 @@ export type CaseStatus =
 
 export interface CaseRecord {
   id: string
+  region: RegionId
   title: string
   shortTitle: string
   caseNumber: string
@@ -169,7 +178,7 @@ export interface Evaluation {
   caseId: string
   judgmentIds: string[]
   title: string
-  status: 'worked-example'
+  status: 'worked-example' | 'ai-generated'
   preparedBy: string
   preparedOn: string
   method: string
@@ -192,8 +201,9 @@ export interface ProvisionVersion {
 
 export interface Provision {
   id: string
+  region: RegionId
   instrument: string
-  instrumentType: 'Constitution' | 'Central Act' | 'State Act' | 'Procedure code'
+  instrumentType: 'Constitution' | 'Central Act' | 'State Act' | 'Procedure code' | 'Federal Statute' | 'State Statute'
   section: string
   subject: string
   summary: string // NyayaLens paraphrase for orientation. Never presented as statutory text.
@@ -204,6 +214,8 @@ export interface Provision {
 
 export interface Precedent {
   id: string
+  region: RegionId
+  citationVerified?: boolean // false when the citation is a standard reporter citation not independently checked
   name: string
   citation: string | null
   court: string
@@ -215,6 +227,7 @@ export interface Precedent {
 
 export interface ResearchItem {
   id: string
+  region: RegionId
   title: string
   type: 'Insight' | 'Comparative note' | 'Observation'
   year: number
@@ -229,6 +242,7 @@ export interface ResearchItem {
 
 export interface Resource {
   id: string
+  region: RegionId
   name: string
   url: string
   publisher: string
@@ -277,3 +291,4 @@ export interface SearchHit {
   score: number
   matched: string[]
 }
+

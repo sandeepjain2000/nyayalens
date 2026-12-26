@@ -1,8 +1,8 @@
 # NyayaLens
 
-Independent legal research and AI-assisted judicial analysis, focused on Maharashtra: district and sessions courts, the Bombay High Court (Principal Seat, Nagpur and Aurangabad Benches) and the Supreme Court of India.
+Independent legal research and AI-assisted judicial analysis, with two jurisdictions: Maharashtra, India (district and sessions courts, the Bombay High Court and its Benches, the Supreme Court of India) and California, USA (state and federal courts, up to the U.S. Supreme Court).
 
-This repository is a **static website** (React + TypeScript + Vite + Tailwind CSS) built for GitHub Pages. It is a demonstration release: the cases are real and source-linked, the AI evaluations are worked examples, and **no AI service is running**.
+This repository is a **static website** (React + TypeScript + Vite + Tailwind CSS) built for GitHub Pages. The cases are real and source-linked and the bundled AI evaluations are worked examples. Community discussions, Google sign-in, the AI window (DeepSeek) and Drive storage are built but **stay off until you connect a backend**: see [docs/SETUP.md](docs/SETUP.md). Without it the site is fully static and those pages say they are not configured.
 
 > NyayaLens is an independent legal research and AI-assisted judicial analysis platform. Its observations are generated for research and educational purposes and do not constitute legal advice or a judicial determination. AI-generated analysis may contain errors and should be independently verified against original judicial records and authoritative legal sources. NyayaLens does not represent any court or government institution.
 
@@ -11,12 +11,16 @@ This repository is a **static website** (React + TypeScript + Vite + Tailwind CS
 | Feature | Status |
 | --- | --- |
 | Navigation, responsive layout (desktop, tablet, mobile) | Works |
-| Judgment search by case number, title, parties, court, judge, Act, provision, date, keywords; filters; sorting | Works on the bundled dataset (10 real cases) |
+| Region switcher (Maharashtra / California) | Works |
+| Judgment search by case number, title, parties, court, judge, Act, provision, date, keywords; filters; sorting | Works on the bundled dataset (18 real cases: 10 Maharashtra, 8 California) |
+| Google sign-in, community discussions, moderation, notifications | Built, database-tested; **needs Supabase, Google OAuth and Turnstile** (docs/SETUP.md) |
+| Ask NyayaLens, admin case ingestion and analysis with DeepSeek | Built, logic tested live; **needs Supabase Edge Functions deployed and a DeepSeek key** |
+| Private Drive archive via Apps Script (pps-script/) | Written, syntax-checked only; **needs your Google account** |
 | Case pages with verification notes and sources | Works on the bundled dataset |
 | Case tracker with interactive timeline (court-level filter, expandable events, SLP outcome types) | Works on the bundled dataset |
 | Provision pages with the version in force on a chosen date | Works on the bundled dataset (24 provisions; paraphrases, not statute text) |
 | AI evaluation reports (13 sections, labelled observations, paragraph references) | Two worked examples. Not generated live |
-| Live AI evaluation of any judgment | **Needs a backend** (LLM + retrieval). No keys exist in this site |
+| Live AI evaluation of a judgment | Admin-only through the AI window once the backend is connected. No keys exist in this site |
 | Automated retrieval from eCourts / Supreme Court sources | **Needs a backend**, and only where access policies permit |
 | Vector search, OCR, PostgreSQL, accounts, saved research | **Needs a backend** (data layer already separated) |
 | PDF report | Print to PDF from a report page works; server-side PDF needs a backend |
@@ -76,3 +80,11 @@ Deployment status: the repository has **not** been created or pushed from this w
 2. Add judgments to `judgments.json`; add provisions and precedents if needed.
 3. Mark each timeline event `verified: true` only if a listed source supports it; list everything unconfirmed under `verification.unverified`.
 4. `npm run check:data`.
+
+## Backend (optional)
+
+- supabase/migrations: schema, row-level security and the only write paths (SECURITY DEFINER functions). npm run test:db runs 129 checks on in-process PostgreSQL.
+- supabase/functions: verify-turnstile, ai-chat (DeepSeek), drive-request, drive-sync. npm run test:functions (set DEEPSEEK_API_KEY for the live checks).
+- apps-script: Drive folder tree, hash-based duplicate detection, OCR, sync to Supabase.
+- No secrets are committed. Public build values go in GitHub repository variables; see .env.example.
+- The GitHub repository has not been created and nothing has been pushed.

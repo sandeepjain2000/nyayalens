@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import type { SearchField } from '../types'
+import { useRegion } from '../lib/RegionContext'
 
 export const FIELD_OPTIONS: { value: SearchField; label: string; hint: string }[] = [
   { value: 'any', label: 'Any field', hint: 'e.g. skin-to-skin, cheque dishonour, Article 19(1)(g)' },
@@ -20,7 +21,8 @@ export function SearchPanel({ initialQ = '', initialField = 'any' as SearchField
   const [q, setQ] = useState(initialQ)
   const [field, setField] = useState<SearchField>(initialField)
   const nav = useNavigate()
-  const hint = FIELD_OPTIONS.find((f) => f.value === field)?.hint ?? ''
+  const { info } = useRegion()
+  const hint = field === 'any' ? info.searchHint : FIELD_OPTIONS.find((f) => f.value === field)?.hint ?? ''
 
   const submit = (e: FormEvent) => {
     e.preventDefault()

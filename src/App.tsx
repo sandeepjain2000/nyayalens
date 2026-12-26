@@ -11,6 +11,16 @@ import Resources from './pages/Resources'
 import Research from './pages/Research'
 import About from './pages/About'
 import NotFound from './pages/NotFound'
+import CommunityHome from './community/CommunityHome'
+import DiscussionNew from './community/DiscussionNew'
+import DiscussionView from './community/DiscussionView'
+import Account from './community/Account'
+import Notifications from './community/Notifications'
+import Moderation from './community/Moderation'
+import Guidelines from './community/Guidelines'
+import AiWindow from './ai/AiWindow'
+import CaseLibrary from './admin/CaseLibrary'
+import Storage from './admin/Storage'
 
 export default function App() {
   return (
@@ -26,6 +36,16 @@ export default function App() {
         <Route path="provision/:id" element={<ProvisionPage />} />
         <Route path="resources" element={<Resources />} />
         <Route path="research" element={<Research />} />
+        <Route path="ask" element={<AiWindow />} />
+        <Route path="community" element={<CommunityHome />} />
+        <Route path="community/new" element={<DiscussionNew />} />
+        <Route path="community/d/:id" element={<DiscussionView />} />
+        <Route path="community/guidelines" element={<Guidelines />} />
+        <Route path="account" element={<Account />} />
+        <Route path="notifications" element={<Notifications />} />
+        <Route path="moderation" element={<Moderation />} />
+        <Route path="admin/cases" element={<CaseLibrary />} />
+        <Route path="admin/storage" element={<Storage />} />
         <Route path="about" element={<About />} />
         <Route path="*" element={<NotFound />} />
       </Route>

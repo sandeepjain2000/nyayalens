@@ -1,27 +1,54 @@
 {
   "id": "ajmal-kasab-v-state-of-maharashtra",
+  "region": "IN-MH",
   "title": "Mohammed Ajmal Mohammad Amir Kasab @ Abu Mujahid v. State of Maharashtra (26 November 2008 Mumbai attacks)",
   "shortTitle": "Kasab v. State of Maharashtra",
   "caseNumber": "Criminal Appeal Nos. 1899-1900 of 2011",
   "caseNumbers": [
-    { "courtId": "sci", "number": "Criminal Appeal Nos. 1899-1900 of 2011 (with Criminal Appeal No. 1961 of 2011 and Transfer Petition (Crl.) No. 30 of 2012)", "role": "Accused's appeals; State's appeal against two co-accused; transfer petition" }
+    {
+      "courtId": "sci",
+      "number": "Criminal Appeal Nos. 1899-1900 of 2011 (with Criminal Appeal No. 1961 of 2011 and Transfer Petition (Crl.) No. 30 of 2012)",
+      "role": "Accused's appeals; State's appeal against two co-accused; transfer petition"
+    }
   ],
   "domain": "Criminal",
   "category": "Terrorism and waging war",
   "state": "Maharashtra",
-  "districts": ["Mumbai"],
+  "districts": [
+    "Mumbai"
+  ],
   "originCourtId": "special-mumbai",
-  "courtIds": ["special-mumbai", "bhc-unspecified", "sci"],
-  "petitioners": ["Mohammed Ajmal Mohammad Amir Kasab @ Abu Mujahid"],
-  "respondents": ["State of Maharashtra"],
+  "courtIds": [
+    "special-mumbai",
+    "bhc-unspecified",
+    "sci"
+  ],
+  "petitioners": [
+    "Mohammed Ajmal Mohammad Amir Kasab @ Abu Mujahid"
+  ],
+  "respondents": [
+    "State of Maharashtra"
+  ],
   "filingDate": null,
   "decisionDate": "2012-08-29",
   "status": "Concluded",
   "statusDetail": "The Supreme Court upheld the death sentence on 29 August 2012. Two co-accused were acquitted (see the Indian Express report in the sources).",
-  "acts": ["Indian Penal Code, 1860"],
+  "acts": [
+    "Indian Penal Code, 1860"
+  ],
   "provisionIds": [],
-  "keywords": ["26/11", "waging war", "death sentence", "terrorism", "Special Court Mumbai", "confirmation"],
-  "judges": ["Aftab Alam (author)", "Chandramauli Kr. Prasad"],
+  "keywords": [
+    "26/11",
+    "waging war",
+    "death sentence",
+    "terrorism",
+    "Special Court Mumbai",
+    "confirmation"
+  ],
+  "judges": [
+    "Aftab Alam (author)",
+    "Chandramauli Kr. Prasad"
+  ],
   "summary": "The accused, a Pakistani national, was sentenced at trial to five death penalties and an equal number of life terms for offences arising from the November 2008 Mumbai attacks. The Bombay High Court upheld the death sentence and the Supreme Court dismissed the appeals, holding that waging war against the country was the primary offence.",
   "issues": [
     "Whether the accused was guilty of waging war against the Government of India and of murder and terrorism-related offences.",
@@ -30,9 +57,27 @@
   ],
   "hasAnalysis": false,
   "sources": [
-    { "id": "kas-sc", "label": "Kasab v. State of Maharashtra, Supreme Court, 29 August 2012 (full text)", "url": "https://indiankanoon.org/doc/193792759/", "publisher": "Indian Kanoon (repository of the Supreme Court judgment)", "kind": "repository" },
-    { "id": "kas-hc", "label": "Bombay High Court judgment of 21 February 2011 (repository listing)", "url": "https://indiankanoon.org/doc/1938562/", "publisher": "Indian Kanoon", "kind": "repository" },
-    { "id": "kas-ie", "label": "Indian Express: SC upholds death for Ajmal Kasab, two acquitted", "url": "https://indianexpress.com/article/india/india-others/sc-upholds-death-for-ajmal-kasab-two-acquitted/", "publisher": "The Indian Express", "kind": "news" }
+    {
+      "id": "kas-sc",
+      "label": "Kasab v. State of Maharashtra, Supreme Court, 29 August 2012 (full text)",
+      "url": "https://indiankanoon.org/doc/193792759/",
+      "publisher": "Indian Kanoon (repository of the Supreme Court judgment)",
+      "kind": "repository"
+    },
+    {
+      "id": "kas-hc",
+      "label": "Bombay High Court judgment of 21 February 2011 (repository listing)",
+      "url": "https://indiankanoon.org/doc/1938562/",
+      "publisher": "Indian Kanoon",
+      "kind": "repository"
+    },
+    {
+      "id": "kas-ie",
+      "label": "Indian Express: SC upholds death for Ajmal Kasab, two acquitted",
+      "url": "https://indianexpress.com/article/india/india-others/sc-upholds-death-for-ajmal-kasab-two-acquitted/",
+      "publisher": "The Indian Express",
+      "kind": "news"
+    }
   ],
   "verification": {
     "level": "partly-verified",
@@ -48,9 +93,66 @@
     ]
   },
   "timeline": [
-    { "id": "kas-e1", "courtId": "special-mumbai", "date": "2008-11-26", "datePrecision": "day", "kind": "incident", "title": "Attacks in Mumbai", "detail": "The prosecution concerns the coordinated attacks on Mumbai that began on 26 November 2008, in which 166 people were killed according to the Indian Express report of the verdict.", "sourceIds": ["kas-ie"], "verified": true },
-    { "id": "kas-e2", "courtId": "special-mumbai", "date": "", "datePrecision": "unknown", "kind": "trial-judgment", "title": "Special Court, Mumbai: conviction and sentences", "detail": "The Supreme Court records that the accused had earned five death penalties and an equal number of life terms in prison at trial (para 1). The trial court's date and judge are not captured in this record.", "sourceIds": ["kas-sc"], "verified": true },
-    { "id": "kas-e3", "courtId": "bhc-unspecified", "date": "2011-02-21", "datePrecision": "day", "kind": "final-judgment", "title": "Bombay High Court: death sentence upheld", "detail": "The Bombay High Court judgment of 21 February 2011 is listed in the repository. News reports state that the High Court upheld the trial court's death penalty. The judgment text was not read for this record.", "judgmentId": "bhc-2011-02-21-kasab", "outcome": "appeal-dismissed", "outcomeNote": "As reported; High Court text not read for this record.", "sourceIds": ["kas-hc", "kas-ie"], "verified": true },
-    { "id": "kas-e4", "courtId": "sci", "date": "2012-08-29", "datePrecision": "day", "kind": "final-judgment", "title": "Supreme Court: appeals dismissed", "detail": "A Bench of Aftab Alam and Chandramauli Kr. Prasad JJ. confirmed the death sentence, holding that waging war against the country was the primary offence. The State's appeal concerning two co-accused was also decided in the same judgment; they remained acquitted per the news report.", "caseNumber": "Criminal Appeal Nos. 1899-1900 of 2011", "judgmentId": "sci-2012-08-29-kasab", "outcome": "appeal-dismissed", "outcomeNote": "Death sentence confirmed.", "sourceIds": ["kas-sc", "kas-ie"], "verified": true }
+    {
+      "id": "kas-e1",
+      "courtId": "special-mumbai",
+      "date": "2008-11-26",
+      "datePrecision": "day",
+      "kind": "incident",
+      "title": "Attacks in Mumbai",
+      "detail": "The prosecution concerns the coordinated attacks on Mumbai that began on 26 November 2008, in which 166 people were killed according to the Indian Express report of the verdict.",
+      "sourceIds": [
+        "kas-ie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "kas-e2",
+      "courtId": "special-mumbai",
+      "date": "",
+      "datePrecision": "unknown",
+      "kind": "trial-judgment",
+      "title": "Special Court, Mumbai: conviction and sentences",
+      "detail": "The Supreme Court records that the accused had earned five death penalties and an equal number of life terms in prison at trial (para 1). The trial court's date and judge are not captured in this record.",
+      "sourceIds": [
+        "kas-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "kas-e3",
+      "courtId": "bhc-unspecified",
+      "date": "2011-02-21",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "Bombay High Court: death sentence upheld",
+      "detail": "The Bombay High Court judgment of 21 February 2011 is listed in the repository. News reports state that the High Court upheld the trial court's death penalty. The judgment text was not read for this record.",
+      "judgmentId": "bhc-2011-02-21-kasab",
+      "outcome": "appeal-dismissed",
+      "outcomeNote": "As reported; High Court text not read for this record.",
+      "sourceIds": [
+        "kas-hc",
+        "kas-ie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "kas-e4",
+      "courtId": "sci",
+      "date": "2012-08-29",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "Supreme Court: appeals dismissed",
+      "detail": "A Bench of Aftab Alam and Chandramauli Kr. Prasad JJ. confirmed the death sentence, holding that waging war against the country was the primary offence. The State's appeal concerning two co-accused was also decided in the same judgment; they remained acquitted per the news report.",
+      "caseNumber": "Criminal Appeal Nos. 1899-1900 of 2011",
+      "judgmentId": "sci-2012-08-29-kasab",
+      "outcome": "appeal-dismissed",
+      "outcomeNote": "Death sentence confirmed.",
+      "sourceIds": [
+        "kas-sc",
+        "kas-ie"
+      ],
+      "verified": true
+    }
   ]
 }

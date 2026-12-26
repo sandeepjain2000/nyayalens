@@ -30,6 +30,10 @@ export const outcomeLabel: Record<OutcomeType, string> = {
   'appeal-allowed': 'Appeal allowed',
   'appeal-dismissed': 'Appeal dismissed',
   'modified-or-remanded': 'Judgment modified or remanded',
+  'cert-denied': 'Certiorari denied (not a ruling on the merits)',
+  'cert-granted-decided': 'Certiorari granted and case decided',
+  affirmed: 'Judgment affirmed',
+  'reversed-or-vacated': 'Judgment reversed or vacated',
   other: 'Other order (interim, writ or legislative)',
 }
 
@@ -40,6 +44,10 @@ export const outcomeHelp: Record<OutcomeType, string> = {
   'appeal-allowed': 'The decision below was set aside or reversed.',
   'appeal-dismissed': 'The decision below stands, for the reasons given.',
   'modified-or-remanded': 'Part of the decision was changed, or the matter was sent back for fresh consideration.',
+  'cert-denied': 'The U.S. Supreme Court declined to hear the case. This says nothing about whether the lower court was right.',
+  'cert-granted-decided': 'The Court agreed to hear the case and decided it on the merits.',
+  affirmed: 'The decision below was upheld.',
+  'reversed-or-vacated': 'The decision below was reversed, or vacated (for example for lack of jurisdiction).',
   other: 'An interim stay, a writ judgment or a legislative step that does not fit the appeal categories.',
 }
 

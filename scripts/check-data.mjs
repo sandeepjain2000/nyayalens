@@ -6,11 +6,17 @@ import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'data', 'json')
 const read = (f) => JSON.parse(readFileSync(join(root, f), 'utf8'))
-const courts = read('courts.json'), provisions = read('provisions.json'), precedents = read('precedents.json')
-const judgments = read('judgments.json'), evaluations = read('evaluations.json'), research = read('research.json'), resources = read('resources.json')
+const readBoth = (base) => [...read(`${base}.json`), ...read(`${base}.us-ca.json`)]
+const errors0 = []
+const courts = readBoth('courts'), provisions = readBoth('provisions'), precedents = readBoth('precedents')
+const judgments = readBoth('judgments'), evaluations = read('evaluations.json'), research = readBoth('research'), resources = readBoth('resources')
+const REGIONS = new Set(['IN-MH', 'US-CA'])
+for (const [xs, l] of [[courts, 'court'], [provisions, 'provision'], [precedents, 'precedent'], [research, 'research'], [resources, 'resource']]) {
+  for (const x of xs) if (!REGIONS.has(x.region)) errors0.push(`${l} ${x.id}: bad or missing region`)
+}
 const cases = readdirSync(join(root, 'cases')).filter((f) => f.endsWith('.json')).map((f) => ({ file: f, ...read(`cases/${f}`) }))
 
-const errors = []
+const errors = errors0
 const err = (m) => errors.push(m)
 const ids = (xs) => new Set(xs.map((x) => x.id))
 const dup = (xs, label) => { const seen = new Set(); xs.forEach((x) => { if (seen.has(x.id)) err(`duplicate ${label} id: ${x.id}`); seen.add(x.id) }) }
@@ -18,10 +24,16 @@ const dup = (xs, label) => { const seen = new Set(); xs.forEach((x) => { if (see
 for (const [xs, l] of [[courts, 'court'], [provisions, 'provision'], [precedents, 'precedent'], [judgments, 'judgment'], [evaluations, 'evaluation'], [cases, 'case']]) dup(xs, l)
 const courtIds = ids(courts), provIds = ids(provisions), precIds = ids(precedents), judgIds = ids(judgments), caseIds = ids(cases)
 
-if (cases.length < 10) err(`need at least 10 cases, found ${cases.length}`)
+if (cases.filter((c) => c.region === 'IN-MH').length < 10) err('need at least 10 Maharashtra cases')
+if (cases.filter((c) => c.region === 'US-CA').length < 8) err('need at least 8 California cases')
+const courtRegion = new Map(courts.map((c) => [c.id, c.region]))
+const provRegion = new Map(provisions.map((p) => [p.id, p.region]))
 
 for (const c of cases) {
   const where = `case ${c.id}`
+  if (!REGIONS.has(c.region)) err(`${where}: bad or missing region`)
+  for (const id of c.courtIds) if (courtRegion.get(id) !== c.region) err(`${where}: court ${id} is not in region ${c.region}`)
+  for (const id of c.provisionIds) if (provRegion.get(id) !== c.region) err(`${where}: provision ${id} is not in region ${c.region}`)
   if (c.file !== `${c.id}.json`) err(`${where}: file name ${c.file} does not match id`)
   for (const id of c.courtIds) if (!courtIds.has(id)) err(`${where}: unknown court ${id}`)
   if (!courtIds.has(c.originCourtId)) err(`${where}: unknown originCourtId`)

@@ -1,28 +1,59 @@
 {
   "id": "state-of-maharashtra-v-praful-desai",
+  "region": "IN-MH",
   "title": "State of Maharashtra v. Dr. Praful B. Desai (evidence by video conferencing under Section 273 CrPC)",
   "shortTitle": "State of Maharashtra v. Praful B. Desai",
   "caseNumber": "Criminal Appeals against the Bombay High Court judgment of 23/24 April 2001 (numbers not captured)",
   "caseNumbers": [
-    { "courtId": "trial-unspecified", "number": "Number not captured", "role": "Trial court permitted evidence by video conferencing (per case notes)" },
-    { "courtId": "bhc-unspecified", "number": "Number not captured", "role": "Judgment dated 23rd/24th April 2001" },
-    { "courtId": "sci", "number": "Number not captured", "role": "Judgment of 1 April 2003" }
+    {
+      "courtId": "trial-unspecified",
+      "number": "Number not captured",
+      "role": "Trial court permitted evidence by video conferencing (per case notes)"
+    },
+    {
+      "courtId": "bhc-unspecified",
+      "number": "Number not captured",
+      "role": "Judgment dated 23rd/24th April 2001"
+    },
+    {
+      "courtId": "sci",
+      "number": "Number not captured",
+      "role": "Judgment of 1 April 2003"
+    }
   ],
   "domain": "Criminal",
   "category": "Criminal procedure and evidence",
   "state": "Maharashtra",
   "districts": [],
   "originCourtId": "trial-unspecified",
-  "courtIds": ["trial-unspecified", "bhc-unspecified", "sci"],
-  "petitioners": ["State of Maharashtra"],
-  "respondents": ["Dr. Praful B. Desai"],
+  "courtIds": [
+    "trial-unspecified",
+    "bhc-unspecified",
+    "sci"
+  ],
+  "petitioners": [
+    "State of Maharashtra"
+  ],
+  "respondents": [
+    "Dr. Praful B. Desai"
+  ],
   "filingDate": null,
   "decisionDate": "2003-04-01",
   "status": "Concluded",
   "statusDetail": "Decided by the Supreme Court on 1 April 2003. Later legislative treatment of electronic evidence and the BNSS provisions are not covered in this record.",
-  "acts": ["Code of Criminal Procedure, 1973"],
-  "provisionIds": ["crpc-273"],
-  "keywords": ["video conferencing", "Section 273", "presence of the accused", "evidence", "criminal trial"],
+  "acts": [
+    "Code of Criminal Procedure, 1973"
+  ],
+  "provisionIds": [
+    "crpc-273"
+  ],
+  "keywords": [
+    "video conferencing",
+    "Section 273",
+    "presence of the accused",
+    "evidence",
+    "criminal trial"
+  ],
   "judges": [],
   "summary": "The trial court allowed evidence to be recorded by video conferencing. The Bombay High Court held, on an interpretation of Section 273 CrPC, that evidence in a criminal trial must be recorded in the physical presence of the accused. The Supreme Court heard the State's appeals and recognised video conferencing as a valid method of recording witness evidence.",
   "issues": [
@@ -31,9 +62,27 @@
   ],
   "hasAnalysis": false,
   "sources": [
-    { "id": "praf-sc", "label": "State of Maharashtra v. Dr. Praful B. Desai, Supreme Court, 1 April 2003 (full text)", "url": "https://indiankanoon.org/doc/560467", "publisher": "Indian Kanoon (repository of the Supreme Court judgment)", "kind": "repository" },
-    { "id": "praf-sci", "label": "Supreme Court of India judgment PDF", "url": "https://api.sci.gov.in/jonew/judis/19114.pdf", "publisher": "Supreme Court of India", "kind": "official" },
-    { "id": "praf-drishti", "label": "Drishti Judiciary case note (2003) 4 SCC 601", "url": "https://www.drishtijudiciary.com/indian-evidence-act/State%20of%20Maharashtra%20v.%20Prafulla%20B.%20Desai%20(Dr.)%20(2003)%204%20SCC%20601", "publisher": "Drishti Judiciary", "kind": "reference" }
+    {
+      "id": "praf-sc",
+      "label": "State of Maharashtra v. Dr. Praful B. Desai, Supreme Court, 1 April 2003 (full text)",
+      "url": "https://indiankanoon.org/doc/560467",
+      "publisher": "Indian Kanoon (repository of the Supreme Court judgment)",
+      "kind": "repository"
+    },
+    {
+      "id": "praf-sci",
+      "label": "Supreme Court of India judgment PDF",
+      "url": "https://api.sci.gov.in/jonew/judis/19114.pdf",
+      "publisher": "Supreme Court of India",
+      "kind": "official"
+    },
+    {
+      "id": "praf-drishti",
+      "label": "Drishti Judiciary case note (2003) 4 SCC 601",
+      "url": "https://www.drishtijudiciary.com/indian-evidence-act/State%20of%20Maharashtra%20v.%20Prafulla%20B.%20Desai%20(Dr.)%20(2003)%204%20SCC%20601",
+      "publisher": "Drishti Judiciary",
+      "kind": "reference"
+    }
   ],
   "verification": {
     "level": "partly-verified",
@@ -49,8 +98,51 @@
     ]
   },
   "timeline": [
-    { "id": "praf-e1", "courtId": "trial-unspecified", "date": "", "datePrecision": "unknown", "kind": "interim-order", "title": "Trial court allows evidence by video conferencing", "detail": "Per the case note, the trial court allowed video conferencing for a witness. The court and date are not captured.", "sourceIds": ["praf-drishti"], "verified": true },
-    { "id": "praf-e2", "courtId": "bhc-unspecified", "date": "2001-04-23", "datePrecision": "day", "kind": "final-judgment", "title": "Bombay High Court: video-conference evidence not permitted", "detail": "The High Court, on an interpretation of Section 273 CrPC, held that evidence could not be recorded by video conferencing. The Supreme Court records the judgment as dated 23rd/24th April 2001.", "judgmentId": "bhc-2001-04-23-praful-desai", "outcome": "other", "outcomeNote": "Reversed by the Supreme Court.", "sourceIds": ["praf-sc"], "verified": true },
-    { "id": "praf-e3", "courtId": "sci", "date": "2003-04-01", "datePrecision": "day", "kind": "final-judgment", "title": "Supreme Court: video conferencing recognised", "detail": "The State's appeals were against the High Court judgment. The Supreme Court held that evidence may be recorded by video conferencing in a criminal trial (case notes).", "judgmentId": "sci-2003-04-01-praful-desai", "outcome": "appeal-allowed", "outcomeNote": "High Court judgment not sustained on the Section 273 question.", "sourceIds": ["praf-sc", "praf-drishti"], "verified": true }
+    {
+      "id": "praf-e1",
+      "courtId": "trial-unspecified",
+      "date": "",
+      "datePrecision": "unknown",
+      "kind": "interim-order",
+      "title": "Trial court allows evidence by video conferencing",
+      "detail": "Per the case note, the trial court allowed video conferencing for a witness. The court and date are not captured.",
+      "sourceIds": [
+        "praf-drishti"
+      ],
+      "verified": true
+    },
+    {
+      "id": "praf-e2",
+      "courtId": "bhc-unspecified",
+      "date": "2001-04-23",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "Bombay High Court: video-conference evidence not permitted",
+      "detail": "The High Court, on an interpretation of Section 273 CrPC, held that evidence could not be recorded by video conferencing. The Supreme Court records the judgment as dated 23rd/24th April 2001.",
+      "judgmentId": "bhc-2001-04-23-praful-desai",
+      "outcome": "other",
+      "outcomeNote": "Reversed by the Supreme Court.",
+      "sourceIds": [
+        "praf-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "praf-e3",
+      "courtId": "sci",
+      "date": "2003-04-01",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "Supreme Court: video conferencing recognised",
+      "detail": "The State's appeals were against the High Court judgment. The Supreme Court held that evidence may be recorded by video conferencing in a criminal trial (case notes).",
+      "judgmentId": "sci-2003-04-01-praful-desai",
+      "outcome": "appeal-allowed",
+      "outcomeNote": "High Court judgment not sustained on the Section 273 question.",
+      "sourceIds": [
+        "praf-sc",
+        "praf-drishti"
+      ],
+      "verified": true
+    }
   ]
 }

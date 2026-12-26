@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { repo } from '../data'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
 import { useCourtMap } from '../lib/useCourts'
+import { useRegion } from '../lib/RegionContext'
 import { dimensionLabel, dimensionLetter, dimensionOrder, formatLooseDate } from '../lib/format'
 import { CaseLadder } from '../components/CaseLadder'
 import { ProgressionDiagram } from '../components/ProgressionDiagram'
@@ -23,12 +24,13 @@ const CARDS: Record<Dimension, string> = {
 export default function Home() {
   useDocumentTitle('')
   const courts = useCourtMap()
-  const { data: cases } = useAsync(() => repo.listCases(), [])
-  const { data: research } = useAsync(() => repo.listResearch(), [])
-  const { data: provisions } = useAsync(() => repo.listProvisions(), [])
-  const { data: evals } = useAsync(() => repo.listEvaluations(), [])
+  const { region, info } = useRegion()
+  const { data: cases } = useAsync(() => repo.listCases(region), [region])
+  const { data: research } = useAsync(() => repo.listResearch(region), [region])
+  const { data: provisions } = useAsync(() => repo.listProvisions(region), [region])
+  const { data: evals } = useAsync(() => repo.listEvaluations(region), [region])
 
-  const featured = cases?.find((c) => c.id === 'attorney-general-v-satish')
+  const featured = cases?.find((c) => c.id === info.featuredCaseId)
   // count only courts the sources actually name (not the "unspecified" placeholders)
   const courtCount = new Set((cases ?? []).flatMap((c) => c.courtIds).filter((id) => !id.endsWith('unspecified'))).size
 
@@ -37,7 +39,7 @@ export default function Home() {
       <section className="paper grain relative overflow-hidden border-b border-rule">
         <Container className="relative z-10 grid gap-10 py-12 sm:py-16 lg:grid-cols-[1.35fr_1fr] lg:items-center">
           <div>
-            <p className="eyebrow rise">Maharashtra · Bombay High Court to the Supreme Court</p>
+            <p className="eyebrow rise">{info.eyebrow}</p>
             <h1 className="rise rise-2 mt-4 text-[2.35rem] font-medium leading-[1.05] text-navy-900 sm:text-[3.6rem]">
               Understanding Justice Through <span className="italic text-gold-600">Independent</span> Legal Analysis
             </h1>
@@ -46,7 +48,7 @@ export default function Home() {
             </p>
             <div className="rise rise-4 mt-8"><SearchPanel /></div>
             <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-1 text-sm text-muted">
-              <li><span className="font-semibold text-navy-800">{cases?.length ?? '…'}</span> real cases tracked</li>
+              <li><span className="font-semibold text-navy-800">{cases?.length ?? '…'}</span> real cases tracked in {info.short}</li>
               <li><span className="font-semibold text-navy-800">{courtCount || '…'}</span> courts across 3 levels</li>
               <li><span className="font-semibold text-navy-800">{evals?.length ?? '…'}</span> worked AI evaluations</li>
               <li><span className="font-semibold text-navy-800">{provisions?.length ?? '…'}</span> provisions with version dates</li>
@@ -84,9 +86,9 @@ export default function Home() {
       <section className="border-y border-rule bg-paper-2/70 py-16">
         <Container>
           <SectionTitle eyebrow="Case progression" title="How a matter climbs the courts">
-            District Court, appellate court where applicable, Bombay High Court, then the Supreme Court. Cases can also start in the High Court.
+            {info.progression.map((s) => s.title).join(', then ')}.
           </SectionTitle>
-          <ProgressionDiagram />
+          <ProgressionDiagram region={region} />
           <p className="mt-6"><Link to="/tracker" className="btn">Open the Case Tracker</Link></p>
         </Container>
       </section>

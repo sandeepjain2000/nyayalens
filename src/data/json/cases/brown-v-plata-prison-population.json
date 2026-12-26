@@ -1,0 +1,59 @@
+{
+  "id": "brown-v-plata-prison-population",
+  "region": "US-CA",
+  "title": "Brown v. Plata (California prison overcrowding and the Eighth Amendment)",
+  "shortTitle": "Brown v. Plata (California prisons)",
+  "caseNumber": "No. 09-1233 (U.S. Supreme Court); Coleman v. Brown and Plata v. Brown (federal district courts)",
+  "caseNumbers": [
+    { "courtId": "three-judge-cal", "number": "Coleman v. Brown (filed 1990) and Plata v. Brown (filed 2001), consolidated before a three-judge court", "role": "Population limit ordered" },
+    { "courtId": "scotus", "number": "No. 09-1233", "role": "Direct appeal; argued November 30, 2010; decided May 23, 2011" }
+  ],
+  "domain": "Constitutional",
+  "category": "Prisons and the Eighth Amendment",
+  "state": "California",
+  "districts": [],
+  "originCourtId": "three-judge-cal",
+  "courtIds": ["three-judge-cal", "scotus"],
+  "petitioners": ["Edmund G. Brown, Jr., Governor of California, and other state officials"],
+  "respondents": ["Marciano Plata and other prisoners (class members)"],
+  "filingDate": "1990",
+  "decisionDate": "2011-05-23",
+  "status": "Concluded",
+  "statusDetail": "The Supreme Court affirmed the three-judge court's order on 23 May 2011.",
+  "acts": ["Constitution of the United States", "Prison Litigation Reform Act of 1995"],
+  "provisionIds": ["us-amend-8", "us-amend-14", "usc-18-3626", "usc-28-1253"],
+  "keywords": ["prison overcrowding", "Eighth Amendment", "PLRA", "three-judge court", "population limit", "receiver"],
+  "judges": [],
+  "summary": "Two long-running federal class actions, one about mental health care (Coleman, filed 1990) and one about medical care (Plata, filed 2001), found that overcrowding in California prisons was the primary cause of constitutionally inadequate care. A three-judge federal court ordered California to reduce its prison population to 137.5% of design capacity within two years. The Supreme Court affirmed on direct appeal.",
+  "issues": [
+    "Whether overcrowding was the primary cause of the continuing Eighth Amendment violations.",
+    "Whether a population limit was necessary, narrowly drawn and the least intrusive means under the Prison Litigation Reform Act.",
+    "Whether the three-judge court gave proper weight to public safety."
+  ],
+  "hasAnalysis": false,
+  "sources": [
+    { "id": "plata-justia", "label": "Brown v. Plata, 563 U.S. 493 (2011), syllabus and opinion", "url": "https://supreme.justia.com/cases/federal/us/563/493/", "publisher": "Justia", "kind": "repository" },
+    { "id": "plata-lii", "label": "Brown v. Plata, No. 09-1233, opinion text", "url": "https://www.law.cornell.edu/supremecourt/text/09-1233", "publisher": "Cornell Legal Information Institute", "kind": "repository" },
+    { "id": "plata-slip", "label": "Slip opinion and syllabus (23 May 2011)", "url": "https://media.scpr.org/documents/2011/05/23/09-1233.pdf", "publisher": "Southern California Public Radio (copy of the Supreme Court slip opinion)", "kind": "repository" }
+  ],
+  "verification": {
+    "level": "partly-verified",
+    "checkedOn": "2026-12-07",
+    "notes": [
+      "The filing years, the consolidation before a three-judge court, the 137.5% limit, the receiver (2005), the argument and decision dates and the outcome come from the syllabus and Cornell and Justia listings.",
+      "The opinions themselves were not read in full for this record."
+    ],
+    "unverified": [
+      "Date and judges of the three-judge court's order.",
+      "Author and vote of the Supreme Court opinion.",
+      "Subsequent compliance and later orders."
+    ]
+  },
+  "timeline": [
+    { "id": "plata-e1", "courtId": "three-judge-cal", "date": "1990", "datePrecision": "year", "kind": "filing", "title": "Coleman v. Brown filed (mental health care)", "detail": "The district court later found that prisoners with serious mental illness did not receive minimal, adequate care.", "sourceIds": ["plata-slip"], "verified": true },
+    { "id": "plata-e2", "courtId": "three-judge-cal", "date": "2001", "datePrecision": "year", "kind": "filing", "title": "Plata v. Brown filed (medical care)", "detail": "The State conceded that deficiencies in prison medical care violated prisoners' Eighth Amendment rights and stipulated to a remedial injunction.", "sourceIds": ["plata-justia"], "verified": true },
+    { "id": "plata-e3", "courtId": "three-judge-cal", "date": "2005", "datePrecision": "year", "kind": "interim-order", "title": "Receiver appointed over prison medical care", "detail": "When the State had not complied with the injunction by 2005, the court appointed a Receiver to oversee remedial efforts.", "sourceIds": ["plata-justia"], "verified": true },
+    { "id": "plata-e4", "courtId": "three-judge-cal", "date": "", "datePrecision": "unknown", "kind": "final-judgment", "title": "Three-judge court orders a population reduction", "detail": "The judges in both actions asked for a three-judge court, the cases were consolidated, and after testimony and findings of fact the court ordered California to reduce its prison population to 137.5% of design capacity within two years.", "outcome": "other", "outcomeNote": "Order under the Prison Litigation Reform Act.", "sourceIds": ["plata-lii"], "verified": true },
+    { "id": "plata-e5", "courtId": "scotus", "date": "2011-05-23", "datePrecision": "day", "kind": "final-judgment", "title": "U.S. Supreme Court affirms", "detail": "On direct appeal the Court held that overcrowding was the primary cause of the violations, that the evidence supported a population limit as necessary, and that the order was narrowly drawn and the least intrusive means (SCOTUSblog summary of the holding).", "caseNumber": "No. 09-1233", "outcome": "affirmed", "outcomeNote": "Three-judge court's order affirmed.", "judgmentId": "scotus-2011-05-23-plata", "sourceIds": ["plata-justia", "plata-lii"], "verified": true }
+  ]
+}

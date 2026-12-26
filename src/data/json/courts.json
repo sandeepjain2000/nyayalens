@@ -1,6 +1,8 @@
 [
   {
     "id": "sci",
+    "region": "IN-MH",
+    "tier": "Supreme Court",
     "name": "Supreme Court of India",
     "shortName": "Supreme Court",
     "level": "supreme",
@@ -11,6 +13,8 @@
   },
   {
     "id": "bhc-mumbai",
+    "region": "IN-MH",
+    "tier": "High Court",
     "name": "High Court of Judicature at Bombay (Principal Seat)",
     "shortName": "Bombay HC, Mumbai",
     "level": "high",
@@ -21,6 +25,8 @@
   },
   {
     "id": "bhc-nagpur",
+    "region": "IN-MH",
+    "tier": "High Court",
     "name": "High Court of Judicature at Bombay, Nagpur Bench",
     "shortName": "Bombay HC, Nagpur Bench",
     "level": "high",
@@ -31,6 +37,8 @@
   },
   {
     "id": "bhc-aurangabad",
+    "region": "IN-MH",
+    "tier": "High Court",
     "name": "High Court of Judicature at Bombay, Aurangabad Bench",
     "shortName": "Bombay HC, Aurangabad Bench",
     "level": "high",
@@ -41,6 +49,8 @@
   },
   {
     "id": "special-mumbai",
+    "region": "IN-MH",
+    "tier": "District / trial court",
     "name": "Special Courts at Mumbai (trial level)",
     "shortName": "Special Court, Mumbai",
     "level": "district",
@@ -51,6 +61,8 @@
   },
   {
     "id": "sessions-nagpur",
+    "region": "IN-MH",
+    "tier": "District / trial court",
     "name": "Sessions Court, Nagpur (Special POCSO / Extra Joint Additional Sessions Judge)",
     "shortName": "Sessions Court, Nagpur",
     "level": "district",
@@ -61,6 +73,8 @@
   },
   {
     "id": "sessions-gadchiroli",
+    "region": "IN-MH",
+    "tier": "District / trial court",
     "name": "Sessions Court, Gadchiroli",
     "shortName": "Sessions Court, Gadchiroli",
     "level": "district",
@@ -71,6 +85,8 @@
   },
   {
     "id": "jmfc-nagpur",
+    "region": "IN-MH",
+    "tier": "District / trial court",
     "name": "Court of the Judicial Magistrate First Class, Nagpur",
     "shortName": "JMFC, Nagpur",
     "level": "district",
@@ -81,6 +97,8 @@
   },
   {
     "id": "jmfc-aurangabad",
+    "region": "IN-MH",
+    "tier": "District / trial court",
     "name": "Court of the Judicial Magistrate First Class, Aurangabad",
     "shortName": "JMFC, Aurangabad",
     "level": "district",
@@ -91,6 +109,8 @@
   },
   {
     "id": "bhc-unspecified",
+    "region": "IN-MH",
+    "tier": "High Court",
     "name": "High Court of Judicature at Bombay (seat not specified in the sources checked)",
     "shortName": "Bombay HC (seat not stated)",
     "level": "high",
@@ -101,6 +121,8 @@
   },
   {
     "id": "trial-unspecified",
+    "region": "IN-MH",
+    "tier": "District / trial court",
     "name": "Trial court (court not identified in the sources checked)",
     "shortName": "Trial court (unspecified)",
     "level": "district",

@@ -1,12 +1,14 @@
 import { Link } from 'react-router-dom'
 import type { CaseRecord, Court, CourtLevel } from '../types'
-import { formatDate, levelLabel } from '../lib/format'
+import { formatDate } from '../lib/format'
+import { REGIONS } from '../lib/regions'
 import { OutcomeBadge } from './ui'
 
 const LEVELS: CourtLevel[] = ['district', 'high', 'supreme']
 
 /** Hero visual: a real tracked case climbing district -> High Court -> Supreme Court. All text comes from the case record. */
 export function CaseLadder({ c, courts }: { c: CaseRecord; courts: Map<string, Court> }) {
+  const levelLabel = REGIONS[c.region].levelLabels
   const rungs = LEVELS.map((level) => {
     const evs = c.timeline.filter((e) => courts.get(e.courtId)?.level === level && (e.kind === 'trial-judgment' || e.kind === 'final-judgment'))
     // trial level: the case's own first trial judgment (linked matters come later); appellate levels: the latest judgment

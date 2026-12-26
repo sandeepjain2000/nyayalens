@@ -1,9 +1,12 @@
 import { Link, useParams } from 'react-router-dom'
 import { repo } from '../data'
+import { useEffect } from 'react'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
+import { useRegion } from '../lib/RegionContext'
 import { useCourtMap } from '../lib/useCourts'
 import { formatDate, formatLooseDate } from '../lib/format'
 import { appealPath } from '../components/CaseCard'
+import { JudgmentDiscussions } from '../community/JudgmentDiscussions'
 import { Timeline } from '../components/Timeline'
 import { BackLink, Container, DefList, Disclaimer, Empty, LevelChip, Loading, SourceLink, VerificationBadge } from '../components/ui'
 
@@ -15,6 +18,8 @@ export default function CaseDetail() {
   const { data: provisions } = useAsync(() => repo.listProvisions(), [])
   const { data: evaluation } = useAsync(() => repo.getEvaluationForCase(id), [id])
   useDocumentTitle(c?.shortTitle ?? 'Case')
+  const { region, setRegion } = useRegion()
+  useEffect(() => { if (c && c.region !== region) setRegion(c.region) }, [c, region, setRegion])
 
   if (loading) return <Container className="py-12"><Loading /></Container>
   if (!c) return <Container className="py-12"><Empty title="Case not found"><Link className="font-semibold text-navy-700" to="/search">Back to search</Link></Empty></Container>
@@ -78,7 +83,7 @@ export default function CaseDetail() {
           <section>
             <h2 className="text-2xl text-navy-900">Key proceedings</h2>
             <p className="mt-1 text-sm text-muted">The interactive version, with court-level filters, is in the <Link to={`/tracker/${c.id}`} className="font-semibold text-navy-700">Case Tracker</Link>.</p>
-            <div className="mt-4"><Timeline events={c.timeline} courts={courts} sources={c.sources} /></div>
+            <div className="mt-4"><Timeline events={c.timeline} courts={courts} sources={c.sources} region={c.region} /></div>
           </section>
 
           <section>
@@ -125,6 +130,8 @@ export default function CaseDetail() {
               {provs.length === 0 && <li className="text-sm text-muted">No specific provisions are catalogued for this case. Acts: {c.acts.join('; ')}.</li>}
             </ul>
           </section>
+
+          <JudgmentDiscussions caseId={c.id} />
 
           <Disclaimer compact />
         </div>

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
-import type { Court, CourtLevel, Source, TimelineEvent } from '../types'
-import { formatDate, kindLabel, levelLabel, outcomeHelp } from '../lib/format'
+import type { Court, CourtLevel, RegionId, Source, TimelineEvent } from '../types'
+import { formatDate, kindLabel, outcomeHelp } from '../lib/format'
+import { REGIONS } from '../lib/regions'
 import { LevelChip, OutcomeBadge } from './ui'
 
 const railColor: Record<CourtLevel, string> = {
@@ -13,11 +14,13 @@ interface Props {
   events: TimelineEvent[]
   courts: Map<string, Court>
   sources: Source[]
+  region: RegionId
   defaultOpenId?: string
 }
 
 /** Interactive judicial timeline: filter by court level, expand any event for detail, sources and verification state. */
-export function Timeline({ events, courts, sources, defaultOpenId }: Props) {
+export function Timeline({ events, courts, sources, region, defaultOpenId }: Props) {
+  const levelLabel = REGIONS[region].levelLabels
   const [open, setOpen] = useState<Set<string>>(new Set(defaultOpenId ? [defaultOpenId] : events.length ? [events[events.length - 1].id] : []))
   const [levels, setLevels] = useState<Set<CourtLevel>>(new Set(['district', 'high', 'supreme']))
   const srcMap = useMemo(() => new Map(sources.map((s) => [s.id, s])), [sources])

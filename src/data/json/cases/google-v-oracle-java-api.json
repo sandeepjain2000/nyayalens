@@ -1,0 +1,57 @@
+{
+  "id": "google-v-oracle-java-api",
+  "region": "US-CA",
+  "title": "Google LLC v. Oracle America, Inc. (copying of the Java API and fair use)",
+  "shortTitle": "Google LLC v. Oracle America",
+  "caseNumber": "No. 18-956 (U.S. Supreme Court)",
+  "caseNumbers": [
+    { "courtId": "nd-cal", "number": "Number not captured", "role": "Trial; jury verdict for Google on fair use (as described by the Supreme Court)" },
+    { "courtId": "fed-cir", "number": "Number not captured", "role": "Appeals: copyrightability, then fair use" },
+    { "courtId": "scotus", "number": "No. 18-956", "role": "Certiorari; decided April 5, 2021" }
+  ],
+  "domain": "Civil",
+  "category": "Copyright and software",
+  "state": "California",
+  "districts": [],
+  "originCourtId": "nd-cal",
+  "courtIds": ["nd-cal", "fed-cir", "scotus"],
+  "petitioners": ["Google LLC"],
+  "respondents": ["Oracle America, Inc."],
+  "filingDate": null,
+  "decisionDate": "2021-04-05",
+  "status": "Concluded",
+  "statusDetail": "Decided 5 April 2021: the Supreme Court held Google's copying of the Java SE API declaring code was a fair use as a matter of law, reversed the Federal Circuit and remanded.",
+  "acts": ["Copyright Act, Title 17, United States Code"],
+  "provisionIds": ["usc-17-107"],
+  "keywords": ["copyright", "fair use", "API", "software", "Android", "Java SE", "Federal Circuit"],
+  "judges": ["Breyer J. (opinion of the Court, 6-2)"],
+  "summary": "Oracle owns a copyright in Java SE. To let programmers who knew Java work on its new Android platform, Google copied roughly 11,500 lines of declaring code from the Java SE API. The Federal Circuit held the copied lines copyrightable. After a jury found for Google on fair use, the Federal Circuit reversed, holding the copying was not a fair use as a matter of law. The Supreme Court, 6-2, held it was a fair use and reversed.",
+  "issues": [
+    "Whether Google's copying of the Java SE API's declaring code was a fair use under 17 U.S.C. 107.",
+    "The Court assumed without deciding that the code was copyrightable."
+  ],
+  "hasAnalysis": false,
+  "sources": [
+    { "id": "goog-justia", "label": "Google LLC v. Oracle America, Inc., No. 18-956, syllabus and opinion", "url": "https://supreme.justia.com/cases/federal/us/593/18-956/", "publisher": "Justia", "kind": "repository" },
+    { "id": "goog-sc", "label": "Opinion of the Court (supremecourt.gov PDF)", "url": "https://www.supremecourt.gov/opinions/20pdf/18-956diff_n6p1.pdf", "publisher": "Supreme Court of the United States", "kind": "official" },
+    { "id": "goog-crs", "label": "Congressional Research Service: Supreme Court rules for Google in software copyright case", "url": "https://www.congress.gov/crs-product/LSB10597", "publisher": "Congressional Research Service", "kind": "reference" }
+  ],
+  "verification": {
+    "level": "partly-verified",
+    "checkedOn": "2026-12-07",
+    "notes": [
+      "The quantum of code copied, the Federal Circuit's two rulings, the jury's fair-use verdict, the 6-2 vote, Justice Breyer's authorship and the decision date come from the syllabus, the Court's own PDF snippet and a Congressional Research Service summary.",
+      "The opinions were not read in full for this record."
+    ],
+    "unverified": [
+      "That the case was tried in the Northern District of California (the usual account; not shown in the sources checked).",
+      "Dates and numbers of the trial and Federal Circuit decisions.",
+      "The final U.S. Reports citation (cited here as No. 18-956, 141 S. Ct. 1183 per a WIPO listing)."
+    ]
+  },
+  "timeline": [
+    { "id": "goog-e1", "courtId": "nd-cal", "date": "", "datePrecision": "unknown", "kind": "trial-judgment", "title": "Trial court (Northern District of California, not verified): jury finds fair use", "detail": "The Supreme Court records that a jury found for Google on fair use. The court and date of the trial are not confirmed in the sources checked.", "outcome": "other", "outcomeNote": "Jury verdict for Google.", "sourceIds": ["goog-justia"], "verified": false },
+    { "id": "goog-e2", "courtId": "fed-cir", "date": "", "datePrecision": "unknown", "kind": "final-judgment", "title": "Federal Circuit: copyrightable, and copying not fair use", "detail": "The Federal Circuit held the copied lines copyrightable. After the jury verdict for Google on fair use it reversed, concluding Google's copying was not a fair use as a matter of law.", "outcome": "reversed-or-vacated", "outcomeNote": "Jury verdict for Google reversed.", "sourceIds": ["goog-justia"], "verified": true },
+    { "id": "goog-e3", "courtId": "scotus", "date": "2021-04-05", "datePrecision": "day", "kind": "final-judgment", "title": "U.S. Supreme Court: fair use as a matter of law", "detail": "In a 6-2 decision written by Justice Breyer the Court held that Google's copying of about 11,500 lines of declaring Java code was a fair use as a matter of law and not copyright infringement, reversing the Federal Circuit and remanding.", "caseNumber": "No. 18-956", "outcome": "reversed-or-vacated", "outcomeNote": "Federal Circuit judgment reversed; remanded.", "judgmentId": "scotus-2021-04-05-google-oracle", "sourceIds": ["goog-justia", "goog-sc", "goog-crs"], "verified": true }
+  ]
+}

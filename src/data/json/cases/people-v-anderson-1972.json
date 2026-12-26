@@ -1,0 +1,55 @@
+{
+  "id": "people-v-anderson-1972",
+  "region": "US-CA",
+  "title": "People v. Anderson (1972): the death penalty under the California Constitution",
+  "shortTitle": "People v. Anderson (1972)",
+  "caseNumber": "(1972) 6 Cal.3d 628; 100 Cal.Rptr. 152; 493 P.2d 880",
+  "caseNumbers": [
+    { "courtId": "ca-supreme", "number": "6 Cal.3d 628; 100 Cal.Rptr. 152; 493 P.2d 880", "role": "Decided February 18, 1972" }
+  ],
+  "domain": "Criminal",
+  "category": "Capital punishment and the state constitution",
+  "state": "California",
+  "districts": [],
+  "originCourtId": "ca-superior-unspecified",
+  "courtIds": ["ca-superior-unspecified", "ca-supreme", "scotus"],
+  "petitioners": ["Robert Page Anderson"],
+  "respondents": ["The People of the State of California"],
+  "filingDate": null,
+  "decisionDate": "1972-02-18",
+  "status": "Concluded at Supreme Court, legislative follow-up",
+  "statusDetail": "The California Supreme Court's decision rested on the state constitution. The U.S. Supreme Court denied the State's petition for certiorari. A voter-approved constitutional amendment (Proposition 17) in November 1972 is reported to have reinstated capital punishment.",
+  "acts": ["Constitution of the State of California"],
+  "provisionIds": ["ca-const-1-6"],
+  "keywords": ["death penalty", "cruel or unusual punishment", "state constitution", "adequate state ground", "Proposition 17", "certiorari denied"],
+  "judges": ["Wright C.J., Tobriner, Mosk, Burke, Sullivan and McComb JJ. (per a secondary source)"],
+  "summary": "A jury found Robert Page Anderson guilty of first degree murder, attempted murder of three men and first degree robbery, and fixed the penalty at death for the murder. The California Supreme Court declared that imposing the death penalty under the then-existing statutes was cruel or unusual punishment under Article I, section 6 of the California Constitution. The U.S. Supreme Court denied the State's petition, noting the decision rested on an adequate state ground.",
+  "issues": [
+    "Whether the death penalty under California's then-existing statutes was cruel or unusual punishment under the California Constitution."
+  ],
+  "hasAnalysis": false,
+  "sources": [
+    { "id": "and-justia", "label": "People v. Anderson, 6 Cal.3d 628 (1972)", "url": "https://law.justia.com/cases/california/supreme-court/3d/6/628.html", "publisher": "Justia", "kind": "repository" },
+    { "id": "and-aikens", "label": "Aikens v. California, 406 U.S. 813: describes Anderson and the denial of certiorari", "url": "https://supreme.justia.com/cases/federal/us/406/813/", "publisher": "Justia", "kind": "repository" },
+    { "id": "and-wiki", "label": "People v. Anderson (summary, Proposition 17)", "url": "https://en.wikipedia.org/wiki/People_v._Anderson", "publisher": "Wikipedia", "kind": "reference" }
+  ],
+  "verification": {
+    "level": "partly-verified",
+    "checkedOn": "2026-12-07",
+    "notes": [
+      "The facts of the conviction, the holding under Article I, section 6, the citations, and the denial of certiorari because the decision rested on an adequate state ground were read from the Justia listings.",
+      "The Proposition 17 follow-up and the bench are from secondary sources. The opinions were not read in full for this record."
+    ],
+    "unverified": [
+      "The trial court and county and the date of the verdict.",
+      "Citation of the certiorari denial and the date of that order.",
+      "The effective date and text of Proposition 17."
+    ]
+  },
+  "timeline": [
+    { "id": "and-e1", "courtId": "ca-superior-unspecified", "date": "", "datePrecision": "unknown", "kind": "trial-judgment", "title": "Jury verdict and death sentence", "detail": "A jury found Anderson guilty of first degree murder, attempted murder of three men and first degree robbery, and fixed the penalty at death for the murder. The trial court's county and date are not captured.", "sourceIds": ["and-justia"], "verified": true },
+    { "id": "and-e2", "courtId": "ca-supreme", "date": "1972-02-18", "datePrecision": "day", "kind": "final-judgment", "title": "California Supreme Court: death penalty cruel or unusual under the state constitution", "detail": "The Court held that imposing the death penalty under the then-existing statutes violated Article I, section 6 of the California Constitution, which prohibits cruel or unusual punishment.", "caseNumber": "6 Cal.3d 628", "outcome": "other", "outcomeNote": "State constitutional holding on the penalty.", "judgmentId": "ca-supreme-1972-02-18-anderson", "sourceIds": ["and-justia", "and-wiki"], "verified": true },
+    { "id": "and-e3", "courtId": "scotus", "date": "", "datePrecision": "unknown", "kind": "slp", "title": "U.S. Supreme Court denies certiorari", "detail": "The U.S. Supreme Court described the decision as resting on an adequate state ground and denied the State's petition for certiorari. A denial of certiorari is not a ruling on the merits.", "outcome": "cert-denied", "outcomeNote": "No ruling on the merits; the state constitutional holding stood.", "sourceIds": ["and-aikens"], "verified": true },
+    { "id": "and-e4", "courtId": "ca-supreme", "date": "1972-11-07", "datePrecision": "day", "kind": "legislative", "title": "Proposition 17 reported to reinstate capital punishment", "detail": "Secondary sources report that the voters approved Proposition 17 on 7 November 1972, amending the constitution to reinstate capital punishment. Not verified against the constitutional text.", "sourceIds": ["and-wiki"], "verified": false }
+  ]
+}

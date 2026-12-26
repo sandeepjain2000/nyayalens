@@ -1,27 +1,56 @@
 {
   "id": "vodafone-international-holdings",
+  "region": "IN-MH",
   "title": "Vodafone International Holdings B.V. v. Union of India (taxability of an offshore share transfer)",
   "shortTitle": "Vodafone International Holdings v. Union of India",
   "caseNumber": "Civil Appeal arising from the Bombay High Court judgment of September 2010 (number not captured)",
   "caseNumbers": [
-    { "courtId": "bhc-unspecified", "number": "Proceeding number not captured", "role": "Proceeding before the Bombay High Court decided in September 2010 (nature of the proceeding not captured)" },
-    { "courtId": "sci", "number": "Civil appeal (number not captured)", "role": "Judgment of 20 January 2012" }
+    {
+      "courtId": "bhc-unspecified",
+      "number": "Proceeding number not captured",
+      "role": "Proceeding before the Bombay High Court decided in September 2010 (nature of the proceeding not captured)"
+    },
+    {
+      "courtId": "sci",
+      "number": "Civil appeal (number not captured)",
+      "role": "Judgment of 20 January 2012"
+    }
   ],
   "domain": "Tax",
   "category": "Income tax: indirect transfers and jurisdiction",
   "state": "Maharashtra",
-  "districts": ["Mumbai"],
+  "districts": [
+    "Mumbai"
+  ],
   "originCourtId": "bhc-unspecified",
-  "courtIds": ["bhc-unspecified", "sci"],
-  "petitioners": ["Vodafone International Holdings B.V."],
-  "respondents": ["Union of India", "Another (income-tax authority)"],
+  "courtIds": [
+    "bhc-unspecified",
+    "sci"
+  ],
+  "petitioners": [
+    "Vodafone International Holdings B.V."
+  ],
+  "respondents": [
+    "Union of India",
+    "Another (income-tax authority)"
+  ],
   "filingDate": null,
   "decisionDate": "2012-01-20",
   "status": "Concluded at Supreme Court, legislative follow-up",
   "statusDetail": "The Supreme Court ruled for the taxpayer on 20 January 2012. Parliament then legislated retrospectively; secondary sources report a later withdrawal of retrospective taxation by a 2021 amendment. Neither legislative step is verified against India Code here.",
-  "acts": ["Income-tax Act, 1961"],
-  "provisionIds": ["it-9-1-i"],
-  "keywords": ["indirect transfer", "capital gains", "Section 9", "retrospective amendment", "Hutchison Essar"],
+  "acts": [
+    "Income-tax Act, 1961"
+  ],
+  "provisionIds": [
+    "it-9-1-i"
+  ],
+  "keywords": [
+    "indirect transfer",
+    "capital gains",
+    "Section 9",
+    "retrospective amendment",
+    "Hutchison Essar"
+  ],
   "judges": [],
   "summary": "The case reached the Bombay High Court as a challenge to the Indian tax authorities' attempt to tax capital gains on an offshore share transfer. The High Court ruled for the Revenue in September 2010. On 20 January 2012 the Supreme Court reversed that decision, holding that the law as it then stood did not reach the transaction. Parliament responded with retrospective legislation.",
   "issues": [
@@ -30,10 +59,34 @@
   ],
   "hasAnalysis": false,
   "sources": [
-    { "id": "vod-sc", "label": "Vodafone International Holdings B.V. v. Union of India, Supreme Court, 20 January 2012 (full text)", "url": "https://indiankanoon.org/doc/115852355/", "publisher": "Indian Kanoon (repository of the Supreme Court judgment)", "kind": "repository" },
-    { "id": "vod-taxguru", "label": "Taxguru: Vodafone-Hutchison tax dispute, Supreme Court verdict, retrospective taxation and 2021 amendment", "url": "https://taxguru.in/income-tax/vodafone-hutchison-tax-dispute-supreme-court-verdict-retrospective-taxation-2021-amendment.html", "publisher": "Taxguru", "kind": "news" },
-    { "id": "vod-lexology", "label": "Lexology: Indian tax on indirect transfers and the proposed retrospective legislation", "url": "https://www.lexology.com/library/detail.aspx?g=3535fd03-07c2-46f6-86c3-73094168456b", "publisher": "Lexology", "kind": "news" },
-    { "id": "vod-nyaya", "label": "Case note giving the citation (2012) 6 SCC 613", "url": "https://nyayanishtha.com/article/vodafone-international-holdings-b-v-v-union-of-india-uoi-and-anr", "publisher": "Nyayanishtha", "kind": "reference" }
+    {
+      "id": "vod-sc",
+      "label": "Vodafone International Holdings B.V. v. Union of India, Supreme Court, 20 January 2012 (full text)",
+      "url": "https://indiankanoon.org/doc/115852355/",
+      "publisher": "Indian Kanoon (repository of the Supreme Court judgment)",
+      "kind": "repository"
+    },
+    {
+      "id": "vod-taxguru",
+      "label": "Taxguru: Vodafone-Hutchison tax dispute, Supreme Court verdict, retrospective taxation and 2021 amendment",
+      "url": "https://taxguru.in/income-tax/vodafone-hutchison-tax-dispute-supreme-court-verdict-retrospective-taxation-2021-amendment.html",
+      "publisher": "Taxguru",
+      "kind": "news"
+    },
+    {
+      "id": "vod-lexology",
+      "label": "Lexology: Indian tax on indirect transfers and the proposed retrospective legislation",
+      "url": "https://www.lexology.com/library/detail.aspx?g=3535fd03-07c2-46f6-86c3-73094168456b",
+      "publisher": "Lexology",
+      "kind": "news"
+    },
+    {
+      "id": "vod-nyaya",
+      "label": "Case note giving the citation (2012) 6 SCC 613",
+      "url": "https://nyayanishtha.com/article/vodafone-international-holdings-b-v-v-union-of-india-uoi-and-anr",
+      "publisher": "Nyayanishtha",
+      "kind": "reference"
+    }
   ],
   "verification": {
     "level": "partly-verified",
@@ -50,9 +103,64 @@
     ]
   },
   "timeline": [
-    { "id": "vod-e1", "courtId": "bhc-unspecified", "date": "2010-09", "datePrecision": "month", "kind": "final-judgment", "title": "Bombay High Court: ruling for the Revenue", "detail": "The Bombay High Court ruled in favour of the Revenue in September 2010 (Taxguru).", "outcome": "other", "outcomeNote": "Ruled for the Revenue.", "sourceIds": ["vod-taxguru"], "verified": true },
-    { "id": "vod-e2", "courtId": "sci", "date": "2012-01-20", "datePrecision": "day", "kind": "final-judgment", "title": "Supreme Court: High Court reversed", "detail": "The Supreme Court held that the Income-tax Act as it then stood did not allow the Indian tax authorities to tax the offshore transfer of shares, and reversed the High Court (Lexology; Taxguru).", "judgmentId": "sci-2012-01-20-vodafone", "outcome": "appeal-allowed", "outcomeNote": "High Court decision reversed in favour of the taxpayer.", "sourceIds": ["vod-sc", "vod-lexology", "vod-taxguru"], "verified": true },
-    { "id": "vod-e3", "courtId": "sci", "date": "2012", "datePrecision": "year", "kind": "legislative", "title": "Parliament legislates retrospectively (reported)", "detail": "Secondary sources report that Parliament responded with retrospective amendments to the Income-tax Act. This entry is a pointer for further research; the amendment text and dates were not checked against India Code.", "sourceIds": ["vod-lexology"], "verified": false },
-    { "id": "vod-e4", "courtId": "sci", "date": "2021", "datePrecision": "year", "kind": "legislative", "title": "Retrospective taxation withdrawn by amendment (reported)", "detail": "Taxguru reports a 2021 amendment relating to retrospective taxation. Not checked against India Code.", "sourceIds": ["vod-taxguru"], "verified": false }
+    {
+      "id": "vod-e1",
+      "courtId": "bhc-unspecified",
+      "date": "2010-09",
+      "datePrecision": "month",
+      "kind": "final-judgment",
+      "title": "Bombay High Court: ruling for the Revenue",
+      "detail": "The Bombay High Court ruled in favour of the Revenue in September 2010 (Taxguru).",
+      "outcome": "other",
+      "outcomeNote": "Ruled for the Revenue.",
+      "sourceIds": [
+        "vod-taxguru"
+      ],
+      "verified": true
+    },
+    {
+      "id": "vod-e2",
+      "courtId": "sci",
+      "date": "2012-01-20",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "Supreme Court: High Court reversed",
+      "detail": "The Supreme Court held that the Income-tax Act as it then stood did not allow the Indian tax authorities to tax the offshore transfer of shares, and reversed the High Court (Lexology; Taxguru).",
+      "judgmentId": "sci-2012-01-20-vodafone",
+      "outcome": "appeal-allowed",
+      "outcomeNote": "High Court decision reversed in favour of the taxpayer.",
+      "sourceIds": [
+        "vod-sc",
+        "vod-lexology",
+        "vod-taxguru"
+      ],
+      "verified": true
+    },
+    {
+      "id": "vod-e3",
+      "courtId": "sci",
+      "date": "2012",
+      "datePrecision": "year",
+      "kind": "legislative",
+      "title": "Parliament legislates retrospectively (reported)",
+      "detail": "Secondary sources report that Parliament responded with retrospective amendments to the Income-tax Act. This entry is a pointer for further research; the amendment text and dates were not checked against India Code.",
+      "sourceIds": [
+        "vod-lexology"
+      ],
+      "verified": false
+    },
+    {
+      "id": "vod-e4",
+      "courtId": "sci",
+      "date": "2021",
+      "datePrecision": "year",
+      "kind": "legislative",
+      "title": "Retrospective taxation withdrawn by amendment (reported)",
+      "detail": "Taxguru reports a 2021 amendment relating to retrospective taxation. Not checked against India Code.",
+      "sourceIds": [
+        "vod-taxguru"
+      ],
+      "verified": false
+    }
   ]
 }

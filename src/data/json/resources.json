@@ -1,36 +1,60 @@
 [
   {
-    "id": "sci", "name": "Supreme Court of India", "url": "https://www.sci.gov.in/", "publisher": "Supreme Court of India",
+    "id": "sci",
+    "region": "IN-MH",
+    "name": "Supreme Court of India",
+    "url": "https://www.sci.gov.in/",
+    "publisher": "Supreme Court of India",
     "description": "Official website of the Supreme Court: case status, cause lists, orders and judgments, notices and rules.",
     "relevance": "The authoritative source for Supreme Court case numbers, status of special leave petitions and order texts. Use it to confirm the stage of any matter tracked on NyayaLens.",
     "accessNote": "Use for manual verification. Automated bulk retrieval should follow the site's published terms."
   },
   {
-    "id": "scr", "name": "Supreme Court Reports (SCR) Portal", "url": "https://scr.sci.gov.in/scrsearch/", "publisher": "Supreme Court of India",
+    "id": "scr",
+    "region": "IN-MH",
+    "name": "Supreme Court Reports (SCR) Portal",
+    "url": "https://scr.sci.gov.in/scrsearch/",
+    "publisher": "Supreme Court of India",
     "description": "Search portal for the official Supreme Court Reports, the Court's own authorised law reports.",
     "relevance": "Confirms reported citations and the authorised text of Supreme Court judgments, which NyayaLens will need for citation verification.",
     "accessNote": "Check the portal's terms before any programmatic access."
   },
   {
-    "id": "ecourts-judgments", "name": "eCourts Judgment Search", "url": "https://judgments.ecourts.gov.in/", "publisher": "eCourts Services, Government of India",
+    "id": "ecourts-judgments",
+    "region": "IN-MH",
+    "name": "eCourts Judgment Search",
+    "url": "https://judgments.ecourts.gov.in/",
+    "publisher": "eCourts Services, Government of India",
     "description": "Search of judgments and orders of High Courts and district courts published through the eCourts system.",
     "relevance": "A primary source for Bombay High Court and district court judgments, including Bench-wise searches for Nagpur and Aurangabad.",
     "accessNote": "Public but may apply captchas and usage terms. NyayaLens does not assume bulk downloading is permitted."
   },
   {
-    "id": "hc-services", "name": "High Court Services (eCourts)", "url": "https://hcservices.ecourts.gov.in/", "publisher": "eCourts Services, Government of India",
+    "id": "hc-services",
+    "region": "IN-MH",
+    "name": "High Court Services (eCourts)",
+    "url": "https://hcservices.ecourts.gov.in/",
+    "publisher": "eCourts Services, Government of India",
     "description": "Case status, cause lists and orders for High Courts, including the Bombay High Court and its Benches at Nagpur and Aurangabad.",
     "relevance": "Used to trace High Court case numbers, party names and order dates in the Case Tracker.",
     "accessNote": "Interactive service with captcha. For manual verification."
   },
   {
-    "id": "india-code", "name": "India Code", "url": "https://www.indiacode.nic.in/", "publisher": "Legislative Department, Government of India",
+    "id": "india-code",
+    "region": "IN-MH",
+    "name": "India Code",
+    "url": "https://www.indiacode.nic.in/",
+    "publisher": "Legislative Department, Government of India",
     "description": "Repository of central and State legislation with amendment information.",
     "relevance": "The place to confirm the text and amendment history of every provision NyayaLens refers to, including the version in force on the relevant date.",
     "accessNote": "Public. NyayaLens quotes no statutory text; it links here."
   },
   {
-    "id": "njdg", "name": "National Judicial Data Grid", "url": "https://njdg.ecourts.gov.in/", "publisher": "eCourts Project, Government of India",
+    "id": "njdg",
+    "region": "IN-MH",
+    "name": "National Judicial Data Grid",
+    "url": "https://njdg.ecourts.gov.in/",
+    "publisher": "eCourts Project, Government of India",
     "description": "Dashboard of pending and disposed cases across district and High Courts.",
     "relevance": "Gives statistical context for litigation volumes in Maharashtra courts, relevant to the Research and Insights section.",
     "accessNote": "Aggregate statistics; not a source for individual judgments."

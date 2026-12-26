@@ -4,6 +4,7 @@ import { repo } from '../data'
 import { paramsFromQuery, queryFromParams } from '../data/search'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
 import { useCourtMap } from '../lib/useCourts'
+import { useRegion } from '../lib/RegionContext'
 import { CaseCard } from '../components/CaseCard'
 import { FilterPanel } from '../components/FilterPanel'
 import { FIELD_OPTIONS } from '../components/SearchPanel'
@@ -19,17 +20,18 @@ export default function Search() {
   useEffect(() => { setDraft(query.q) }, [query.q])
 
   const courtMap = useCourtMap()
-  const { data: courts } = useAsync(() => repo.listCourts(), [])
-  const { data: allCases } = useAsync(() => repo.listCases(), [])
+  const { region, info } = useRegion()
+  const { data: courts } = useAsync(() => repo.listCourts(region), [region])
+  const { data: allCases } = useAsync(() => repo.listCases(region), [region])
   const key = params.toString()
-  const { data: hits, loading } = useAsync(() => repo.searchCases(query), [key])
+  const { data: hits, loading } = useAsync(() => repo.searchCases(query, region), [key, region])
 
   const update = (q: SearchQuery) => setParams(paramsFromQuery(q), { replace: true })
 
   return (
     <>
       <PageHeader eyebrow="Search judgments" title="Find a judgment and follow it up the courts">
-        Search the research dataset by case number, parties, court, judge, legislation, provision, date or keyword. Each result links to its original public source.
+        Search the {info.short} research dataset by case number, parties, court, judge, legislation, provision, date or keyword. Each result links to its original public source.
       </PageHeader>
       <Container className="py-10">
         <form role="search" aria-label="Search judgments" className="mb-8 grid gap-3 sm:grid-cols-[13rem_1fr_auto]"

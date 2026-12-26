@@ -1,5 +1,5 @@
 import type {
-  CaseRecord, Court, Evaluation, JudgmentRecord, Precedent, Provision, ResearchItem, Resource, SearchHit, SearchQuery,
+  CaseRecord, Court, Evaluation, JudgmentRecord, Precedent, Provision, RegionId, ResearchItem, Resource, SearchHit, SearchQuery,
 } from '../types'
 
 /**
@@ -8,18 +8,19 @@ import type {
  * interface with `fetch` calls and change one line in `src/data/index.ts`. No component changes needed.
  */
 export interface NyayaRepository {
-  listCourts(): Promise<Court[]>
-  listCases(): Promise<CaseRecord[]>
+  /** Region arguments filter to one region; omit for every region. */
+  listCourts(region?: RegionId): Promise<Court[]>
+  listCases(region?: RegionId): Promise<CaseRecord[]>
   getCase(id: string): Promise<CaseRecord | undefined>
-  searchCases(query: SearchQuery): Promise<SearchHit[]>
+  searchCases(query: SearchQuery, region?: RegionId): Promise<SearchHit[]>
   listJudgments(caseId?: string): Promise<JudgmentRecord[]>
   getJudgment(id: string): Promise<JudgmentRecord | undefined>
-  listEvaluations(): Promise<Evaluation[]>
+  listEvaluations(region?: RegionId): Promise<Evaluation[]>
   getEvaluation(id: string): Promise<Evaluation | undefined>
   getEvaluationForCase(caseId: string): Promise<Evaluation | undefined>
-  listProvisions(): Promise<Provision[]>
+  listProvisions(region?: RegionId): Promise<Provision[]>
   getProvision(id: string): Promise<Provision | undefined>
-  listPrecedents(): Promise<Precedent[]>
-  listResearch(): Promise<ResearchItem[]>
-  listResources(): Promise<Resource[]>
+  listPrecedents(region?: RegionId): Promise<Precedent[]>
+  listResearch(region?: RegionId): Promise<ResearchItem[]>
+  listResources(region?: RegionId): Promise<Resource[]>
 }

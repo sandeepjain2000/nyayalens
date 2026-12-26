@@ -1,29 +1,74 @@
 {
   "id": "maratha-reservation-jaishri-patil",
+  "region": "IN-MH",
   "title": "Dr. Jaishri Laxmanrao Patil v. The Chief Minister (Maratha reservation under the SEBC Act, 2018)",
   "shortTitle": "Jaishri Laxmanrao Patil v. Chief Minister (Maratha reservation)",
   "caseNumber": "Civil Appeal No. 3123 of 2020 and connected appeals and writ petitions",
   "caseNumbers": [
-    { "courtId": "bhc-unspecified", "number": "Writ Petition No. 937 of 2017; 1208 of 2019; 2126 of 2019; PIL No. 175 of 2018 and connected batch", "role": "Challenge to the SEBC Act, 2018 (judgment of 27 June 2019)" },
-    { "courtId": "bhc-unspecified", "number": "Writ Petition (C) No. 3151 of 2014 (Sanjeet Shukla v. State of Maharashtra)", "role": "Earlier challenge to the 2014 Ordinance and 2015 Act (interim orders 2014-2015)" },
-    { "courtId": "sci", "number": "Civil Appeal Nos. 3123-3134 of 2020; Writ Petition (C) Nos. 504, 914, 915 and 938 of 2020", "role": "Appeals and writs decided by a five-Judge Constitution Bench on 5 May 2021" }
+    {
+      "courtId": "bhc-unspecified",
+      "number": "Writ Petition No. 937 of 2017; 1208 of 2019; 2126 of 2019; PIL No. 175 of 2018 and connected batch",
+      "role": "Challenge to the SEBC Act, 2018 (judgment of 27 June 2019)"
+    },
+    {
+      "courtId": "bhc-unspecified",
+      "number": "Writ Petition (C) No. 3151 of 2014 (Sanjeet Shukla v. State of Maharashtra)",
+      "role": "Earlier challenge to the 2014 Ordinance and 2015 Act (interim orders 2014-2015)"
+    },
+    {
+      "courtId": "sci",
+      "number": "Civil Appeal Nos. 3123-3134 of 2020; Writ Petition (C) Nos. 504, 914, 915 and 938 of 2020",
+      "role": "Appeals and writs decided by a five-Judge Constitution Bench on 5 May 2021"
+    }
   ],
   "domain": "Constitutional",
   "category": "Reservation law",
   "state": "Maharashtra",
-  "districts": ["Mumbai"],
+  "districts": [
+    "Mumbai"
+  ],
   "originCourtId": "bhc-unspecified",
-  "courtIds": ["bhc-unspecified", "sci"],
-  "petitioners": ["Dr. Jaishri Laxmanrao Patil", "Youth for Equality and other appellants", "Writ petitioners before the Supreme Court"],
-  "respondents": ["The Chief Minister", "State of Maharashtra", "Union of India (in the 102nd Amendment challenge)"],
+  "courtIds": [
+    "bhc-unspecified",
+    "sci"
+  ],
+  "petitioners": [
+    "Dr. Jaishri Laxmanrao Patil",
+    "Youth for Equality and other appellants",
+    "Writ petitioners before the Supreme Court"
+  ],
+  "respondents": [
+    "The Chief Minister",
+    "State of Maharashtra",
+    "Union of India (in the 102nd Amendment challenge)"
+  ],
   "filingDate": "2018",
   "decisionDate": "2021-05-05",
   "status": "Concluded",
   "statusDetail": "A five-Judge Constitution Bench unanimously struck down the SEBC Act on 5 May 2021 for exceeding the 50% ceiling without exceptional circumstances (news and SC Observer reports).",
-  "acts": ["Constitution of India", "Maharashtra State Reservation (SEBC) Act, 2018"],
-  "provisionIds": ["art-15-4", "art-16-4", "art-342a", "sebc-act-2018", "art-14"],
-  "keywords": ["Maratha reservation", "SEBC Act", "50% ceiling", "Indra Sawhney", "102nd Amendment", "Constitution Bench"],
-  "judges": ["Five-Judge Constitution Bench (opinion of S. Ravindra Bhat J. read for this record)", "Ranjit More and Bharati Dangre (Bombay HC, 2019)"],
+  "acts": [
+    "Constitution of India",
+    "Maharashtra State Reservation (SEBC) Act, 2018"
+  ],
+  "provisionIds": [
+    "art-15-4",
+    "art-16-4",
+    "art-342a",
+    "sebc-act-2018",
+    "art-14"
+  ],
+  "keywords": [
+    "Maratha reservation",
+    "SEBC Act",
+    "50% ceiling",
+    "Indra Sawhney",
+    "102nd Amendment",
+    "Constitution Bench"
+  ],
+  "judges": [
+    "Five-Judge Constitution Bench (opinion of S. Ravindra Bhat J. read for this record)",
+    "Ranjit More and Bharati Dangre (Bombay HC, 2019)"
+  ],
   "summary": "The Maharashtra legislature enacted the SEBC Act, 2018 to give the Maratha community 16% reservation, taking the State's total above 50%. On 27 June 2019 the Bombay High Court upheld the Act but said 16% was not justifiable and reduced it to 12% in education and 13% in jobs. A Constitution Bench of the Supreme Court set the Act aside on 5 May 2021.",
   "issues": [
     "Whether the Indra Sawhney 50% ceiling should be revisited.",
@@ -32,10 +77,34 @@
   ],
   "hasAnalysis": false,
   "sources": [
-    { "id": "mar-sc", "label": "Dr. Jaishri Laxmanrao Patil v. The Chief Minister, Supreme Court, 5 May 2021 (full text)", "url": "https://indiankanoon.org/doc/189806642/", "publisher": "Indian Kanoon (repository of the Supreme Court judgment)", "kind": "repository" },
-    { "id": "mar-sco", "label": "Supreme Court Observer: Judgment in plain English", "url": "https://www.scobserver.in/reports/jaishri-laxmanrao-patil-v-chief-minister-of-maharashtra-maratha-reservations-judgment-in-plain-english/", "publisher": "Supreme Court Observer", "kind": "news" },
-    { "id": "mar-hc", "label": "LiveLaw: Bombay HC upholds Maratha reservation; 16% not justifiable (27 June 2019)", "url": "https://www.livelaw.in/top-stories/maratha-reservation-bombay-hc-145929", "publisher": "LiveLaw", "kind": "news" },
-    { "id": "mar-toi", "label": "Times of India: Bench of Justices Ranjit More and Bharati Dangre", "url": "https://timesofindia.indiatimes.com/india/bombay-high-court-says-maratha-reservation-valid-but-should-be-reduced-to-12-13/articleshow/69974122.cms", "publisher": "The Times of India", "kind": "news" }
+    {
+      "id": "mar-sc",
+      "label": "Dr. Jaishri Laxmanrao Patil v. The Chief Minister, Supreme Court, 5 May 2021 (full text)",
+      "url": "https://indiankanoon.org/doc/189806642/",
+      "publisher": "Indian Kanoon (repository of the Supreme Court judgment)",
+      "kind": "repository"
+    },
+    {
+      "id": "mar-sco",
+      "label": "Supreme Court Observer: Judgment in plain English",
+      "url": "https://www.scobserver.in/reports/jaishri-laxmanrao-patil-v-chief-minister-of-maharashtra-maratha-reservations-judgment-in-plain-english/",
+      "publisher": "Supreme Court Observer",
+      "kind": "news"
+    },
+    {
+      "id": "mar-hc",
+      "label": "LiveLaw: Bombay HC upholds Maratha reservation; 16% not justifiable (27 June 2019)",
+      "url": "https://www.livelaw.in/top-stories/maratha-reservation-bombay-hc-145929",
+      "publisher": "LiveLaw",
+      "kind": "news"
+    },
+    {
+      "id": "mar-toi",
+      "label": "Times of India: Bench of Justices Ranjit More and Bharati Dangre",
+      "url": "https://timesofindia.indiatimes.com/india/bombay-high-court-says-maratha-reservation-valid-but-should-be-reduced-to-12-13/articleshow/69974122.cms",
+      "publisher": "The Times of India",
+      "kind": "news"
+    }
   ],
   "verification": {
     "level": "partly-verified",
@@ -51,11 +120,95 @@
     ]
   },
   "timeline": [
-    { "id": "mar-e1", "courtId": "bhc-unspecified", "date": "2014-11-14", "datePrecision": "day", "kind": "interim-order", "title": "High Court stays the 2014 Ordinance (16% reservation)", "detail": "A Division Bench stayed Maharashtra Ordinance No. XIII of 2014 and the 15 July 2014 resolution, directing that admissions already granted not be disturbed. The Supreme Court did not entertain SLP (C) Nos. 34335 and 34336 against that interim order (SC judgment, paras 17-18).", "sourceIds": ["mar-sc"], "verified": true },
-    { "id": "mar-e2", "courtId": "bhc-unspecified", "date": "2015-04-07", "datePrecision": "day", "kind": "interim-order", "title": "High Court stays the 2014 Act (Act 1 of 2015)", "detail": "In Writ Petition (C) No. 3151 of 2014 the Division Bench stayed the provisions of Act 1 of 2015 giving 16% reservation (SC judgment, para 19).", "caseNumber": "Writ Petition (C) No. 3151 of 2014", "sourceIds": ["mar-sc"], "verified": true },
-    { "id": "mar-e3", "courtId": "bhc-unspecified", "date": "2018-11-30", "datePrecision": "day", "kind": "legislative", "title": "SEBC Act, 2018 comes into force", "detail": "After the Gaikwad Commission's report, the SEBC Act was brought into force on 30 November 2018 with 16% reservation for the Maratha community, taking aggregate reservation above 50% (SC judgment, paras 4-5).", "sourceIds": ["mar-sc"], "verified": true },
-    { "id": "mar-e4", "courtId": "bhc-unspecified", "date": "2019-06-27", "datePrecision": "day", "kind": "final-judgment", "title": "Bombay High Court upholds the Act, reduces the quota", "detail": "A Bench of Ranjit More and Bharati Dangre JJ. upheld the validity of the Maratha reservation but held 16% not justifiable, reducing it to 12% in education and 13% in jobs as recommended by the State Backward Class Commission (news reports). The Supreme Court's judgment describes it as upholding the identification of Marathas as SEBC and holding that extraordinary circumstances justified breaching the 50% mark (para 5).", "caseNumber": "WP 937/2017, 1208/2019, 2126/2019, PIL 175/2018 and connected", "judgmentId": "bhc-2019-06-27-maratha-reservation", "outcome": "other", "outcomeNote": "Writ jurisdiction: Act upheld, quantum reduced.", "sourceIds": ["mar-sc", "mar-hc", "mar-toi"], "verified": true },
-    { "id": "mar-e5", "courtId": "sci", "date": "2021-03-08", "datePrecision": "day", "kind": "hearing", "title": "Constitution Bench frames the questions", "detail": "After leave was granted and a three-Judge Bench referred the matter, the five-Judge Bench by order dated 8 March 2021 set the points for decision, including whether Indra Sawhney needs referral to a larger Bench (SC judgment, paras 6-7).", "sourceIds": ["mar-sc"], "verified": true },
-    { "id": "mar-e6", "courtId": "sci", "date": "2021-05-05", "datePrecision": "day", "kind": "final-judgment", "title": "Supreme Court strikes down the SEBC Act", "detail": "The Constitution Bench unanimously held that the 50% limit is good law and need not be revisited, and that the SEBC Act did not fall within the exceptions to that limit; the Act was struck down (SC Observer; Bar and Bench).", "caseNumber": "Civil Appeal No. 3123 of 2020 and connected", "judgmentId": "sci-2021-05-05-maratha-reservation", "outcome": "leave-granted-appeal-decided", "outcomeNote": "Leave granted; High Court judgment set aside to the extent of upholding the Act (per reports); Act struck down.", "sourceIds": ["mar-sc", "mar-sco"], "verified": true }
+    {
+      "id": "mar-e1",
+      "courtId": "bhc-unspecified",
+      "date": "2014-11-14",
+      "datePrecision": "day",
+      "kind": "interim-order",
+      "title": "High Court stays the 2014 Ordinance (16% reservation)",
+      "detail": "A Division Bench stayed Maharashtra Ordinance No. XIII of 2014 and the 15 July 2014 resolution, directing that admissions already granted not be disturbed. The Supreme Court did not entertain SLP (C) Nos. 34335 and 34336 against that interim order (SC judgment, paras 17-18).",
+      "sourceIds": [
+        "mar-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "mar-e2",
+      "courtId": "bhc-unspecified",
+      "date": "2015-04-07",
+      "datePrecision": "day",
+      "kind": "interim-order",
+      "title": "High Court stays the 2014 Act (Act 1 of 2015)",
+      "detail": "In Writ Petition (C) No. 3151 of 2014 the Division Bench stayed the provisions of Act 1 of 2015 giving 16% reservation (SC judgment, para 19).",
+      "caseNumber": "Writ Petition (C) No. 3151 of 2014",
+      "sourceIds": [
+        "mar-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "mar-e3",
+      "courtId": "bhc-unspecified",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "kind": "legislative",
+      "title": "SEBC Act, 2018 comes into force",
+      "detail": "After the Gaikwad Commission's report, the SEBC Act was brought into force on 30 November 2018 with 16% reservation for the Maratha community, taking aggregate reservation above 50% (SC judgment, paras 4-5).",
+      "sourceIds": [
+        "mar-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "mar-e4",
+      "courtId": "bhc-unspecified",
+      "date": "2019-06-27",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "Bombay High Court upholds the Act, reduces the quota",
+      "detail": "A Bench of Ranjit More and Bharati Dangre JJ. upheld the validity of the Maratha reservation but held 16% not justifiable, reducing it to 12% in education and 13% in jobs as recommended by the State Backward Class Commission (news reports). The Supreme Court's judgment describes it as upholding the identification of Marathas as SEBC and holding that extraordinary circumstances justified breaching the 50% mark (para 5).",
+      "caseNumber": "WP 937/2017, 1208/2019, 2126/2019, PIL 175/2018 and connected",
+      "judgmentId": "bhc-2019-06-27-maratha-reservation",
+      "outcome": "other",
+      "outcomeNote": "Writ jurisdiction: Act upheld, quantum reduced.",
+      "sourceIds": [
+        "mar-sc",
+        "mar-hc",
+        "mar-toi"
+      ],
+      "verified": true
+    },
+    {
+      "id": "mar-e5",
+      "courtId": "sci",
+      "date": "2021-03-08",
+      "datePrecision": "day",
+      "kind": "hearing",
+      "title": "Constitution Bench frames the questions",
+      "detail": "After leave was granted and a three-Judge Bench referred the matter, the five-Judge Bench by order dated 8 March 2021 set the points for decision, including whether Indra Sawhney needs referral to a larger Bench (SC judgment, paras 6-7).",
+      "sourceIds": [
+        "mar-sc"
+      ],
+      "verified": true
+    },
+    {
+      "id": "mar-e6",
+      "courtId": "sci",
+      "date": "2021-05-05",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "Supreme Court strikes down the SEBC Act",
+      "detail": "The Constitution Bench unanimously held that the 50% limit is good law and need not be revisited, and that the SEBC Act did not fall within the exceptions to that limit; the Act was struck down (SC Observer; Bar and Bench).",
+      "caseNumber": "Civil Appeal No. 3123 of 2020 and connected",
+      "judgmentId": "sci-2021-05-05-maratha-reservation",
+      "outcome": "leave-granted-appeal-decided",
+      "outcomeNote": "Leave granted; High Court judgment set aside to the extent of upholding the Act (per reports); Act struck down.",
+      "sourceIds": [
+        "mar-sc",
+        "mar-sco"
+      ],
+      "verified": true
+    }
   ]
 }

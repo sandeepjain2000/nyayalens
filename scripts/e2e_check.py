@@ -34,7 +34,8 @@ def run(browser, label, viewport):
 
     routes = ["/", "/search", "/tracker", "/tracker/attorney-general-v-satish", "/analysis", "/analysis/eval-attorney-general-v-satish",
               "/analysis/eval-dashrath-rupsingh-rathod", "/resources", "/research", "/about", "/case/attorney-general-v-satish",
-              "/case/mumbai-train-blasts-2006", "/provision/pocso-7", "/provision/crpc-273"]
+              "/case/mumbai-train-blasts-2006", "/provision/pocso-7", "/provision/crpc-273",
+              "/ask", "/community", "/community/new", "/community/guidelines", "/account", "/notifications", "/moderation", "/admin/cases", "/admin/storage", "/community/d/00000000-0000-0000-0000-000000000000"]
     for r in routes:
         go(r)
         check(f"[{label}] route {r} renders heading", pg.locator("h1").count() >= 1)
@@ -48,8 +49,8 @@ def run(browser, label, viewport):
     go("/")
     if menu:
         pg.get_by_role("button", name="Menu").click()
-    labels = ["Search Judgments", "Case Tracker", "AI Analysis", "Legal Resources", "Research & Insights", "About NyayaLens", "Home"]
-    expect = {"Search Judgments": "#/search", "Case Tracker": "#/tracker", "AI Analysis": "#/analysis", "Legal Resources": "#/resources",
+    labels = ["Search Judgments", "Case Tracker", "AI Analysis", "Ask NyayaLens", "Community Discussions", "Legal Resources", "Research & Insights", "About NyayaLens", "Home"]
+    expect = {"Search Judgments": "#/search", "Case Tracker": "#/tracker", "AI Analysis": "#/analysis", "Ask NyayaLens": "#/ask", "Community Discussions": "#/community", "Legal Resources": "#/resources",
               "Research & Insights": "#/research", "About NyayaLens": "#/about", "Home": "#/"}
     for name in labels:
         if menu and not pg.locator("#mobile-nav").count():
@@ -91,8 +92,35 @@ def run(browser, label, viewport):
     first = pg.locator("article h3").first.inner_text()
     check(f"[{label}] sort oldest first puts the 2012-or-earlier case first", "Vodafone" in first or "Praful" in first or "Indian Hotel" in first, first[:50])
 
+    # ---- region switcher and California data ----
+    go("/search")
+    sw = pg.get_by_role("group", name="Jurisdiction")
+    check(f"[{label}] region switcher present with two options", sw.get_by_role("button").count() == 2)
+    sw.get_by_role("button", name="USA: California").click()
+    pg.wait_for_timeout(300)
+    n_ca = pg.locator("article").count()
+    check(f"[{label}] California region lists 8 cases", n_ca == 8, f"(got {n_ca})")
+    check(f"[{label}] California list excludes Maharashtra cases", "Satish" not in pg.inner_text("main"))
+    go("/case/riley-v-california-cell-phone")
+    check(f"[{label}] California case page renders with verification limits", "Not verified" in pg.inner_text("main") and pg.locator("h1").count() == 1)
+    go("/search")
+    sw.get_by_role("button", name="India: Maharashtra").click()
+    pg.wait_for_timeout(200)
+    go("/search")
+    check(f"[{label}] switching back restores 10 Maharashtra cases", pg.locator("article").count() == 10)
+    # ---- unconfigured backend: honest state, no fake data ----
+    for r in ("/community", "/ask", "/account", "/moderation", "/admin/cases"):
+        go(r)
+        check(f"[{label}] {r} says it is not switched on", "not switched on" in pg.inner_text("main"))
+    go("/case/attorney-general-v-satish")
+    check(f"[{label}] case page has a Discussion section with a not-configured note", pg.locator("#discussion").count() == 1 and "not switched on" in pg.locator("#discussion").inner_text())
+    go("/analysis/eval-attorney-general-v-satish")
+    check(f"[{label}] report links each observation to a discussion", pg.locator("a:has-text('Discuss this observation')").count() >= 5)
+    go("/")
+    check(f"[{label}] header shows sign-in not configured (no fake login button)", pg.get_by_role("button", name="Continue with Google").count() == 0)
     # ---- timeline interactivity ----
     go("/tracker/gn-saibaba-uapa-gadchiroli")
+    pg.wait_for_selector("ol button[aria-expanded]", timeout=8000)
     exp = pg.locator("ol button[aria-expanded]")
     n = exp.count()
     check(f"[{label}] saibaba timeline has 7 events", n == 7, f"(got {n})")
