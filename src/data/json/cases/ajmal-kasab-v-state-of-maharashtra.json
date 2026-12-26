@@ -55,7 +55,7 @@
     "Whether the death sentence was warranted.",
     "The State's appeal against two co-accused acquitted by the courts below."
   ],
-  "hasAnalysis": false,
+  "hasAnalysis": true,
   "sources": [
     {
       "id": "kas-sc",

@@ -20,6 +20,7 @@ function ObservationCard({ o, evalo, provisions, precedents, sources, judgmentTi
         {o.confidence && <span className="chip">Confidence: {o.confidence}</span>}
       </div>
       <p className="reading mt-3 !text-[1.02rem]">{o.text}</p>
+      {o.quote && <blockquote className="mt-2 border-l-2 border-gold-400 pl-3 text-sm italic text-muted">“{o.quote}” <span className="not-italic">(quoted from the judgment text; confirmed verbatim)</span></blockquote>}
       <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-[8.5rem_1fr]">
         <dt className="label !mb-0 pt-0.5">Paragraph</dt>
         <dd>
@@ -85,7 +86,7 @@ export default function Report() {
         <Container className="py-8 sm:py-10">
           <BackLink to="/analysis">AI Analysis</BackLink>
           <div className="mt-4 flex flex-wrap items-center gap-2">
-            <span className="chip border-gold-500 bg-gold-100 text-gold-600">{ev.status === 'ai-generated' ? 'AI-generated, administrator-reviewed draft' : 'Worked example, not a live AI output'}</span>
+            <span className="chip border-gold-500 bg-gold-100 text-gold-600">{ev.status === 'ai-generated' ? (ev.id.startsWith('eval-ai-') ? 'AI-generated · references machine-checked · not reviewed by a lawyer' : 'AI-generated, administrator-reviewed draft') : 'Worked example, not a live AI output'}</span>
             <span className="chip">Prepared {formatLooseDate(ev.preparedOn)}</span>
           </div>
           <h1 className="mt-4 max-w-4xl text-[1.8rem] font-medium leading-tight text-navy-900 sm:text-4xl">{ev.title}</h1>

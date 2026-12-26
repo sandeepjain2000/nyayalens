@@ -1,0 +1,2826 @@
+[
+  {
+    "id": "eval-ai-state-of-maharashtra-v-praful-desai",
+    "caseId": "state-of-maharashtra-v-praful-desai",
+    "judgmentIds": [
+      "sci-2003-04-01-praful-desai"
+    ],
+    "title": "AI evaluation: State of Maharashtra v. Praful B. Desai",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from indiankanoon.org and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "The trial court allowed evidence to be recorded by video conferencing. The Bombay High Court held, on an interpretation of Section 273 CrPC, that evidence in a criminal trial must be recorded in the physical presence of the accused. The Supreme Court heard the State's appeals and recognised video conferencing as a valid method of recording witness evidence."
+    ],
+    "issues": [
+      "Whether, in a criminal trial, evidence can be recorded by video conferencing.",
+      "Meaning of \"presence\" of the accused in Section 273 CrPC."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court acknowledged the respondents' argument that criminal trial procedure is governed by Article 21 and that any departure from the procedure established by law would be unconstitutional, but held that if the Criminal Procedure Code permits video conferencing, then 'procedure established by law' is followed.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "9"
+        },
+        "quote": "if the existing provisions of the Criminal Procedure Code permit recording of evidence by video conferencing then it could not be said that \"procedure established by law\" has not been followed.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court interpreted Section 273 of the Criminal Procedure Code, holding that the provision for dispensation of personal attendance and recording evidence in the presence of a pleader shows that 'presence' includes constructive presence, and thus actual physical presence is not mandatory.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "12"
+        },
+        "quote": "Thus Section 273 contemplates constructive presence. This shows that actual physical presence is not a must.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court relied on the definition of 'evidence' in Section 3 of the Indian Evidence Act, which includes electronic records, to conclude that evidence in criminal matters can be recorded by video conferencing.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "12"
+        },
+        "quote": "Thus evidence can be both oral and documentary and electronic records can be produced as evidence. This means that evidence, even in criminal matters, can also be by way of electronic records. This would include video-conferencing.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court applied the principle of updating construction for ongoing statutes, citing Francis Bennion and prior Supreme Court decisions, to hold that the Criminal Procedure Code must be interpreted in light of technological changes.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "14-16"
+        },
+        "quote": "It must also be remembered that the Criminal Procedure Code is an ongoing statute.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court distinguished the High Court's reliance on foreign decisions, noting that the question must be decided under Indian law, and observed that the US Supreme Court in Maryland v. Craig had held video conferencing did not violate the Confrontation Clause.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "11"
+        },
+        "quote": "Therefore, what view has been taken by Courts in other countries is irrelevant.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court rejected the argument that video conferencing involves 'virtual reality', explaining that it enables actual seeing and hearing of events as they happen, and thus satisfies the requirement of presence under Section 273.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "19"
+        },
+        "quote": "Video conferencing has nothing to do with virtual reality.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-7",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "legal-interpretation",
+        "text": "The Court held that evidence by video conferencing can be recorded on commission under Sections 284 and 285 of the Criminal Procedure Code, and that the commission can be addressed to a local magistrate who would depute an officer to record evidence at the video conferencing studio.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "20-22"
+        },
+        "quote": "Thus in cases where the attendance of a witness cannot be procured without an amount of delay, expense or inconvenience the Court could consider issuing a commission to record the evidence by way of video conferencing.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-8",
+        "section": "reasoning",
+        "dimension": "natural-justice",
+        "kind": "legal-interpretation",
+        "text": "The Court addressed practical concerns about video conferencing, including oath administration, potential coaching, and perjury, and directed that an officer ensure the accused and counsel are present, can observe demeanour, and have full opportunity to cross-examine.",
+        "paragraph": null,
+        "quote": "The officer shall ensure that the Respondent and his counsel are present when the evidence is recorded and that they are able to observe the demeanour and hear the deposition of Dr. Greenberg.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "high",
+        "paragraphNote": "The cited paragraph number could not be confirmed to contain the quoted passage, so no paragraph is shown."
+      },
+      {
+        "id": "ai-9",
+        "section": "analysis",
+        "dimension": "precedent",
+        "kind": "ai-observation",
+        "text": "The Court left open the question whether a commission can be issued to a country with no reciprocal arrangement, distinguishing the Constitution Bench decision in Ratilal Bhanji Mithani on the basis that the witness there was unwilling, whereas Dr. Greenberg was willing to give evidence. This distinction may invite future litigation.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "21-22"
+        },
+        "quote": "In this case we are not required to consider this aspect and therefore express no opinion thereon.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "moderate",
+        "limitation": "The judgment does not resolve the tension with the Constitution Bench decision; the precedential effect of this distinction is untested."
+      },
+      {
+        "id": "ai-10",
+        "section": "analysis",
+        "dimension": "constitutional",
+        "kind": "ai-observation",
+        "text": "The Court's interpretation of 'presence' under Section 273 as including constructive presence is a significant expansion of the concept, but it remains consistent with the constitutional requirement of a fair trial as it safeguards the accused's right to observe and cross-examine. However, the reliance on the Evidence Act's definition of evidence may not fully address the procedural safeguards under the Criminal Procedure Code.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "12"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "moderate",
+        "limitation": "This observation is based solely on the judgment text; no external constitutional analysis or subsequent case law was considered."
+      },
+      {
+        "id": "ai-11",
+        "section": "analysis",
+        "dimension": "procedure",
+        "kind": "ai-observation",
+        "text": "The Court's directions for recording evidence by video conferencing include conditions such as the witness being in a country with an extradition treaty and laws punishing perjury, but these conditions are stated as 'prudence' rather than mandatory requirements, which could lead to inconsistent application.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "19"
+        },
+        "quote": "Therefore as a matter of prudence evidence by video-conferencing in open Court should be only if the witness is in a country which has an extradition treaty with India and under whose laws contempt of Court and perjury are also punishable.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "moderate",
+        "limitation": "The judgment does not clarify whether these conditions are binding or merely advisory."
+      },
+      {
+        "id": "ai-12",
+        "section": "comparison",
+        "dimension": "consistency",
+        "kind": "ai-observation",
+        "text": "The Court's decision overrules the High Court's interpretation of Section 273, but it agrees with the High Court that Section 273 is mandatory. The difference lies in the meaning of 'presence', which the Supreme Court held to include constructive presence, thereby avoiding a contradiction.",
+        "paragraph": {
+          "judgmentId": "sci-2003-04-01-praful-desai",
+          "paras": "11-12"
+        },
+        "quote": "To this extant no fault can be found with the Judgment of the High Court.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "praf-sc"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "The whole judgment text (41,957 characters) was analysed.",
+      "Only the Supreme Court judgment of 2003-04-01 was analysed. The other decisions in this matter (Bombay HC (seat not stated)) were not.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run.",
+      "1 cited paragraph(s) were removed because the quoted passage was not found inside that paragraph; the observation is kept without a paragraph."
+    ],
+    "sourceIds": [
+      "praf-sc"
+    ]
+  },
+  {
+    "id": "eval-ai-ajmal-kasab-v-state-of-maharashtra",
+    "caseId": "ajmal-kasab-v-state-of-maharashtra",
+    "judgmentIds": [
+      "sci-2012-08-29-kasab"
+    ],
+    "title": "AI evaluation: Kasab v. State of Maharashtra",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from indiankanoon.org (opening and closing portions) and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "The accused, a Pakistani national, was sentenced at trial to five death penalties and an equal number of life terms for offences arising from the November 2008 Mumbai attacks. The Bombay High Court upheld the death sentence and the Supreme Court dismissed the appeals, holding that waging war against the country was the primary offence."
+    ],
+    "issues": [
+      "Whether the accused was guilty of waging war against the Government of India and of murder and terrorism-related offences.",
+      "Whether the death sentence was warranted.",
+      "The State's appeal against two co-accused acquitted by the courts below."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "verified-fact",
+        "text": "The Court records that the appellant was unrepresented in his jail appeal and that it appointed senior counsel Mr. Raju Ramachandran, assisted by Mr. Gaurav Agrawal, to represent him, noting that he thus received legal assistance of a standard not available to most Indian nationals.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "5"
+        },
+        "quote": "Kasab was unrepresented in the appeal preferred by him from jail and this Court, therefore, appointed Mr. Raju Ramachandran, senior advocate, assisted by Mr. Gaurav Agrawal, to represent him.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "verified-fact",
+        "text": "The Court states that, because the case involves a death sentence, it intends to examine the materials on record first hand and reach its own conclusions on all issues of fact and law, unbound by the findings of the trial court and the High Court.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "6"
+        },
+        "quote": "we intend to examine the materials on record first hand, in accordance with the time-honoured practice of this Court, and come to our own conclusions on all issues of facts and law, unbound by the findings of the trial court and the High Court.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "verified-fact",
+        "text": "The judgment describes the magistrate's recording of the Section 164 CrPC confession: the appellant was insulated from police, given 24 hours and then 48 hours for reflection in judicial custody, cautioned about consequences, and asked whether he needed an advocate (he declined). The statement was recorded over February 20–21, 2009, with certificates under Section 164(4) CrPC.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "11-15"
+        },
+        "quote": "She then asked if he needed an advocate while making the confession. Once again, he answered in the negative.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high",
+        "limitation": "The judgment text supplied omits the middle portion of the judgment, so the Court's later legal analysis of the confession's voluntariness is not available for review."
+      },
+      {
+        "id": "ai-4",
+        "section": "analysis",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court acknowledges the appellant's submission that the confession's unnecessary detail suggests it was not truly voluntary but that the prosecution was 'speaking through his mouth', and states it will scan the confession in full to address that submission.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "16"
+        },
+        "quote": "the great detail of the confessional statement only shows that it was not the appellant but the prosecution that was speaking through his mouth.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high",
+        "limitation": "The Court's ultimate conclusion on this submission is in the omitted portion of the text."
+      },
+      {
+        "id": "ai-5",
+        "section": "analysis",
+        "dimension": "consistency",
+        "kind": "verified-fact",
+        "text": "The Court notes that the part of the confession concerning the Mumbai attack is corroborated by objective findings and evidence, while the conspiracy and preparation took place in Pakistan, making investigation there impossible for Indian agencies; it states extensive material was nonetheless gathered to corroborate that part.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "8"
+        },
+        "quote": "the conspiracy and the preparation for the attack took place in Pakistan and, therefore, it was impossible for any agency of this country to make investigations in regard to that part of the case.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high",
+        "limitation": "The corroborating material itself is described in the omitted portion of the judgment and could not be checked."
+      },
+      {
+        "id": "ai-6",
+        "section": "comparison",
+        "dimension": "consistency",
+        "kind": "verified-fact",
+        "text": "The trial court acquitted the two co-accused, Fahim Ansari and Sabauddin Ahamed, giving them the benefit of doubt on conspiracy and abetment and holding the prosecution failed to establish the direct charges; the High Court confirmed Kasab's death sentences but did not interfere with the acquittals, and the State appealed to the Supreme Court.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "3-5"
+        },
+        "quote": "The other two accused were acquitted of all charges.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high",
+        "limitation": "The Supreme Court's disposition of the State's appeal against acquittal is in the omitted portion of the text."
+      },
+      {
+        "id": "ai-7",
+        "section": "analysis",
+        "dimension": "reasoning",
+        "kind": "verified-fact",
+        "text": "The Court records the scale of the attack: 166 killed (including 18 policemen/security personnel and 26 foreign nationals) and 238 injured, with property loss assessed at over Rs. 150 crore; it attributes at least 7 killings personally to the appellant and 72 in furtherance of common intention with Abu Ismail.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "7"
+        },
+        "quote": "The terrorists killed one hundred and sixty-six (166) people and injured, often grievously, two hundred and thirty-eight (238) people.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-8",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "verified-fact",
+        "text": "The Court commends the trial judge's conduct of proceedings and maintenance of record as exemplary and recommends that the trial court records be included in the curriculum of judicial academies as a model for criminal trial proceedings.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "603"
+        },
+        "quote": "The manner in which he conducted the trial proceedings and maintained the record is exemplary.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-9",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "verified-fact",
+        "text": "The Court directs the Maharashtra Government to pay Rs. 11 lakh to Mr. Raju Ramachandran and Rs. 3.5 lakh to Mr. Gaurav Agrawal as token remuneration for their assistance to the Court, payable within two months.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "604"
+        },
+        "quote": "We direct the Maharashtra Government to pay a sum of Rupees eleven lakh (Rs.11 Lakhs) to Mr. Raju Ramachandran and Rupees three lakh fifty thousand to Mr. Gaurav Agrawal (Rs 3.5 Lakhs) as token remuneration",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-10",
+        "section": "analysis",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "In his concurring opinion, Justice Chandramauli Kr. Prasad observes that while absolute certainty is ordinarily a myth and the law accepts probability as a working substitute for proof beyond reasonable doubt, on the evidence in this case he is 'more than certain' of the conspiracy, training in Pakistan and execution in Mumbai.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "In all human affairs absolute certainty is myth.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "high",
+        "limitation": "This passage appears in the concurring opinion after paragraph 605 and is not within a numbered paragraph of the judgment text."
+      },
+      {
+        "id": "ai-11",
+        "section": "analysis",
+        "dimension": "natural-justice",
+        "kind": "ai-observation",
+        "text": "The judgment's detailed account of the magistrate's repeated cautions and reflection periods suggests careful attention to voluntariness of the confession, but the supplied text omits the Court's substantive analysis of the confession's admissibility and voluntariness, so the reasoning on this natural-justice-sensitive issue could not be assessed.",
+        "paragraph": {
+          "judgmentId": "sci-2012-08-29-kasab",
+          "paras": "11-15"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "moderate",
+        "limitation": "The middle portion of the judgment is omitted from the supplied text; the Court's legal conclusions on the confession and on sentencing are not available for review."
+      },
+      {
+        "id": "ai-12",
+        "section": "analysis",
+        "dimension": "precedent",
+        "kind": "ai-observation",
+        "text": "The footnotes list numerous Supreme Court and foreign authorities (including US, UK, Australian and European Court of Human Rights decisions), indicating comparative and precedent-based reasoning, but the body text discussing these authorities is in the omitted portion, so the binding versus persuasive treatment could not be verified.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "kas-sc"
+        ],
+        "confidence": "low",
+        "limitation": "Only footnote citations are visible; the passages applying them are omitted, so no paragraph number can be assigned."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "Only the opening 40,000 and closing 50,000 characters of the judgment text (17% of 523,627 characters) were given to the model. The middle was not read, so points made only there may be missing.",
+      "Only the Supreme Court judgment of 2012-08-29 was analysed. The other decisions in this matter (Bombay HC (seat not stated)) were not.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run."
+    ],
+    "sourceIds": [
+      "kas-sc"
+    ]
+  },
+  {
+    "id": "eval-ai-gn-saibaba-uapa-gadchiroli",
+    "caseId": "gn-saibaba-uapa-gadchiroli",
+    "judgmentIds": [
+      "hc-nagpur-2024-03-05-saibaba"
+    ],
+    "title": "AI evaluation: Saibaba / Tirki UAPA appeals",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from indiankanoon.org (opening and closing portions) and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "A Gadchiroli Sessions Court convicted six accused under the UAPA and Section 120-B IPC in March 2017. The Nagpur Bench acquitted them in October 2022. The Supreme Court suspended that order the next day and, on 19 April 2023, set it aside and remanded the appeals to a different Bench. A new Bench of the High Court allowed the appeals and acquitted the accused on 5 March 2024."
+    ],
+    "issues": [
+      "Whether sanction to prosecute under Section 45 UAPA, including the independent-review requirement, was valid.",
+      "Whether the prosecution proved its case beyond reasonable doubt.",
+      "Whether the Supreme Court should interfere with an appellate acquittal and, if so, how (suspension, remand)."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "verified-fact",
+        "text": "The High Court's earlier judgment of 14.10.2022 set aside the conviction for want of valid sanction under Section 45(1) UAPA, but the Supreme Court set aside that judgment and remitted the appeals for fresh decision on merits and on the question of sanction, with consent of parties.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "5-6"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "verified-fact",
+        "text": "The Supreme Court directed that the appeals be placed before a Bench other than the one that passed the earlier judgment, and the Acting Chief Justice assigned the appeals to the Bench headed by Vinay Joshi, J.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "6-7"
+        },
+        "quote": "the propriety demands that, on remand, the Appeals be placed before another Bench so as to avoid any further apprehensions.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court held that the prosecution failed to prove the electronic evidence in terms of the Indian Evidence Act and the Information Technology Act, and that the hard disk and other devices seized from accused No. 6 were not shown to be 'Secure Electronic Record' under Section 85-B of the Evidence Act.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "314-315"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court treated the Supreme Court's decisions in Vernon and Thwaha Fasal as binding precedent on the requirements of Sections 18, 20, 38 and 39 UAPA and on balancing fundamental rights under Article 19, rejecting the prosecution's argument that those bail-stage decisions did not apply.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "323"
+        },
+        "quote": "The discussion in both these judgments on the requirements of bringing out the offence, and the balance to be struck whilst doing so to uphold the fundamental rights of freedom of speech and liberty of the accused enshrined in Article 19 would be, in our opinion, binding precedent and must be follow",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court held that mere possession of literature containing a particular political or social philosophy, not proved to be authored by the accused and otherwise accessible on the internet, would to some extent violate the fundamental rights of a citizen under Article 19 of the Constitution.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "324"
+        },
+        "quote": "would to a certain extent be violative of the fundamental rights of any citizen under Article 19 of the Constitution of India.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court held that the prosecution did not establish any specific terrorist act, violence or incident connecting the accused, and that mere presence in videos or possession of material did not make out an offence under the UAPA.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "325-327"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-7",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court found that the prosecution failed to establish the offence of preparation or conspiracy, as the accused were not charged with preparation to commit a particular terrorist act and the CDR only showed acquaintance.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "331"
+        },
+        "quote": "The accused have not been charged of making preparation to commit a particular terrorist act.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-8",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "verified-fact",
+        "text": "The Court noted that the case diary was kept in loose, unpaginated form, contrary to the mandate of Section 172 of the Code, and that the Investigating Officer admitted this in a serious crime.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "332-333"
+        },
+        "quote": "Admittedly, such procedural mandate was not followed in a serious crime like this, which is not free from doubt.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-9",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "verified-fact",
+        "text": "The Court observed that the police did not arrest accused No. 6 for almost eight months despite knowing his alleged complicity and place of abode, and the reason of law and order problems was not explained to the Court's satisfaction.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "334"
+        },
+        "quote": "The reason for not arresting accused No.6 G.N. Saibaba for considerable period despite knowing his alleged complexity and his place of abode has not been explained to our satisfaction.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-10",
+        "section": "analysis",
+        "dimension": "natural-justice",
+        "kind": "ai-observation",
+        "text": "The Court's reliance on the Supreme Court's remand order and its direction to place the appeals before a different Bench appears to have been complied with, though the full procedural history of the remand and the consent of parties is only partially reflected in the supplied text.",
+        "paragraph": {
+          "judgmentId": "hc-nagpur-2024-03-05-saibaba",
+          "paras": "6-7"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "sai-hc24"
+        ],
+        "confidence": "moderate",
+        "limitation": "The complete Supreme Court order and the consent terms are not reproduced in full in the supplied text."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "Only the opening 40,000 and closing 50,000 characters of the judgment text (24% of 379,110 characters) were given to the model. The middle was not read, so points made only there may be missing.",
+      "Courts below, if any, and later proceedings were not analysed.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run.",
+      "4 candidate observation(s) were discarded because their paragraph references could not be confirmed in the text."
+    ],
+    "sourceIds": [
+      "sai-hc24"
+    ]
+  },
+  {
+    "id": "eval-ai-indian-hotel-and-restaurant-association-dance-bars",
+    "caseId": "indian-hotel-and-restaurant-association-dance-bars",
+    "judgmentIds": [
+      "sci-2019-01-17-dance-bars"
+    ],
+    "title": "AI evaluation: Dance bars: Indian Hotel and Restaurant Association v. State of Maharashtra",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from indiankanoon.org (opening and closing portions) and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "In 2006 the Bombay High Court declared Section 33A of the Bombay Police Act (inserted in 2005) ultra vires Articles 14 and 19(1)(g). The Supreme Court upheld that judgment in 2013. Maharashtra legislated again in 2014 and 2016. The Supreme Court stayed the 2014 amendment in 2015 and, on 17 January 2019, upheld the 2016 Act while striking down some of its provisions."
+    ],
+    "issues": [
+      "Whether a prohibition on dance performances in establishments below a classification threshold violated Articles 14 and 19(1)(g).",
+      "How far a legislature may re-enact a restriction after a court strikes it down.",
+      "Which parts of the 2016 Act and Rules were unreasonable restrictions."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court distinguishes the 2013 judgment in Indian Hotel and Restaurants Association (1), noting that the earlier provision imposed an absolute prohibition on dance performances in covered establishments, whereas the 2016 Act prohibits only 'obscene dance' and defines that term. The Court observes that the discrimination-based reasoning in the earlier case may not apply because the new Act does not create two classes of establishments.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "72-74"
+        },
+        "quote": "In contrast, the present regime prohibits ‘obscene dance’ and defines this term as well.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court upholds the definition of 'obscene dance' in Section 2(8)(i), finding that the expression 'arouse the prurient interest of the audience' is not vague because Section 292 of the Indian Penal Code uses the same expression in its deeming provision on obscenity. The Court relies on dictionary meanings and foreign jurisprudence to give content to 'prurient'.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "81-89"
+        },
+        "quote": "Section 2(8) incorporates the definition of obscenity as laid down in the IPC",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court strikes down Section 6(4) of the Act, which prohibits granting a licence for a discotheque or orchestra at a place licensed under the Act (and vice versa), holding it 'totally arbitrary and irrational' with no nexus to the stated purpose. The Court rejects the State's justification that the provision was needed to enforce stringent licence conditions for dance bars.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "90"
+        },
+        "quote": "The impugned provision, in our view, is totally arbitrary and irrational and has no nexus with the so-called purpose sought to be achieved.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court rejects the challenge to Section 8(2) of the Act, which prescribes up to three years' imprisonment for allowing obscene dance or exploiting working women, compared to three months under Section 294 IPC. The Court holds that Section 8(2) must be read with Section 8(1) and addresses different conduct—using a place without a licence versus allowing obscene dance even with a licence—so the enhanced punishment is not discriminatory.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "91-92"
+        },
+        "quote": "the offence under Section 8(2) is somewhat different from the offence that is stipulated in Section 294 IPC",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court partially upholds Section 8(4) of the Act: it accepts the prohibition on throwing or showering coins or currency notes on stage as justified to check indecency, but sets aside the requirement that tips be given only by adding them to the bill, holding that the State cannot impose a particular manner of tipping and that personal handing over of notes to dancers is not inappropriate.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "93"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "natural-justice",
+        "kind": "legal-interpretation",
+        "text": "The Court quashes Rule 3(3)(i) of the Rules, which requires an applicant to possess 'good character' and 'antecedents' and to have no 'criminal record' in the past ten years, finding these expressions vague and capable of arbitrary interpretation by the licensing authority. The Court also sets aside Condition No. 16 of Part B in its present form, with liberty to the rule-making authority to frame a precise provision.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "95"
+        },
+        "quote": "These expressions are capable of any interpretation and, therefore, it is left to the wisdom of the licensing authority",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-7",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court strikes down the requirement in Condition No. 2 of Part A for a non-transparent partition between hotel, restaurant and bar room areas and a fixed partition between permit room and dance room, finding no rationality or justification for it and noting that a similar condition was struck down on an earlier occasion.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "96-97"
+        },
+        "quote": "we do not find any rationality or justification in imposing such a condition which appears to be quite unreasonable",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-8",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court quashes Condition No. 11 of Part A, which requires the place to be at least one kilometre away from educational and religious institutions, accepting the petitioners' submission that in Mumbai it would be difficult to find any such place, making the condition impossible to fulfil and effectively barring licences. The Court grants liberty to prescribe a reasonable and workable distance.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "98"
+        },
+        "quote": "This, therefore, amounts to fulfilling an impossible condition",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-9",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court partially sets aside Condition No. 2 of Part B: it upholds the requirements of a written contract, deposit of remuneration in bank accounts and submission of contracts to the licensing authority as promoting transparency, but strikes down the requirement of employment on a monthly salary, holding that it restricts other lawful modes of employment and infringes the workers' rights under Article 19(1)(g).",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "99"
+        },
+        "quote": "the condition of employing such persons on monthly salary does not stand the judicial scrutiny",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-10",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court upholds Condition No. 9 of Part B, which restricts dance performances to between 6:00 P.M. and 11:30 P.M., finding it not manifestly unreasonable and noting that 5½ hours of performance time is substantial, even though establishments may otherwise remain open later.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "100"
+        },
+        "quote": "Even a period of 6 pm to 11:30 pm for dance performances is quite sufficient and substantial",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-11",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court quashes Condition No. 12 of Part B, which prohibits serving alcoholic beverages in a bar room where dances are staged, holding it 'totally disproportionate, unreasonable and arbitrary' and rejecting the presumption that persons consuming alcohol would misbehave with dancers as equally applicable to other bar rooms where women serve alcohol.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "101"
+        },
+        "quote": "This is totally disproportionate, unreasonable and arbitrary.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-12",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court sets aside Condition No. 20 of Part B, which mandates CCTV cameras in bar rooms and public areas with 30-day recording preservation, holding it 'totally inappropriate' and an invasion of privacy violative of Articles 14, 19(1)(a) and 21, relying on K.S. Puttaswamy.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "102"
+        },
+        "quote": "This again would be totally inappropriate and amounts to invasion of privacy",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-13",
+        "section": "analysis",
+        "dimension": "consistency",
+        "kind": "ai-observation",
+        "text": "The Court notes the State's candid statement that not a single establishment had been granted a licence under the 2016 Act, and observes that many licence conditions are virtually impossible to perform, so that a seemingly regulatory statute operates as an indirect prohibition. This raises a question whether the cumulative effect of the conditions, rather than any single condition, was adequately examined; the judgment does not quantify how many applications were rejected or on which grounds.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "74, 104"
+        },
+        "quote": "not a single establishment is given any licence so far under Section 3 of the impugned Act",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "moderate",
+        "limitation": "The judgment does not provide data on the number of licence applications or the specific reasons for rejection; the observation is based on the Court's summary statement."
+      },
+      {
+        "id": "ai-14",
+        "section": "analysis",
+        "dimension": "precedent",
+        "kind": "ai-observation",
+        "text": "The Court relies on the 2013 judgment's rejection of the State's trafficking and public-morality justifications, yet the 2016 Act's preamble repeats similar objectives. The Court does not expressly decide whether the State has now produced fresh empirical material to support those objectives; it instead focuses on the specific impugned provisions. Whether the earlier evidentiary findings bind the State in enacting a differently framed statute is not fully addressed.",
+        "paragraph": {
+          "judgmentId": "sci-2019-01-17-dance-bars",
+          "paras": "74, 103"
+        },
+        "quote": "the legislature has passed the Act almost on the same lines on which Section 33A in Maharashtra Police Act was inserted, without any fresh exercise or empirical study",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "dance-sc19"
+        ],
+        "confidence": "moderate",
+        "limitation": "The judgment does not set out the full evidentiary record before the Court on the 2016 Act; the observation is limited to the reasoning as reported."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "Only the opening 40,000 and closing 50,000 characters of the judgment text (50% of 179,977 characters) were given to the model. The middle was not read, so points made only there may be missing.",
+      "Only the Supreme Court judgment of 2019-01-17 was analysed. The other decisions in this matter (Bombay HC (seat not stated), Supreme Court) were not.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run."
+    ],
+    "sourceIds": [
+      "dance-sc19"
+    ]
+  },
+  {
+    "id": "eval-ai-maratha-reservation-jaishri-patil",
+    "caseId": "maratha-reservation-jaishri-patil",
+    "judgmentIds": [
+      "sci-2021-05-05-maratha-reservation"
+    ],
+    "title": "AI evaluation: Jaishri Laxmanrao Patil v. Chief Minister (Maratha reservation)",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from indiankanoon.org (opening and closing portions) and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "The Maharashtra legislature enacted the SEBC Act, 2018 to give the Maratha community 16% reservation, taking the State's total above 50%. On 27 June 2019 the Bombay High Court upheld the Act but said 16% was not justifiable and reduced it to 12% in education and 13% in jobs. A Constitution Bench of the Supreme Court set the Act aside on 5 May 2021."
+    ],
+    "issues": [
+      "Whether the Indra Sawhney 50% ceiling should be revisited.",
+      "Whether extraordinary circumstances justified exceeding the ceiling for the Maratha community.",
+      "Effect of the Constitution (102nd Amendment) Act, 2018 on the State's power to identify backward classes."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "verified-fact",
+        "text": "The Constitution Bench framed six questions, including whether the 102nd Amendment deprives State legislatures of power to identify SEBCs and whether Article 342A abrogates States' power to legislate for backward classes.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "9"
+        },
+        "quote": "Whether the Constitution One Hundred and Second Amendment deprives the State Legislature of its power to enact a legislation determining the socially and economically backward classes",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court held that Indra Sawhney does not require reference to a larger bench or reconsideration in light of subsequent constitutional amendments, judgments and changed social dynamics.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "188"
+        },
+        "quote": "Indra Sawhney (supra) does not require to be referred to a larger bench nor does it require reconsideration",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court concluded that the 12% and 13% Maratha reservation in addition to 50% social reservation is not covered by exceptional circumstances contemplated in Indra Sawhney.",
+        "paragraph": null,
+        "quote": "granting 12% and 13% reservation for Maratha community in addition to 50% social reservation is not covered by exceptional circumstances",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high",
+        "paragraphNote": "The cited paragraph number could not be confirmed to contain the quoted passage, so no paragraph is shown."
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court held that the State Government, on the strength of the Gaikwad Commission Report, has not made out a case of extraordinary situation and exceptional circumstances to fall within the Indra Sawhney exception.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "188"
+        },
+        "quote": "has not made out a case of existence of extraordinary situation and exceptional circumstances in the State",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court interpreted Articles 366(26C) and 342A to mean that the President alone, to the exclusion of all other authorities, is empowered to identify SEBCs and publish the list under Article 342A(1).",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "188"
+        },
+        "quote": "the President alone, to the exclusion of all other authorities, is empowered to identify SEBCs",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court clarified that States may only make suggestions to the President or the Commission under Article 338B for inclusion, exclusion or modification of castes in the list published under Article 342A(1).",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "188"
+        },
+        "quote": "The states can, through their existing mechanisms, or even statutory commissions, only make suggestions to the President or the Commission under Article 338B",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-7",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court held that the reference to 'the Central List' in Article 342A(2) is the list notified by the President under Article 342A(1), and it is the only list for all purposes of the Constitution; once published, it can only be amended by Parliament.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "188"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-8",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court held that States' power to make reservations, determine quantum, nature of benefits and all other matters under Articles 15 and 16—except identification of SEBCs—remains undisturbed.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "188"
+        },
+        "quote": "The states’ power to make reservations, in favour of particular communities or castes, the quantum of reservations, the nature of benefits and the kind of reservations, and all other matters falling within the ambit of Articles 15 and 16 – except with respect to identification of SEBCs, remains undi",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-9",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court held that Article 342A does not affect or damage the federal polity and does not violate the basic structure of the Constitution.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "188"
+        },
+        "quote": "Article 342A of the Constitution by denuding States power to legislate or classify in respect of “any backward class of citizens” does not affect or damage the federal polity and does not violate the basic structure of the Constitution of India.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-10",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court held that the 102nd Amendment is not contrary to or violative of the proviso to Article 368(2), rejecting the ratification challenge.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "187"
+        },
+        "quote": "The 102nd Amendment is also not contrary to or violative of proviso to Article 368 (2) of the Constitution of India.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-11",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "legal-interpretation",
+        "text": "The Court directed that until the President publishes a list under Article 342A(1), existing SEBC lists operating in all States and Union Territories continue to operate, invoking Article 142 to avoid a vacuum.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "188"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-12",
+        "section": "analysis",
+        "dimension": "consistency",
+        "kind": "ai-observation",
+        "text": "The Court's conclusion that the President alone can identify SEBCs, coupled with the Article 142 direction that existing State lists continue temporarily, creates a transitional arrangement that may raise questions about the status of State-identified SEBCs after the President's list is published. This is an observation on the practical operation of the directions, not a contradiction in the Court's reasoning.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "188"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "moderate",
+        "limitation": "The full text of the majority judgment by Ashok Bhushan, J. is not available in the supplied extract; the observation is based on the concurring judgment of S. Ravindra Bhat, J."
+      },
+      {
+        "id": "ai-13",
+        "section": "analysis",
+        "dimension": "precedent",
+        "kind": "ai-observation",
+        "text": "The Court relied on Sajjan Singh and Kihoto Hollohan to hold that indirect impact on State legislative power does not require ratification under Article 368(2). The application of the 'pith and substance' test to the 102nd Amendment appears consistent with those precedents, though the full reasoning of the majority on this point could not be checked from the extract.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "181-183"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "moderate",
+        "limitation": "The extract omits the middle portion of the judgment, including the majority's reasoning on the ratification issue."
+      },
+      {
+        "id": "ai-14",
+        "section": "analysis",
+        "dimension": "reasoning",
+        "kind": "ai-observation",
+        "text": "The concurring judgment acknowledges that the Select Committee proposed amendments to preserve State power to identify SEBCs but these were dropped, and the Court declined to read them into the Constitution. This interpretive choice is reasoned but may be debated as to whether it gives sufficient weight to legislative history.",
+        "paragraph": {
+          "judgmentId": "sci-2021-05-05-maratha-reservation",
+          "paras": "163-167"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "mar-sc"
+        ],
+        "confidence": "moderate",
+        "limitation": "The extract does not include the full parliamentary debates or the majority's treatment of this issue."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "Only the opening 40,000 and closing 50,000 characters of the judgment text (12% of 776,808 characters) were given to the model. The middle was not read, so points made only there may be missing.",
+      "Only the Supreme Court judgment of 2021-05-05 was analysed. The other decisions in this matter (Bombay HC (seat not stated)) were not.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run.",
+      "1 cited paragraph(s) were removed because the quoted passage was not found inside that paragraph; the observation is kept without a paragraph."
+    ],
+    "sourceIds": [
+      "mar-sc"
+    ]
+  },
+  {
+    "id": "eval-ai-vodafone-international-holdings",
+    "caseId": "vodafone-international-holdings",
+    "judgmentIds": [
+      "sci-2012-01-20-vodafone"
+    ],
+    "title": "AI evaluation: Vodafone International Holdings v. Union of India",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from indiankanoon.org (opening and closing portions) and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "The case reached the Bombay High Court as a challenge to the Indian tax authorities' attempt to tax capital gains on an offshore share transfer. The High Court ruled for the Revenue in September 2010. On 20 January 2012 the Supreme Court reversed that decision, holding that the law as it then stood did not reach the transaction. Parliament responded with retrospective legislation."
+    ],
+    "issues": [
+      "Whether the transfer of shares of a foreign company holding Indian assets attracts capital gains tax in India under the Income-tax Act as it then stood.",
+      "Jurisdiction of the Indian authorities over the transaction."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that Section 9(1)(i) of the Income Tax Act, 1961, on a plain reading, covers only income arising from the transfer of a capital asset situated in India and does not extend to indirect transfers of capital assets situated in India. It reasons that the words 'either directly or indirectly' govern 'all income accruing or arising' and not the transfer of the capital asset itself.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "163-165"
+        },
+        "quote": "Section 9, therefore, covers only income arising from a transfer of a capital asset situated in India and it does not purport to cover income arising from the indirect transfer of capital asset in India.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court invokes Article 265 of the Constitution to hold that no tax can be levied without authority of law, and that a purposive construction of Section 9 to include indirect transfers without legislative sanction would be contrary to the ratio in Mathuram Agrawal. It emphasises strict construction of taxing statutes.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "169-170"
+        },
+        "quote": "Article 265 states that no tax shall be levied except by authority of law.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court clarifies that McDowell and Azadi Bachao are not in conflict: the majority in McDowell agreed with Chinnappa Reddy J only as to tax evasion through colourable devices and dubious methods, not as to all tax planning. It thus declines to overrule Azadi Bachao.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "64"
+        },
+        "quote": "there is no conflict between McDowell and Azadi Bachao or between McDowell and Mathuram Agrawal.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court reviews English authorities (Westminster, Ramsay, Dawson, Craven v White) and concludes that Ramsay lays down a principle of statutory interpretation rather than an overarching anti-avoidance doctrine, and that genuine strategic tax planning is not abandoned.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "59-63"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that Section 9(1)(i) contains no 'look through' provision and that such a mechanism cannot be read into the word 'through' by construction; shifting the situs of an asset requires express legislation.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "174"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court compares Section 9(1)(i) with Section 64, noting that where the Legislature intended to cover indirect transfers it said so expressly; the absence of such language in Section 9(1)(i) indicates indirect transfers were not intended to be covered.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "173"
+        },
+        "quote": "Wherever \"indirect transfers\" are intended to be covered, the Legislature has expressly provided so.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-7",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "Applying the source test, the Court finds that the sale took place outside India between offshore companies, so the source of the gain is outside India unless legislation ropes in such transactions. It also finds the Revenue failed to establish both the resident test and the source test.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "167"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-8",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court concludes that on transfer of the CGP share, HTIL transferred only its 42% equity interest in HEL and approximately 10% pro-rata to Vodafone; the transfer was offshore, money was paid offshore, parties were non-residents, and hence there was no transfer of a capital asset situated in India.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "154"
+        },
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-9",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that Section 195(1) applies only to payments made by a resident to a non-resident and not between two non-residents situated outside India; 'any person responsible for paying' means a person resident in India. Vodafone was therefore not obliged to respond to the Section 163 notice.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "185-187"
+        },
+        "quote": "Section 195, in our view, would apply only if payments made from a resident to another non-resident and not between two non-residents situated outside India.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-10",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court notes that Article 246 and Article 245(2) permit Parliament to make laws with extra-territorial operation, but holds that a presumption of territoriality applies to Section 195 absent clear intention to the contrary, relying on English authorities such as Ex Parte Blain and Clark v Oceanic Contractors.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "183-185"
+        },
+        "quote": "Article 245(2) says that no law made by the Parliament shall be deemed to be invalid on the ground that it would have extra territorial operation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-11",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court examines various rights and entitlements (loans, preference shares, non-compete agreement, Hutch brand, Oracle license) and holds they are not capital assets attracting capital gains tax in India, as they were contractual rights or offshore transactions not amounting to transfer of a capital asset situated in India.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "149-153"
+        },
+        "quote": "a non-compete agreement entered into outside India would not give rise to a taxable event in India.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ai-12",
+        "section": "inconsistency",
+        "dimension": "consistency",
+        "kind": "ai-observation",
+        "text": "The judgment as supplied is incomplete: the middle portion (including the Chief Justice's main reasoning and conclusions) is omitted, and the text ends with the concurring judgment of Radhakrishnan J. The full reasoning of the majority and the final order cannot be verified from the supplied text.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "high",
+        "limitation": "The judgment text is truncated; the omitted portion may contain additional reasoning and conclusions."
+      },
+      {
+        "id": "ai-13",
+        "section": "analysis",
+        "dimension": "procedure",
+        "kind": "ai-observation",
+        "text": "The Court notes that the High Court had held the transaction taxable and dismissed the writ petition; the Supreme Court disagrees with that conclusion. The procedural history (writ petition dismissed by Bombay High Court) is recorded, but the full appellate reasoning is not fully visible due to the omission.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "53"
+        },
+        "quote": "Writ Petition No. 1325 of 2010 before the Bombay High Court which was dismissed on 8.09.2010",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "moderate",
+        "limitation": "The High Court's reasoning is only summarised in the supplied text."
+      },
+      {
+        "id": "ai-14",
+        "section": "analysis",
+        "dimension": "natural-justice",
+        "kind": "ai-observation",
+        "text": "The Court observes that the Revenue adopted a 'dissecting approach' at the Department level, which it criticises as contrary to the requirement to look at the entire transaction as a whole. This raises a question of fair assessment, though the Court does not frame it as a natural justice violation.",
+        "paragraph": {
+          "judgmentId": "sci-2012-01-20-vodafone",
+          "paras": "60"
+        },
+        "quote": "In the present case, the Revenue has adopted a dissecting approach at the Department level.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "vod-sc"
+        ],
+        "confidence": "moderate",
+        "limitation": "The observation is based on the Court's characterisation; the full departmental record is not before us."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "Only the opening 40,000 and closing 50,000 characters of the judgment text (29% of 314,100 characters) were given to the model. The middle was not read, so points made only there may be missing.",
+      "Courts below, if any, and later proceedings were not analysed.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run."
+    ],
+    "sourceIds": [
+      "vod-sc"
+    ]
+  },
+  {
+    "id": "eval-ai-riley-v-california-cell-phone",
+    "caseId": "riley-v-california-cell-phone",
+    "judgmentIds": [
+      "scotus-2014-06-25-riley"
+    ],
+    "title": "AI evaluation: Riley v. California (cell phone search)",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from www.law.cornell.edu and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "David Riley moved to suppress evidence taken from his cell phone, which police had searched without a warrant after his arrest. The trial court denied the motion and he was convicted; the California Court of Appeal affirmed. The Supreme Court held that police generally may not, without a warrant, search digital information on a cell phone seized from an arrested person."
+    ],
+    "issues": [
+      "Whether police may, without a warrant, search digital information on a cell phone seized from an individual who has been arrested."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court frames the Fourth Amendment's 'ultimate touchstone' as reasonableness and states that a warrant is generally required for searches undertaken to discover evidence of criminal wrongdoing, with warrantless searches reasonable only if they fall within a specific exception.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the ultimate touchstone of the Fourth Amendment is ‘reasonableness.’",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "The judgment text supplied is an HTML rendering without numbered paragraphs; paragraph numbers could not be verified, so paragraph is set to null."
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court identifies three related precedents—Chimel, Robinson, and Gant—as governing the scope of searches incident to arrest, and explains that Robinson's categorical rule was applied to a cigarette pack found on the arrestee's person.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Three related precedents set forth the rules governing such searches",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs appear in the supplied text; paragraph numbers cannot be cited."
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court declines to extend Robinson's categorical rule to digital data on cell phones, holding that officers must generally secure a warrant before searching such data, because neither Chimel rationale (officer safety, evidence destruction) has much force for digital content.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "We therefore decline to extend Robinson to searches of data on cell phones",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "Paragraph numbers are not present in the supplied text."
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "On officer safety, the Court reasons that digital data cannot itself be used as a weapon and that any indirect threats (e.g., confederates en route) are better addressed through case-specific exigent circumstances rather than a categorical exception.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "data on the phone can endanger no one",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "Paragraph numbers are not present in the supplied text."
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "On evidence destruction, the Court finds remote wiping and encryption concerns distinct from Chimel's focus on an arrestee destroying evidence within reach, notes little evidence of prevalence, and points to Faraday bags, turning the phone off, or disabling auto-lock as targeted responses.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Remote wiping can be fully prevented by disconnecting a phone from the network",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "Paragraph numbers are not present in the supplied text."
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court emphasizes that cell phones differ quantitatively and qualitatively from physical items—immense storage capacity, aggregation of many types of information, historical depth, and pervasiveness—creating substantially greater privacy interests than a brief physical search.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Cell phones differ in both a quantitative and a qualitative sense from other objects",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "Paragraph numbers are not present in the supplied text."
+      },
+      {
+        "id": "ai-7",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court notes that data viewed on a phone may be stored remotely in the cloud, so a search may extend beyond papers and effects in the arrestee's physical proximity; the Government concedes the exception may not stretch to remotely accessed files.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the data a user views on many modern cell phones may not in fact be stored on the device itself",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "Paragraph numbers are not present in the supplied text."
+      },
+      {
+        "id": "ai-8",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court rejects fallback proposals—importing Gant's standard, limiting searches to relevant areas, allowing call-log searches under Smith v. Maryland, and California's analogue test—reasoning each is flawed or would provide few meaningful constraints.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Each of the proposals is flawed and contravenes our general preference to provide clear guidance to law enforcement through categorical rules",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "Paragraph numbers are not present in the supplied text."
+      },
+      {
+        "id": "ai-9",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court acknowledges the decision will affect law enforcement but states the holding is not that cell phone information is immune from search, only that a warrant is generally required, and that exigent circumstances may still justify warrantless searches in particular cases.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Our holding, of course, is not that the information on a cell phone is immune from search",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "Paragraph numbers are not present in the supplied text."
+      },
+      {
+        "id": "ai-10",
+        "section": "comparison",
+        "dimension": "consistency",
+        "kind": "legal-interpretation",
+        "text": "Justice Alito concurs in part and in the judgment, agreeing a warrant is generally required but questioning whether the search-incident-to-arrest rule is based exclusively on officer safety and evidence preservation, and noting the Court's approach creates anomalies favoring digital over hard-copy information.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "I am not convinced at this time that the ancient rule on searches incident to arrest is based exclusively",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "Paragraph numbers are not present in the supplied text."
+      },
+      {
+        "id": "ai-11",
+        "section": "analysis",
+        "dimension": "procedure",
+        "kind": "ai-observation",
+        "text": "The Court's disposition reverses the California Court of Appeal in No. 13-132 and affirms the First Circuit in No. 13-212, which is consistent with its holding that warrantless cell phone searches incident to arrest are generally impermissible. I could not verify the underlying record or lower-court opinions from the supplied text alone.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "We reverse the judgment of the California Court of Appeal in No. 13–132",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "The supplied text is an HTML rendering without numbered paragraphs; lower-court records were not independently reviewed."
+      },
+      {
+        "id": "ai-12",
+        "section": "analysis",
+        "dimension": "natural-justice",
+        "kind": "ai-observation",
+        "text": "The Court's reasoning that a neutral magistrate should draw inferences supports procedural fairness, but the judgment does not address how warrant applications would handle the volume and sensitivity of digital data; this is an observation about the opinion's scope, not a criticism of the outcome.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "drawn by a neutral and detached magistrate instead of being judged by the officer",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "No numbered paragraphs are available; the observation is based on the supplied text only."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "The whole judgment text (75,336 characters) was analysed.",
+      "Courts below, if any, and later proceedings were not analysed.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run.",
+      "This judgment text has no numbered paragraphs, so the observations cannot cite paragraph numbers."
+    ],
+    "sourceIds": [
+      "src-text"
+    ]
+  },
+  {
+    "id": "eval-ai-brown-v-entertainment-merchants-video-games",
+    "caseId": "brown-v-entertainment-merchants-video-games",
+    "judgmentIds": [
+      "scotus-2011-06-27-brown-ema"
+    ],
+    "title": "AI evaluation: Brown v. Entertainment Merchants Association",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from www.law.cornell.edu and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "A California statute prohibited the sale or rental of violent video games to minors, required an \"18\" label and imposed civil fines. Video game and software industry groups challenged it before enforcement. The federal district court held it violated the First Amendment and enjoined it; the Supreme Court affirmed, holding that a content-based restriction on protected speech must pass strict scrutiny, which California could not meet."
+    ],
+    "issues": [
+      "Whether the statute's restriction on violent video games for minors is a content-based restriction on protected speech.",
+      "Whether it satisfies strict scrutiny."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that video games qualify for First Amendment protection because they communicate ideas through familiar literary devices and distinctive interactive features, and that esthetic and moral judgments about art are for the individual, not the government.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "The judgment text supplied does not display numbered paragraph markers, so no paragraph number can be cited."
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court treats United States v. Stevens as controlling, holding that a legislature may not create new categories of unprotected speech by balancing social costs, and that California's attempt to regulate violent speech as obscenity fails because the obscenity exception covers only depictions of sexual conduct.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "That holding controls this case.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs appear in the supplied text; the point is in the unnumbered opinion body."
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court distinguishes Ginsberg v. New York, which upheld a prohibition on sale to minors of sexual material obscene from a child's perspective, reasoning that California's Act does not adjust an existing category of unprotected speech but creates a wholly new content-based category permissible only for speech directed at children.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "It does not adjust the boundaries of an existing category of unprotected speech",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph markers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court states that minors are entitled to significant First Amendment protection and that a State's legitimate power to protect children does not include a free-floating power to restrict the ideas to which children may be exposed.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph markers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court finds no longstanding tradition of specially restricting children's access to depictions of violence, citing Grimm's Fairy Tales, The Odyssey, Dante's Inferno, and Lord of the Flies, and notes historical resistance to dime novels, movies, radio dramas, comic books, television, and music lyrics.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "there is none",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph markers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court applies strict scrutiny because the Act is a content-based restriction on protected speech, requiring a compelling government interest and narrow tailoring, and states that California acknowledges it cannot show a direct causal link between violent video games and harm to minors.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "it is invalid unless California can demonstrate that it passes strict scrutiny",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph markers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-7",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court rejects California's reliance on Turner Broadcasting, reasoning that Turner applied intermediate scrutiny to a content-neutral regulation while California's burden is higher and ambiguous proof will not suffice because the State bears the risk of uncertainty.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "That decision applied intermediate scrutiny to a content-neutral regulation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph markers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-8",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court finds the State's evidence not compelling, noting that the research is based on correlation rather than causation, suffers from admitted methodological flaws, and shows at best minuscule effects indistinguishable from those produced by cartoons, nonviolent games, or pictures of guns.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph markers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-9",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court holds the Act wildly underinclusive because California declined to restrict Saturday morning cartoons, games rated for young children, or pictures of guns, and because the Act permits a parental or avuncular veto without verification, which raises doubts about whether the government is pursuing its invoked interest.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "its regulation is wildly underinclusive when judged against its asserted justification",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph markers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-10",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court holds the Act vastly overinclusive as a means of aiding parental authority because its entire effect supports what the State thinks parents ought to want, not what all parents actually want, and therefore fails narrow tailoring.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "its entire effect is only in support of what the State thinks parents ought to want",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph markers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-11",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court concludes that the legislation is neither fish nor fowl: seriously underinclusive as a means of protecting children from portrayals of violence and seriously overinclusive as a means of assisting concerned parents, and that overbreadth in achieving one goal is not cured by underbreadth in achieving the other.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Legislation such as this, which is neither fish nor fowl, cannot survive strict scrutiny.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph markers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-12",
+        "section": "comparison",
+        "dimension": "consistency",
+        "kind": "ai-observation",
+        "text": "The majority and Justice Alito appear to differ on whether video games are different in kind from other media; the majority says they are different in kind but not in a way that removes First Amendment protection, while Justice Alito is described as unsure whether constitutionally dispositive differences exist. This is a difference of interpretation, not an apparent contradiction.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Well of course it is different in kind, but not in a way that causes the provision and viewing of violent video games",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "The concurrence and dissents are not reproduced in the supplied text, so their reasoning could not be independently checked."
+      },
+      {
+        "id": "ai-13",
+        "section": "analysis",
+        "dimension": "procedure",
+        "kind": "ai-observation",
+        "text": "The Court notes that the vast preponderance of Justice Breyer's research is outside the record and that he admits he cannot say whether the studies on his side are right or wrong; this raises a question about reliance on extra-record material, though the majority itself cites historical and literary examples not in the record.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "The vast preponderance of this research is outside the record",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "The dissent's appendix and the full record are not supplied, so the extent of extra-record reliance could not be verified."
+      },
+      {
+        "id": "ai-14",
+        "section": "analysis",
+        "dimension": "natural-justice",
+        "kind": "ai-observation",
+        "text": "The Court's reasoning that the Act is underinclusive because it permits a parental or avuncular veto without verification, and overinclusive because it restricts young people whose parents think violent games harmless, reflects a concern about tailoring rather than about the fairness of the legislative process; the supplied text does not address procedural fairness in the Act's enforcement.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "No numbered paragraphs are present, and the enforcement provisions of the Act are not reproduced in full."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "The whole judgment text (38,768 characters) was analysed.",
+      "Courts below, if any, and later proceedings were not analysed.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run.",
+      "This judgment text has no numbered paragraphs, so the observations cannot cite paragraph numbers."
+    ],
+    "sourceIds": [
+      "src-text"
+    ]
+  },
+  {
+    "id": "eval-ai-brown-v-plata-prison-population",
+    "caseId": "brown-v-plata-prison-population",
+    "judgmentIds": [
+      "scotus-2011-05-23-plata"
+    ],
+    "title": "AI evaluation: Brown v. Plata (California prisons)",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from www.law.cornell.edu (opening and closing portions) and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "Two long-running federal class actions, one about mental health care (Coleman, filed 1990) and one about medical care (Plata, filed 2001), found that overcrowding in California prisons was the primary cause of constitutionally inadequate care. A three-judge federal court ordered California to reduce its prison population to 137.5% of design capacity within two years. The Supreme Court affirmed on direct appeal."
+    ],
+    "issues": [
+      "Whether overcrowding was the primary cause of the continuing Eighth Amendment violations.",
+      "Whether a population limit was necessary, narrowly drawn and the least intrusive means under the Prison Litigation Reform Act.",
+      "Whether the three-judge court gave proper weight to public safety."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court frames the case as arising from ongoing violations of the Cruel and Unusual Punishments Clause, binding on the States through the Fourteenth Amendment, and states that the violations have persisted for years and remain uncorrected.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "The supplied text has no numbered paragraphs, so no paragraph citation is possible."
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that the PLRA authorizes the relief and that the population limit is necessary to remedy the constitutional violation, subject to the State's right to seek modification.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court construes the PLRA's 'previous order' requirement as satisfied by a single order that failed to remedy the violation, and the 'reasonable time' requirement as requiring a reasonable time to comply with all prior orders, assessed in light of the entire history of remedial efforts.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that it has jurisdiction under 28 U.S.C. §1253 to review whether the three-judge court was properly constituted, including the district courts' decisions to convene it.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "The merits of the decision to convene the three-judge court, therefore, are properly before this Court.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court applies deferential review to the three-judge court's factual findings and primary-cause determination, citing Anderson v. Bessemer City and Salve Regina College v. Russell, while reviewing legal determinations de novo.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that the PLRA's narrow-tailoring requirement is not violated merely because the population limit has collateral effects beyond the plaintiff classes, and that the order must be proportional to the violation and extend no further than necessary.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "The population limit imposed by the three-judge court does not fail narrow tailoring simply because it will have positive effects beyond the plaintiff class.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-7",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court interprets the PLRA's 'substantial weight' to public safety as not requiring the court to certify that its order has no possible adverse impact on the public.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "does not require the court to certify that its order has no possible adverse impact on the public",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-8",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court states that the three-judge court set the population limit at the highest level consistent with an efficacious remedy and ordered reduction in the shortest period reasonably consistent with public safety, and that the 137.5% figure was supported by the record.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the court must set the limit at the highest population consistent with an efficacious remedy",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-9",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "legal-interpretation",
+        "text": "The Court notes that the State did not argue at trial that reductions should occur over a longer period, and that the two-year deadline will not begin to run until the Court issues its judgment, by which time the State will have had over two years to begin complying.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the State did not argue that reductions should occur over a longer period of time",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-10",
+        "section": "reasoning",
+        "dimension": "natural-justice",
+        "kind": "legal-interpretation",
+        "text": "The Court emphasizes that the three-judge court must remain open to modification of its order and give due deference to informed opinions of state officials about public safety and the time needed for reduction.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the three-judge court must remain open to a showing or demonstration by either party that the injunction should be altered",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-11",
+        "section": "analysis",
+        "dimension": "consistency",
+        "kind": "ai-observation",
+        "text": "The Court acknowledges that the Receiver concluded a population reduction alone would not be a panacea and that the Special Master found a large release without other relief would leave the violation largely unmitigated, yet the Court affirms the population limit as necessary. This tension is addressed by the Court's reliance on the PLRA's 'no other relief' finding and the history of failed remedies, but the supplied text does not include the full reasoning on this point.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "The middle of the judgment is omitted from the supplied text, so the full treatment of this tension could not be checked."
+      },
+      {
+        "id": "ai-12",
+        "section": "analysis",
+        "dimension": "procedure",
+        "kind": "ai-observation",
+        "text": "The Court notes that the State did not challenge the consolidation of the two cases before the three-judge court in proceedings before the Court, so its propriety was not presented by the appeal. This limits the scope of the Court's review of the consolidation procedure.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "The State has not challenged the validity of the consolidation in proceedings before this Court, so its propriety is not presented by this appeal.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraph appears in the supplied text."
+      },
+      {
+        "id": "ai-13",
+        "section": "analysis",
+        "dimension": "legislation",
+        "kind": "ai-observation",
+        "text": "The Court's interpretation of the PLRA's 'reasonable time' requirement as assessed in light of the entire history of remedial efforts is a significant construction of the statute. The supplied text does not include the dissenting opinions, so the counterarguments to this interpretation could not be examined.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "The dissenting opinions are not included in the supplied text."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "Only the opening 40,000 and closing 50,000 characters of the judgment text (87% of 103,854 characters) were given to the model. The middle was not read, so points made only there may be missing.",
+      "Courts below, if any, and later proceedings were not analysed.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run.",
+      "This judgment text has no numbered paragraphs, so the observations cannot cite paragraph numbers."
+    ],
+    "sourceIds": [
+      "src-text"
+    ]
+  },
+  {
+    "id": "eval-ai-hollingsworth-v-perry-proposition-8",
+    "caseId": "hollingsworth-v-perry-proposition-8",
+    "judgmentIds": [
+      "scotus-2013-06-26-perry"
+    ],
+    "title": "AI evaluation: Hollingsworth v. Perry (Proposition 8)",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from www.law.cornell.edu and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "Same-sex couples who were denied marriage licences sued in federal court in California, arguing that Proposition 8, a voter initiative amending the California Constitution, violated the Fourteenth Amendment. After a bench trial the district court declared Proposition 8 unconstitutional and enjoined state officials, who declined to appeal; the initiative's proponents did. The Ninth Circuit asked the California Supreme Court about the proponents' authority, then held they had standing and affirmed on the merits. The U.S. Supreme Court held the proponents lacked standing."
+    ],
+    "issues": [
+      "Whether the proponents of a voter initiative have standing under Article III to appeal when state officials decline to defend it.",
+      "Whether Proposition 8 violates the Due Process and Equal Protection Clauses (decided by the lower courts, not reached by the Supreme Court)."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that Article III requires a litigant invoking federal jurisdiction to demonstrate standing by showing a concrete and particularized injury fairly traceable to the challenged conduct and likely to be redressed by a favorable decision.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "The judgment text supplied is the syllabus and opinion without paragraph numbers; the point appears in the opinion's standing discussion but no numbered paragraph is available to cite."
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court reasons that standing must persist throughout all stages of litigation, including on appeal, and that petitioners had no direct stake in the outcome because they were not ordered to do or refrain from doing anything.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "standing “must be met by persons seeking appellate review, just as it must be met by persons appearing in courts of first instance.”",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs appear in the supplied text, so the paragraph field is null."
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court characterizes petitioners' interest as a generalized grievance shared by all California citizens, which is insufficient to confer Article III standing no matter how sincere.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "such a “generalized grievance”—no matter how sincere—is insufficient to confer standing",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "The supplied text lacks paragraph numbers; the observation is drawn from the opinion's standing analysis."
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court distinguishes Karcher v. May, reasoning that the legislators there had standing because they acted in official capacities, and lost standing once they left office; petitioners hold no office and have always participated as private parties.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Petitioners here hold no office and have always participated in this litigation solely as private parties.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "No paragraph numbers are present in the supplied judgment text."
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court relies on Arizonans for Official English for the proposition that initiative proponents have not been recognized as Article III-qualified defenders of their measures, and finds no Arizona-like law appointing them as agents of the people.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "The supplied text has no numbered paragraphs."
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "reasoning",
+        "kind": "legal-interpretation",
+        "text": "The Court concludes that petitioners are not agents of the State because they are not subject to any principal's control, owe no fiduciary obligation, are not elected, and have no removal provision.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Petitioners are not subject to the control of any principal, and they owe no fiduciary obligation to anyone.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs appear in the supplied text."
+      },
+      {
+        "id": "ai-7",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that standing in federal court is a question of federal law, not state law, and that a State cannot confer standing on private parties by authorizing them to assert a generalized grievance.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "standing in federal court is a question of federal law, not state law.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "The supplied text lacks paragraph numbers."
+      },
+      {
+        "id": "ai-8",
+        "section": "analysis",
+        "dimension": "procedure",
+        "kind": "legal-interpretation",
+        "text": "Because petitioners lacked standing, the Court concludes the Ninth Circuit was without jurisdiction to consider the appeal, vacates the judgment, and remands with instructions to dismiss the appeal for lack of jurisdiction.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the Ninth Circuit was without jurisdiction to consider the appeal.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs are available in the supplied text."
+      },
+      {
+        "id": "ai-9",
+        "section": "comparison",
+        "dimension": "consistency",
+        "kind": "legal-interpretation",
+        "text": "The dissent argues that the California Supreme Court's determination of state law is binding on the Court and that Article III does not require California to comply with the Restatement of Agency in defining who may defend an initiative.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Article III does not require California, when deciding who may appear in court to defend an initiative on its behalf, to comply with the Restatement of Agency",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "The dissent is part of the supplied text but no numbered paragraphs are present."
+      },
+      {
+        "id": "ai-10",
+        "section": "comparison",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The dissent reads Arizonans for Official English as using 'agents' as shorthand for a party whom state law authorizes to represent the State's interests, not as demanding a formal agency relationship.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the Court used the term as shorthand for a party whom “state law authorizes” to “represent the State’s interests” in court.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs appear in the supplied text."
+      },
+      {
+        "id": "ai-11",
+        "section": "analysis",
+        "dimension": "reasoning",
+        "kind": "ai-observation",
+        "text": "The majority and dissent agree that standing in federal court is a question of federal law and that the California Supreme Court's answer is relevant, but they diverge on whether that state-law authorization satisfies Article III; this is a difference in interpretation rather than an apparent contradiction.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "moderate",
+        "limitation": "This assessment is based only on the supplied text; the full record and briefs were not available for review."
+      },
+      {
+        "id": "ai-12",
+        "section": "analysis",
+        "dimension": "natural-justice",
+        "kind": "ai-observation",
+        "text": "The dissent raises a concern that the majority's approach leaves the District Court's statewide injunction effectively immune from appellate review, which could affect the ability of the State's authorized representatives to defend the initiative; the majority does not address this practical consequence in the supplied text.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "moderate",
+        "limitation": "This is an observation about the dissent's stated concern; the supplied text does not include the full record or subsequent proceedings."
+      },
+      {
+        "id": "ai-13",
+        "section": "analysis",
+        "dimension": "procedure",
+        "kind": "ai-observation",
+        "text": "The Court does not reach the merits of the constitutional challenge to Proposition 8, so the supplied judgment does not resolve the underlying equal protection question; the Ninth Circuit's merits reasoning is described but not reviewed.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "perry-lii"
+        ],
+        "confidence": "high",
+        "limitation": "The supplied text is the Supreme Court judgment only; the district court and Ninth Circuit opinions are not included in full."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "The whole judgment text (69,258 characters) was analysed.",
+      "Courts below, if any, and later proceedings were not analysed.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run.",
+      "This judgment text has no numbered paragraphs, so the observations cannot cite paragraph numbers."
+    ],
+    "sourceIds": [
+      "perry-lii"
+    ]
+  },
+  {
+    "id": "eval-ai-google-v-oracle-java-api",
+    "caseId": "google-v-oracle-java-api",
+    "judgmentIds": [
+      "scotus-2021-04-05-google-oracle"
+    ],
+    "title": "AI evaluation: Google LLC v. Oracle America",
+    "status": "ai-generated",
+    "preparedBy": "DeepSeek (deepseek-chat), generated from the judgment text. Paragraph references and quotations machine-checked. Not reviewed by a lawyer.",
+    "preparedOn": "2026-12-26",
+    "method": "The judgment text was read from www.law.cornell.edu (opening and closing portions) and evaluated by a language model against the eight NyayaLens dimensions. Observations were then filtered: a paragraph reference is kept only if that numbered paragraph exists in the text the model saw, and a quotation only if it appears verbatim.",
+    "background": [
+      "Oracle owns a copyright in Java SE. To let programmers who knew Java work on its new Android platform, Google copied roughly 11,500 lines of declaring code from the Java SE API. The Federal Circuit held the copied lines copyrightable. After a jury found for Google on fair use, the Federal Circuit reversed, holding the copying was not a fair use as a matter of law. The Supreme Court, 6-2, held it was a fair use and reversed."
+    ],
+    "issues": [
+      "Whether Google's copying of the Java SE API's declaring code was a fair use under 17 U.S.C. 107.",
+      "The Court assumed without deciding that the code was copyrightable."
+    ],
+    "statuteIds": [],
+    "constitutionalIds": [],
+    "precedentIds": [],
+    "observations": [
+      {
+        "id": "ai-1",
+        "section": "reasoning",
+        "dimension": "constitutional",
+        "kind": "legal-interpretation",
+        "text": "The Court frames copyright's purpose by quoting the Constitution's Patent and Copyright Clause, stating that copyright grants exclusive rights not as a reward but to encourage production of works. This anchors the fair use analysis in constitutional objectives.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "The judgment text supplied does not include numbered paragraphs; the quoted language appears in the syllabus and opinion without paragraph numbers."
+      },
+      {
+        "id": "ai-2",
+        "section": "reasoning",
+        "dimension": "procedure",
+        "kind": "legal-interpretation",
+        "text": "The Court holds that fair use is a mixed question of fact and law: reviewing courts defer to jury findings of underlying facts but decide the ultimate fair use question de novo. It concludes this does not violate the Seventh Amendment because the ultimate question is one of law.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the ultimate question whether those facts amount to a fair use is a legal question for judges to decide de novo",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs are present in the supplied text; the point appears in the syllabus summary."
+      },
+      {
+        "id": "ai-3",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "The Court assumes for argument's sake that the copied API declaring code is copyrightable and resolves the case solely on fair use under 17 U.S.C. §107, expressly declining to decide the copyrightability question under §102(b).",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "we assume, for argument’s sake, that the material was copyrightable. But we hold that the copying here at issue nonetheless constituted a fair use",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "The supplied text lacks paragraph numbers; the assumption is stated in the opinion's introduction."
+      },
+      {
+        "id": "ai-4",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "Applying the first fair use factor, the Court finds Google's copying transformative because it allowed programmers to use familiar Java method calls in a new smartphone environment, serving a different purpose consistent with copyright's creative progress objective.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Google’s limited copying of the API is a transformative use",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs in the supplied text; the point is in the syllabus and opinion."
+      },
+      {
+        "id": "ai-5",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "On the third factor, the Court views the 11,500 copied lines as only 0.4 percent of the 2.86 million-line API and concludes the substantiality factor favors fair use because the copying was tethered to a valid transformative purpose.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the 11,500 lines of code should be viewed as one small part of the considerably greater whole",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs in the supplied text; the figures appear in the syllabus and opinion."
+      },
+      {
+        "id": "ai-6",
+        "section": "reasoning",
+        "dimension": "legislation",
+        "kind": "legal-interpretation",
+        "text": "On market effects, the Court reasons that Android was not a market substitute for Java SE, that Sun was poorly positioned to enter the smartphone market, and that enforcing the copyright could harm public creativity by giving Oracle a lock on programmers' accrued learning.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "enforcing the copyright on these facts risks causing creativity-related harms to the public",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs in the supplied text; the reasoning appears in the opinion's market effects section."
+      },
+      {
+        "id": "ai-7",
+        "section": "comparison",
+        "dimension": "precedent",
+        "kind": "legal-interpretation",
+        "text": "The Court states it does not overturn or modify earlier fair use precedents involving knockoff products, journalistic writings, and parodies, presenting its holding as an application of existing principles to a new technological context.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "We do not overturn or modify our earlier cases involving fair use",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "high",
+        "limitation": "No numbered paragraphs in the supplied text; the statement appears near the conclusion of the opinion."
+      },
+      {
+        "id": "ai-8",
+        "section": "inconsistency",
+        "dimension": "contradictions",
+        "kind": "ai-observation",
+        "text": "The dissent characterizes the majority's approach as internally inconsistent: by assuming copyrightability without deciding it, the majority's fair use analysis allegedly creates a distinction between declaring and implementing code that Congress rejected. This is a disagreement over methodology and statutory interpretation, not a demonstrated logical contradiction.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "By skipping copyrightability, the majority gets the methodology backward",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "This is the dissent's characterization; the supplied text has no paragraph numbers, and I could not independently verify the full statutory analysis beyond the excerpts provided."
+      },
+      {
+        "id": "ai-9",
+        "section": "comparison",
+        "dimension": "consistency",
+        "kind": "ai-observation",
+        "text": "The majority and dissent agree that fair use is a mixed question of fact and law reviewed de novo on the legal component, yet reach opposite conclusions on whether the jury's verdict could stand. The divergence lies in how each weighs the four statutory factors, particularly transformativeness and market harm.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "I agree with the majority that, under our precedent, fair use is a mixed question of fact and law",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "No numbered paragraphs in the supplied text; the comparison is drawn from the opinion and dissent as provided."
+      },
+      {
+        "id": "ai-10",
+        "section": "analysis",
+        "dimension": "natural-justice",
+        "kind": "ai-observation",
+        "text": "The dissent raises a procedural fairness concern that the majority decided the fair use question without addressing the antecedent copyrightability issue, which the dissent says distorted the analysis. Whether this constitutes a procedural shortcoming depends on the Court's discretion to decide cases on narrower grounds.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "The Court wrongly sidesteps the principal question that we were asked to answer",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "This is the dissent's view; the supplied text lacks paragraph numbers and I could not review the full record or briefing."
+      },
+      {
+        "id": "ai-11",
+        "section": "analysis",
+        "dimension": "legislation",
+        "kind": "ai-observation",
+        "text": "The dissent argues that the Copyright Act's definition of 'computer program' covers code used 'directly or indirectly' to bring about a result, thereby including declaring code, and that the specific provision should govern the general 'method of operation' exclusion. This is a plausible statutory reading but not the only one.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "Congress rejected any categorical distinction between declaring and implementing code",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "The supplied text has no paragraph numbers; I could not verify the full statutory context or legislative history beyond the excerpts."
+      },
+      {
+        "id": "ai-12",
+        "section": "analysis",
+        "dimension": "precedent",
+        "kind": "ai-observation",
+        "text": "Both opinions rely on Campbell v. Acuff-Rose Music for the transformativeness standard, but the dissent contends the majority's application conflates transformative use with derivative use. The precedential weight of Campbell is not disputed; the dispute is over its application to functional code.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "the majority wrongly conflates transformative use with derivative use",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "No numbered paragraphs in the supplied text; the characterization is the dissent's and I could not independently assess the full Campbell analysis."
+      },
+      {
+        "id": "ai-13",
+        "section": "overlooked",
+        "dimension": "reasoning",
+        "kind": "ai-observation",
+        "text": "The dissent points to evidence of market harm—Amazon's 97.5% license discount and Samsung's contract reduction—that the majority opinion does not mention. Whether the majority overlooked this evidence or deemed it outweighed by other findings is unclear from the supplied text.",
+        "paragraph": null,
+        "paragraphNote": "No paragraph was confirmed in the source text for this observation.",
+        "quote": "The majority does not dispute—or even mention—this enormous harm",
+        "provisionIds": [],
+        "precedentIds": [],
+        "sourceIds": [
+          "src-text"
+        ],
+        "confidence": "moderate",
+        "limitation": "This is the dissent's assertion; the supplied text omits the middle portion of the opinion, so I could not check whether the majority addressed this evidence elsewhere."
+      }
+    ],
+    "insufficient": [
+      "This evaluation was generated by a language model from the judgment text. It was checked only mechanically: cited paragraph numbers exist in the text the model was given, and quotations appear verbatim. No lawyer has reviewed it.",
+      "Only the opening 40,000 and closing 50,000 characters of the judgment text (76% of 118,280 characters) were given to the model. The middle was not read, so points made only there may be missing.",
+      "Courts below, if any, and later proceedings were not analysed.",
+      "Authorities and statutory provisions mentioned in the judgment were not looked up independently, and no cross-judgment comparison was run.",
+      "This judgment text has no numbered paragraphs, so the observations cannot cite paragraph numbers."
+    ],
+    "sourceIds": [
+      "src-text"
+    ]
+  }
+]

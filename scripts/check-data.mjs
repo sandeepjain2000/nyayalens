@@ -9,7 +9,8 @@ const read = (f) => JSON.parse(readFileSync(join(root, f), 'utf8'))
 const readBoth = (base) => [...read(`${base}.json`), ...read(`${base}.us-ca.json`)]
 const errors0 = []
 const courts = readBoth('courts'), provisions = readBoth('provisions'), precedents = readBoth('precedents')
-const judgments = readBoth('judgments'), evaluations = read('evaluations.json'), research = readBoth('research'), resources = readBoth('resources')
+const judgments = readBoth('judgments'), evaluationsWorked = read('evaluations.json'), evaluationsAi = read('evaluations.ai.json'), research = readBoth('research'), resources = readBoth('resources')
+const evaluations = [...evaluationsWorked, ...evaluationsAi]
 const REGIONS = new Set(['IN-MH', 'US-CA'])
 for (const [xs, l] of [[courts, 'court'], [provisions, 'provision'], [precedents, 'precedent'], [research, 'research'], [resources, 'resource']]) {
   for (const x of xs) if (!REGIONS.has(x.region)) errors0.push(`${l} ${x.id}: bad or missing region`)
@@ -84,7 +85,11 @@ const paraOk = (p, label) => {
 for (const e of evaluations) {
   const where = `evaluation ${e.id}`
   if (!caseIds.has(e.caseId)) err(`${where}: unknown case`)
-  if (e.id !== `eval-${e.caseId}`) err(`${where}: id must be eval-<caseId> (links depend on it)`)
+  const isAi = e.status === 'ai-generated'
+  if (e.id !== (isAi ? `eval-ai-${e.caseId}` : `eval-${e.caseId}`)) err(`${where}: id must be ${isAi ? 'eval-ai-' : 'eval-'}<caseId> (links depend on it)`)
+  if (isAi && !/machine-checked/i.test(e.preparedBy)) err(`${where}: an AI-generated evaluation must say its references were machine-checked`)
+  if (isAi && !/not reviewed by a lawyer/i.test(e.preparedBy)) err(`${where}: an AI-generated evaluation must say it was not reviewed by a lawyer`)
+  if (isAi && !e.insufficient.some((x) => /No lawyer has reviewed/.test(x))) err(`${where}: must state in its limits that no lawyer has reviewed it`)
   const c = cases.find((k) => k.id === e.caseId)
   const srcIds = new Set((c?.sources ?? []).map((s) => s.id))
   for (const id of [...e.statuteIds, ...e.constitutionalIds]) if (!provIds.has(id)) err(`${where}: unknown provision ${id}`)
@@ -100,7 +105,7 @@ for (const e of evaluations) {
     for (const s of o.sourceIds) if (!srcIds.has(s)) err(`${w}: unknown source ${s}`)
     if (o.sourceIds.length === 0) err(`${w}: every observation needs a source`)
     if (!o.paragraph && !o.paragraphNote) err(`${w}: no paragraph and no paragraphNote explaining why`)
-    paraOk(o.paragraph, w)
+    if (isAi) { if (o.paragraph && !e.judgmentIds.includes(o.paragraph.judgmentId)) err(`${w}: paragraph cites a judgment this evaluation did not analyse`) } else paraOk(o.paragraph, w)
   }
   if (!e.insufficient.length) err(`${where}: must list areas of insufficient information`)
 }

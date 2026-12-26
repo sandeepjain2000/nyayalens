@@ -5,38 +5,101 @@
   "shortTitle": "Hollingsworth v. Perry (Proposition 8)",
   "caseNumber": "No. 12-144 (U.S. Supreme Court); Perry v. Schwarzenegger (N.D. Cal.) and Perry v. Brown (9th Cir.), numbers not captured",
   "caseNumbers": [
-    { "courtId": "nd-cal", "number": "Number not captured", "role": "Bench trial and judgment declaring Proposition 8 unconstitutional (2010)" },
-    { "courtId": "ca9", "number": "Number not captured", "role": "Appeal by Proposition 8's official proponents; question certified to the California Supreme Court" },
-    { "courtId": "ca-supreme", "number": "Number not captured", "role": "Answered the Ninth Circuit's certified question on the proponents' authority" },
-    { "courtId": "scotus", "number": "No. 12-144", "role": "Certiorari; argued March 26, 2013; decided June 26, 2013" }
+    {
+      "courtId": "nd-cal",
+      "number": "Number not captured",
+      "role": "Bench trial and judgment declaring Proposition 8 unconstitutional (2010)"
+    },
+    {
+      "courtId": "ca9",
+      "number": "Number not captured",
+      "role": "Appeal by Proposition 8's official proponents; question certified to the California Supreme Court"
+    },
+    {
+      "courtId": "ca-supreme",
+      "number": "Number not captured",
+      "role": "Answered the Ninth Circuit's certified question on the proponents' authority"
+    },
+    {
+      "courtId": "scotus",
+      "number": "No. 12-144",
+      "role": "Certiorari; argued March 26, 2013; decided June 26, 2013"
+    }
   ],
   "domain": "Constitutional",
   "category": "Marriage, equal protection and standing",
   "state": "California",
   "districts": [],
   "originCourtId": "nd-cal",
-  "courtIds": ["nd-cal", "ca-supreme", "ca9", "scotus"],
-  "petitioners": ["Dennis Hollingsworth and other proponents of Proposition 8"],
-  "respondents": ["Kristin M. Perry and other same-sex couples"],
+  "courtIds": [
+    "nd-cal",
+    "ca-supreme",
+    "ca9",
+    "scotus"
+  ],
+  "petitioners": [
+    "Dennis Hollingsworth and other proponents of Proposition 8"
+  ],
+  "respondents": [
+    "Kristin M. Perry and other same-sex couples"
+  ],
   "filingDate": "2009",
   "decisionDate": "2013-06-26",
   "status": "Concluded",
   "statusDetail": "On 26 June 2013 the Supreme Court held that the Proposition 8 proponents lacked standing to appeal, so the Ninth Circuit lacked jurisdiction. The district court's judgment against Proposition 8 therefore stood.",
-  "acts": ["Constitution of the United States", "Constitution of the State of California"],
-  "provisionIds": ["us-amend-14", "us-art-3", "ca-const-1-7-5"],
-  "keywords": ["Proposition 8", "standing", "same-sex marriage", "certified question", "Ninth Circuit", "initiative proponents"],
+  "acts": [
+    "Constitution of the United States",
+    "Constitution of the State of California"
+  ],
+  "provisionIds": [
+    "us-amend-14",
+    "us-art-3",
+    "ca-const-1-7-5"
+  ],
+  "keywords": [
+    "Proposition 8",
+    "standing",
+    "same-sex marriage",
+    "certified question",
+    "Ninth Circuit",
+    "initiative proponents"
+  ],
   "judges": [],
   "summary": "Same-sex couples who were denied marriage licences sued in federal court in California, arguing that Proposition 8, a voter initiative amending the California Constitution, violated the Fourteenth Amendment. After a bench trial the district court declared Proposition 8 unconstitutional and enjoined state officials, who declined to appeal; the initiative's proponents did. The Ninth Circuit asked the California Supreme Court about the proponents' authority, then held they had standing and affirmed on the merits. The U.S. Supreme Court held the proponents lacked standing.",
   "issues": [
     "Whether the proponents of a voter initiative have standing under Article III to appeal when state officials decline to defend it.",
     "Whether Proposition 8 violates the Due Process and Equal Protection Clauses (decided by the lower courts, not reached by the Supreme Court)."
   ],
-  "hasAnalysis": false,
+  "hasAnalysis": true,
   "sources": [
-    { "id": "perry-justia", "label": "Hollingsworth v. Perry, 570 U.S. 693 (2013), syllabus and opinion", "url": "https://supreme.justia.com/cases/federal/us/570/693/", "publisher": "Justia", "kind": "repository" },
-    { "id": "perry-lii", "label": "Hollingsworth v. Perry, No. 12-144, opinion text", "url": "https://www.law.cornell.edu/supremecourt/text/12-144", "publisher": "Cornell Legal Information Institute", "kind": "repository" },
-    { "id": "perry-govinfo", "label": "U.S. Reports volume 570, page 693 (official reporter PDF)", "url": "https://www.govinfo.gov/content/pkg/USREPORTS-570/pdf/USREPORTS-570-693.pdf", "publisher": "U.S. Government Publishing Office", "kind": "official" },
-    { "id": "perry-oag", "label": "California Attorney General: Proposition 8 FAQ", "url": "https://oag.ca.gov/sites/all/files/agweb/pdfs/prop8-faq.pdf", "publisher": "California Department of Justice", "kind": "official" }
+    {
+      "id": "perry-justia",
+      "label": "Hollingsworth v. Perry, 570 U.S. 693 (2013), syllabus and opinion",
+      "url": "https://supreme.justia.com/cases/federal/us/570/693/",
+      "publisher": "Justia",
+      "kind": "repository"
+    },
+    {
+      "id": "perry-lii",
+      "label": "Hollingsworth v. Perry, No. 12-144, opinion text",
+      "url": "https://www.law.cornell.edu/supremecourt/text/12-144",
+      "publisher": "Cornell Legal Information Institute",
+      "kind": "repository"
+    },
+    {
+      "id": "perry-govinfo",
+      "label": "U.S. Reports volume 570, page 693 (official reporter PDF)",
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-570/pdf/USREPORTS-570-693.pdf",
+      "publisher": "U.S. Government Publishing Office",
+      "kind": "official"
+    },
+    {
+      "id": "perry-oag",
+      "label": "California Attorney General: Proposition 8 FAQ",
+      "url": "https://oag.ca.gov/sites/all/files/agweb/pdfs/prop8-faq.pdf",
+      "publisher": "California Department of Justice",
+      "kind": "official"
+    }
   ],
   "verification": {
     "level": "partly-verified",
@@ -52,10 +115,79 @@
     ]
   },
   "timeline": [
-    { "id": "perry-e1", "courtId": "nd-cal", "date": "2009", "datePrecision": "year", "kind": "filing", "title": "Federal suit filed in the Northern District of California", "detail": "Same-sex couples denied marriage licences sued state and local officials, alleging that Proposition 8 violated their Fourteenth Amendment due process and equal protection rights.", "sourceIds": ["perry-lii"], "verified": true },
-    { "id": "perry-e2", "courtId": "nd-cal", "date": "2010", "datePrecision": "year", "kind": "trial-judgment", "title": "District court: Proposition 8 declared unconstitutional", "detail": "After a bench trial the district court declared Proposition 8 unconstitutional and enjoined the public officials named as defendants from enforcing it. The officials chose not to appeal; the proponents did.", "outcome": "other", "outcomeNote": "Trial judgment for the plaintiffs.", "sourceIds": ["perry-lii"], "verified": true },
-    { "id": "perry-e3", "courtId": "ca-supreme", "date": "", "datePrecision": "unknown", "kind": "interim-order", "title": "California Supreme Court answers the certified question", "detail": "The Ninth Circuit asked the California Supreme Court whether proponents may defend an initiative when officials decline to. The California Supreme Court answered in the affirmative (U.S. Reports syllabus).", "sourceIds": ["perry-govinfo"], "verified": true },
-    { "id": "perry-e4", "courtId": "ca9", "date": "2012", "datePrecision": "year", "kind": "final-judgment", "title": "Ninth Circuit: proponents have standing; district court affirmed", "detail": "The Ninth Circuit held the proponents had standing under federal law and affirmed the district court's order on the merits, on narrower equal-protection grounds specific to California.", "outcome": "affirmed", "outcomeNote": "District court affirmed. The merits ground is described by a secondary source.", "sourceIds": ["perry-govinfo"], "verified": true },
-    { "id": "perry-e5", "courtId": "scotus", "date": "2013-06-26", "datePrecision": "day", "kind": "final-judgment", "title": "U.S. Supreme Court: proponents lack standing", "detail": "The Court held that the sponsors of Proposition 8 did not have standing to appeal the district court's judgment, so the Ninth Circuit lacked jurisdiction. The Court did not decide whether Proposition 8 is constitutional.", "caseNumber": "No. 12-144", "outcome": "reversed-or-vacated", "outcomeNote": "Ninth Circuit lacked jurisdiction; no ruling on the merits of Proposition 8.", "judgmentId": "scotus-2013-06-26-perry", "sourceIds": ["perry-justia", "perry-oag"], "verified": true }
+    {
+      "id": "perry-e1",
+      "courtId": "nd-cal",
+      "date": "2009",
+      "datePrecision": "year",
+      "kind": "filing",
+      "title": "Federal suit filed in the Northern District of California",
+      "detail": "Same-sex couples denied marriage licences sued state and local officials, alleging that Proposition 8 violated their Fourteenth Amendment due process and equal protection rights.",
+      "sourceIds": [
+        "perry-lii"
+      ],
+      "verified": true
+    },
+    {
+      "id": "perry-e2",
+      "courtId": "nd-cal",
+      "date": "2010",
+      "datePrecision": "year",
+      "kind": "trial-judgment",
+      "title": "District court: Proposition 8 declared unconstitutional",
+      "detail": "After a bench trial the district court declared Proposition 8 unconstitutional and enjoined the public officials named as defendants from enforcing it. The officials chose not to appeal; the proponents did.",
+      "outcome": "other",
+      "outcomeNote": "Trial judgment for the plaintiffs.",
+      "sourceIds": [
+        "perry-lii"
+      ],
+      "verified": true
+    },
+    {
+      "id": "perry-e3",
+      "courtId": "ca-supreme",
+      "date": "",
+      "datePrecision": "unknown",
+      "kind": "interim-order",
+      "title": "California Supreme Court answers the certified question",
+      "detail": "The Ninth Circuit asked the California Supreme Court whether proponents may defend an initiative when officials decline to. The California Supreme Court answered in the affirmative (U.S. Reports syllabus).",
+      "sourceIds": [
+        "perry-govinfo"
+      ],
+      "verified": true
+    },
+    {
+      "id": "perry-e4",
+      "courtId": "ca9",
+      "date": "2012",
+      "datePrecision": "year",
+      "kind": "final-judgment",
+      "title": "Ninth Circuit: proponents have standing; district court affirmed",
+      "detail": "The Ninth Circuit held the proponents had standing under federal law and affirmed the district court's order on the merits, on narrower equal-protection grounds specific to California.",
+      "outcome": "affirmed",
+      "outcomeNote": "District court affirmed. The merits ground is described by a secondary source.",
+      "sourceIds": [
+        "perry-govinfo"
+      ],
+      "verified": true
+    },
+    {
+      "id": "perry-e5",
+      "courtId": "scotus",
+      "date": "2013-06-26",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "U.S. Supreme Court: proponents lack standing",
+      "detail": "The Court held that the sponsors of Proposition 8 did not have standing to appeal the district court's judgment, so the Ninth Circuit lacked jurisdiction. The Court did not decide whether Proposition 8 is constitutional.",
+      "caseNumber": "No. 12-144",
+      "outcome": "reversed-or-vacated",
+      "outcomeNote": "Ninth Circuit lacked jurisdiction; no ruling on the merits of Proposition 8.",
+      "judgmentId": "scotus-2013-06-26-perry",
+      "sourceIds": [
+        "perry-justia",
+        "perry-oag"
+      ],
+      "verified": true
+    }
   ]
 }

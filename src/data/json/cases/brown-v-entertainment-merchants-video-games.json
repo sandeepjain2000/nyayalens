@@ -5,36 +5,94 @@
   "shortTitle": "Brown v. Entertainment Merchants Association",
   "caseNumber": "No. 08-1448 (U.S. Supreme Court)",
   "caseNumbers": [
-    { "courtId": "nd-cal", "number": "Number not captured", "role": "Pre-enforcement challenge; permanent injunction" },
-    { "courtId": "ca9", "number": "Number not captured", "role": "Appeal from the injunction" },
-    { "courtId": "scotus", "number": "No. 08-1448", "role": "Certiorari; argued November 2, 2010; decided June 27, 2011" }
+    {
+      "courtId": "nd-cal",
+      "number": "Number not captured",
+      "role": "Pre-enforcement challenge; permanent injunction"
+    },
+    {
+      "courtId": "ca9",
+      "number": "Number not captured",
+      "role": "Appeal from the injunction"
+    },
+    {
+      "courtId": "scotus",
+      "number": "No. 08-1448",
+      "role": "Certiorari; argued November 2, 2010; decided June 27, 2011"
+    }
   ],
   "domain": "Constitutional",
   "category": "Freedom of speech",
   "state": "California",
   "districts": [],
   "originCourtId": "nd-cal",
-  "courtIds": ["nd-cal", "ca9", "scotus"],
-  "petitioners": ["Edmund G. Brown, Jr., Governor of California, and another"],
-  "respondents": ["Entertainment Merchants Association and Entertainment Software Association"],
+  "courtIds": [
+    "nd-cal",
+    "ca9",
+    "scotus"
+  ],
+  "petitioners": [
+    "Edmund G. Brown, Jr., Governor of California, and another"
+  ],
+  "respondents": [
+    "Entertainment Merchants Association and Entertainment Software Association"
+  ],
   "filingDate": null,
   "decisionDate": "2011-06-27",
   "status": "Concluded",
   "statusDetail": "The Supreme Court held the California law invalid under the First Amendment on 27 June 2011.",
-  "acts": ["Constitution of the United States", "California Civil Code"],
-  "provisionIds": ["us-amend-1", "us-amend-14", "ca-civ-1746"],
-  "keywords": ["video games", "First Amendment", "strict scrutiny", "minors", "content-based restriction"],
+  "acts": [
+    "Constitution of the United States",
+    "California Civil Code"
+  ],
+  "provisionIds": [
+    "us-amend-1",
+    "us-amend-14",
+    "ca-civ-1746"
+  ],
+  "keywords": [
+    "video games",
+    "First Amendment",
+    "strict scrutiny",
+    "minors",
+    "content-based restriction"
+  ],
   "judges": [],
   "summary": "A California statute prohibited the sale or rental of violent video games to minors, required an \"18\" label and imposed civil fines. Video game and software industry groups challenged it before enforcement. The federal district court held it violated the First Amendment and enjoined it; the Supreme Court affirmed, holding that a content-based restriction on protected speech must pass strict scrutiny, which California could not meet.",
   "issues": [
     "Whether the statute's restriction on violent video games for minors is a content-based restriction on protected speech.",
     "Whether it satisfies strict scrutiny."
   ],
-  "hasAnalysis": false,
+  "hasAnalysis": true,
   "sources": [
-    { "id": "ema-justia", "label": "Brown v. Entertainment Merchants Assn., 564 U.S. 786 (2011), syllabus and opinion", "url": "https://supreme.justia.com/cases/federal/us/564/786/", "publisher": "Justia", "kind": "repository" },
-    { "id": "ema-govinfo", "label": "U.S. Reports volume 564, page 786 (official reporter PDF)", "url": "https://www.govinfo.gov/content/pkg/USREPORTS-564/pdf/USREPORTS-564-786.pdf", "publisher": "U.S. Government Publishing Office", "kind": "official" },
-    { "id": "ema-lii", "label": "Brown v. Entertainment Merchants Assn., No. 08-1448, opinion text", "url": "https://www.law.cornell.edu/supremecourt/text/08-1448.ZO.html", "publisher": "Cornell Legal Information Institute", "kind": "repository" }
+    {
+      "id": "ema-justia",
+      "label": "Brown v. Entertainment Merchants Assn., 564 U.S. 786 (2011), syllabus and opinion",
+      "url": "https://supreme.justia.com/cases/federal/us/564/786/",
+      "publisher": "Justia",
+      "kind": "repository"
+    },
+    {
+      "id": "ema-govinfo",
+      "label": "U.S. Reports volume 564, page 786 (official reporter PDF)",
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-564/pdf/USREPORTS-564-786.pdf",
+      "publisher": "U.S. Government Publishing Office",
+      "kind": "official"
+    },
+    {
+      "id": "ema-lii",
+      "label": "Brown v. Entertainment Merchants Assn., No. 08-1448, opinion text",
+      "url": "https://www.law.cornell.edu/supremecourt/text/08-1448.ZO.html",
+      "publisher": "Cornell Legal Information Institute",
+      "kind": "repository"
+    },
+    {
+      "id": "src-text",
+      "label": "Opinion text (Cornell LII)",
+      "url": "https://www.law.cornell.edu/supct/html/08-1448.ZO.html",
+      "publisher": "law.cornell.edu",
+      "kind": "repository"
+    }
   ],
   "verification": {
     "level": "partly-verified",
@@ -49,8 +107,51 @@
     ]
   },
   "timeline": [
-    { "id": "ema-e1", "courtId": "nd-cal", "date": "", "datePrecision": "unknown", "kind": "trial-judgment", "title": "Federal district court enjoins the statute", "detail": "Video game and software industry representatives filed a pre-enforcement challenge. The district court concluded the Act violated the First Amendment and permanently enjoined its enforcement.", "outcome": "other", "outcomeNote": "Permanent injunction.", "sourceIds": ["ema-govinfo"], "verified": true },
-    { "id": "ema-e2", "courtId": "ca9", "date": "", "datePrecision": "unknown", "kind": "final-judgment", "title": "Ninth Circuit (not verified in this record)", "detail": "The Supreme Court's decision reviews a Ninth Circuit judgment that left the injunction in place. This entry is a placeholder for the intermediate step; the Ninth Circuit opinion was not read for this record.", "outcome": "affirmed", "outcomeNote": "Not verified here.", "sourceIds": [], "verified": false },
-    { "id": "ema-e3", "courtId": "scotus", "date": "2011-06-27", "datePrecision": "day", "kind": "final-judgment", "title": "U.S. Supreme Court: statute invalid", "detail": "The Court held that because the Act imposed a restriction on the content of protected speech, it was invalid unless California could show it passed strict scrutiny, and it did not. The judgment was affirmed.", "caseNumber": "No. 08-1448", "outcome": "affirmed", "outcomeNote": "Injunction against the statute stands.", "judgmentId": "scotus-2011-06-27-brown-ema", "sourceIds": ["ema-justia", "ema-govinfo"], "verified": true }
+    {
+      "id": "ema-e1",
+      "courtId": "nd-cal",
+      "date": "",
+      "datePrecision": "unknown",
+      "kind": "trial-judgment",
+      "title": "Federal district court enjoins the statute",
+      "detail": "Video game and software industry representatives filed a pre-enforcement challenge. The district court concluded the Act violated the First Amendment and permanently enjoined its enforcement.",
+      "outcome": "other",
+      "outcomeNote": "Permanent injunction.",
+      "sourceIds": [
+        "ema-govinfo"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ema-e2",
+      "courtId": "ca9",
+      "date": "",
+      "datePrecision": "unknown",
+      "kind": "final-judgment",
+      "title": "Ninth Circuit (not verified in this record)",
+      "detail": "The Supreme Court's decision reviews a Ninth Circuit judgment that left the injunction in place. This entry is a placeholder for the intermediate step; the Ninth Circuit opinion was not read for this record.",
+      "outcome": "affirmed",
+      "outcomeNote": "Not verified here.",
+      "sourceIds": [],
+      "verified": false
+    },
+    {
+      "id": "ema-e3",
+      "courtId": "scotus",
+      "date": "2011-06-27",
+      "datePrecision": "day",
+      "kind": "final-judgment",
+      "title": "U.S. Supreme Court: statute invalid",
+      "detail": "The Court held that because the Act imposed a restriction on the content of protected speech, it was invalid unless California could show it passed strict scrutiny, and it did not. The judgment was affirmed.",
+      "caseNumber": "No. 08-1448",
+      "outcome": "affirmed",
+      "outcomeNote": "Injunction against the statute stands.",
+      "judgmentId": "scotus-2011-06-27-brown-ema",
+      "sourceIds": [
+        "ema-justia",
+        "ema-govinfo"
+      ],
+      "verified": true
+    }
   ]
 }

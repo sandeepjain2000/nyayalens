@@ -6,7 +6,7 @@
 //   drive.request ADMIN: ping / init_folders / store_from_url / extract_text through the Apps Script web app
 import { deepseek, deepseekJson, DeepSeekError } from './shared/deepseek.ts'
 import { DEFAULT_ALLOWLIST, UrlRejected, checkFetchUrl, fetchPublicSource } from './shared/urlguard.ts'
-import { validateObservations, verifyCandidate } from './shared/verify.ts'
+import { crossCheckParagraphs, validateObservations, verifyCandidate } from './shared/verify.ts'
 import { ANALYZE_SYSTEM, CHAT_SYSTEM, DRAFT_SYSTEM, IDENTIFY_SYSTEM, localCaseProblems, normalizeCaseRecord, type RegionId } from './shared/ingest.ts'
 import { serviceUpsertDocument } from './catalogue.ts'
 import { ApiError, needAdmin, needUser, rateLimit, type Ctx } from './util.ts'
@@ -88,7 +88,10 @@ const analyze: Handler = async (c) => {
   if (text.trim().length < 500) throw new ApiError(400, 'bad_request', 'Provide the judgment text (at least 500 characters). Analysis is never run without the document text.')
   const slice = text.slice(0, MAX_SOURCE_CHARS)
   const raw = await guard(() => deepseekJson({ apiKey: key(c), system: ANALYZE_SYSTEM, user: `JUDGMENT: ${String(c.body.label ?? 'unnamed').slice(0, 200)}\nREGION: ${region(c.body.region)}\nJUDGMENT TEXT:\n${slice}`, maxTokens: 4000, temperature: 0.1 }))
-  return { ...validateObservations(raw, slice), model: 'deepseek-chat', usedChars: slice.length, truncated: text.length > slice.length }
+  const v = validateObservations(raw, slice)
+  // second stage: a cited paragraph is kept only if the quoted passage really sits inside it
+  const x = crossCheckParagraphs(v.observations as { kind?: string; paragraph?: { paras?: string } | null; paragraphNote?: string; quote?: string | null }[], slice)
+  return { ...v, observations: x.observations, demoted: x.demoted, model: 'deepseek-chat', usedChars: slice.length, truncated: text.length > slice.length }
 }
 
 const driveRequest: Handler = async (c) => {

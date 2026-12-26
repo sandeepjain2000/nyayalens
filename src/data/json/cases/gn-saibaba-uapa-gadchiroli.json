@@ -75,7 +75,7 @@
     "Whether the prosecution proved its case beyond reasonable doubt.",
     "Whether the Supreme Court should interfere with an appellate acquittal and, if so, how (suspension, remand)."
   ],
-  "hasAnalysis": false,
+  "hasAnalysis": true,
   "sources": [
     {
       "id": "sai-hc24",

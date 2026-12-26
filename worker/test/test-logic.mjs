@@ -2,7 +2,7 @@
 // Offline checks always run. The DeepSeek section runs only when DEEPSEEK_API_KEY is set in the environment; the key is never read from,
 // or written to, the repository.
 import { checkFetchUrl, fetchPublicSource, htmlToText, UrlRejected } from '../src/shared/urlguard.ts'
-import { checkField, dateVariants, paragraphExists, validateObservations, verifyCandidate } from '../src/shared/verify.ts'
+import { checkField, crossCheckParagraphs, dateVariants, paragraphExists, validateObservations, verifyCandidate } from '../src/shared/verify.ts'
 import { ANALYZE_SYSTEM, DRAFT_SYSTEM, IDENTIFY_SYSTEM, localCaseProblems, normalizeCaseRecord, slugify } from '../src/shared/ingest.ts'
 import { deepseek, deepseekJson, parseJsonAnswer } from '../src/shared/deepseek.ts'
 
@@ -87,6 +87,21 @@ await rejects('DeepSeek call without a key fails clearly', deepseek({ apiKey: ''
 
 // ---------------------------------------------------------------- live DeepSeek (only when a key is present in the environment)
 const key = process.env.DEEPSEEK_API_KEY
+// ---- second-stage citation check: the quoted passage must sit inside the cited paragraph
+{
+  const text = 'Preface. 1. The facts are these and nothing else matters here. 2. The Court holds that the provision is arbitrary and void. 3. The appeal is dismissed with costs. 4) A final remark in a different numbering style.'
+  const mk = (paras, quote, kind = 'legal-interpretation') => ({ kind, paragraph: { paras }, quote, text: 'x' })
+  const r = crossCheckParagraphs([mk('2', 'The Court holds that the provision is arbitrary'), mk('1', 'The Court holds that the provision is arbitrary'), mk('3', 'The Court holds that the provision is arbitrary', 'verified-fact'), mk('2', 'zzz not in the text'), mk('4', 'A final remark in a different'), { kind: 'ai-observation', paragraph: { paras: '9' }, quote: null }], text)
+  ok('citation check keeps a quote that sits inside its paragraph', r.observations[0].paragraph?.paras === '2')
+  ok('citation check removes a citation whose paragraph does not hold the quote', r.observations[1].paragraph === null && /could not be confirmed/.test(r.observations[1].paragraphNote))
+  ok('a verified-fact whose citation fails is downgraded to an AI observation', r.observations[2].paragraph === null && r.observations[2].kind === 'ai-observation')
+  ok('a quote that cannot be located is left alone (already confirmed verbatim earlier)', r.observations[3].paragraph?.paras === '2')
+  ok('the "N)" paragraph numbering style is understood', r.observations[4].paragraph?.paras === '4')
+  ok('observations without a quote are not touched', r.observations[5].paragraph?.paras === '9')
+  ok('the number of removed citations is reported', r.demoted === 2, String(r.demoted))
+  const range = crossCheckParagraphs([mk('1-2', 'The Court holds that the provision is arbitrary')], text)
+  ok('a paragraph range covers every paragraph in it', range.observations[0].paragraph?.paras === '1-2' && range.demoted === 0)
+}
 if (!key) { console.log('\n(DeepSeek live tests skipped: set DEEPSEEK_API_KEY in the environment to run them)') } else {
   console.log('\nLive DeepSeek tests (real judgment text fetched from a public source)...')
   const src = await fetchPublicSource('https://indiankanoon.org/doc/123392914/', { maxBytes: 2_000_000 })

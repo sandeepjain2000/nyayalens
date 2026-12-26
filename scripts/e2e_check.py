@@ -33,7 +33,7 @@ def run(browser, label, viewport):
         return pg.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
 
     routes = ["/", "/search", "/tracker", "/tracker/attorney-general-v-satish", "/analysis", "/analysis/eval-attorney-general-v-satish",
-              "/analysis/eval-dashrath-rupsingh-rathod", "/resources", "/research", "/about", "/case/attorney-general-v-satish",
+              "/analysis/eval-dashrath-rupsingh-rathod", "/analysis/eval-ai-vodafone-international-holdings", "/analysis/eval-ai-riley-v-california-cell-phone", "/resources", "/research", "/about", "/case/attorney-general-v-satish",
               "/case/mumbai-train-blasts-2006", "/provision/pocso-7", "/provision/crpc-273",
               "/compare/attorney-general-v-satish", "/ask", "/community", "/community/new", "/community/guidelines", "/privacy", "/terms", "/account", "/notifications", "/moderation", "/admin/cases", "/admin/storage", "/community/d/00000000-0000-0000-0000-000000000000"]
     for r in routes:
@@ -83,7 +83,7 @@ def run(browser, label, viewport):
     pg.wait_for_timeout(300)
     check(f"[{label}] no-match shows empty state", "No judgments match" in pg.inner_text("main"))
     go("/search?analysis=1")
-    check(f"[{label}] 'has AI evaluation' filter returns 2", pg.locator("article").count() == 2)
+    check(f"[{label}]  'has AI evaluation' filter returns 8", pg.locator("article").count() == 8, f"(got {pg.locator('article').count()})")
     go("/search?domain=Constitutional")
     check(f"[{label}] domain filter Constitutional returns 2", pg.locator("article").count() == 2)
     go("/search?court=bhc-nagpur")
@@ -149,7 +149,13 @@ def run(browser, label, viewport):
     go("/analysis/eval-dashrath-rupsingh-rathod")
     check(f"[{label}] report with uncaptured paragraphs says so", "No paragraph cited" in pg.inner_text("main"))
 
-    # ---- provision version selector ----
+    # ---- AI-generated (machine-checked) reports are labelled honestly ----
+    go("/analysis/eval-ai-vodafone-international-holdings")
+    body = pg.inner_text("main")
+    check(f"[{label}] AI report says it is machine-checked and not lawyer-reviewed", "machine-checked" in body and "not reviewed by a lawyer" in body.lower() and "No lawyer has reviewed" in body)
+    check(f"[{label}] AI report shows verbatim quotations and coverage limits", "confirmed verbatim" in body and "middle was not read" in body)
+    go("/analysis/eval-ai-riley-v-california-cell-phone")
+    check(f"[{label}] a report on an opinion without numbered paragraphs says no paragraph is cited", "No paragraph cited" in pg.inner_text("main"))    # ---- provision version selector ----
     go("/provision/crpc-273")
     pg.locator("#v-date").fill("2003-04-01")
     check(f"[{label}] provision picks CrPC version for 2003", "CrPC Section 273" in pg.inner_text("main") and pg.locator("text=On 1 Apr 2003").count() == 1)

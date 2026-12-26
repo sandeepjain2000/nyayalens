@@ -171,6 +171,7 @@ export interface Observation {
   sourceIds: string[]
   confidence?: 'high' | 'moderate' | 'low'
   limitation?: string
+  quote?: string | null // a short phrase the checker confirmed appears verbatim in the judgment text
 }
 
 export interface Evaluation {

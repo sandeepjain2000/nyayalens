@@ -125,3 +125,33 @@ export function validateObservations(raw: unknown, sourceText: string) {
   })
   return { observations: kept, dropped, downgraded, quotesRemoved }
 }
+
+// ---------------------------------------------------------------- second-stage check: does the quoted passage really sit inside the cited paragraph?
+// validateObservations only proves that a cited paragraph number exists. This stage reads the text itself: when an observation has BOTH a paragraph and a verbatim quotation,
+// the quotation must lie between the start of the cited paragraph and the start of the next one. Paragraph markers are "N." or "N)" at the start of a sentence.
+// Observations without a quotation cannot be checked this way and are left alone. When the check fails the paragraph is removed (the observation stays, honestly labelled).
+const flat = (s: string) => s.replace(/\s+/g, ' ').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').toLowerCase()
+export function crossCheckParagraphs<T extends { kind?: string; paragraph?: { paras?: string } | null; paragraphNote?: string; quote?: string | null }>(observations: T[], sourceText: string): { observations: T[]; demoted: number } {
+  const text = flat(sourceText)
+  let demoted = 0
+  const out = observations.map((o) => {
+    if (!o.paragraph || !o.paragraph.paras || !o.quote) return o
+    const qi = text.indexOf(flat(o.quote).slice(0, 40))
+    if (qi < 0) return o                       // the quotation cannot be located by this looser search: leave it (it was already confirmed verbatim)
+    const nums = String(o.paragraph.paras).split(/[-\u2013,]\s*/).map(Number).filter((n) => Number.isFinite(n))
+    if (!nums.length) return o
+    const first = nums[0], last = nums[nums.length - 1]
+    const startRe = new RegExp('(?:^|[\\s>])' + first + '[.)]\\s', 'g')
+    let m: RegExpExecArray | null
+    while ((m = startRe.exec(text))) {
+      const nextRe = new RegExp('(?:^|[\\s>])' + (last + 1) + '[.)]\\s', 'g')
+      nextRe.lastIndex = m.index + 1
+      const next = nextRe.exec(text)
+      const end = next ? next.index : m.index + 8000
+      if (qi >= m.index && qi < end) return o
+    }
+    demoted++
+    return { ...o, paragraph: null, kind: o.kind === 'verified-fact' ? 'ai-observation' : o.kind, paragraphNote: 'The cited paragraph number could not be confirmed to contain the quoted passage, so no paragraph is shown.' }
+  })
+  return { observations: out, demoted }
+}

@@ -11,7 +11,8 @@ import precIn from './json/precedents.json'
 import precUs from './json/precedents.us-ca.json'
 import judgIn from './json/judgments.json'
 import judgUs from './json/judgments.us-ca.json'
-import evaluations from './json/evaluations.json'
+import evaluationsWorked from './json/evaluations.json'
+import evaluationsAi from './json/evaluations.ai.json'
 import resIn from './json/research.json'
 import resUs from './json/research.us-ca.json'
 import rsrcIn from './json/resources.json'
@@ -25,7 +26,7 @@ export const COURTS = [...coursIn, ...coursUs] as Court[]
 export const PROVISIONS = [...provIn, ...provUs] as Provision[]
 const PRECEDENTS = [...precIn, ...precUs] as Precedent[]
 const JUDGMENTS = [...judgIn, ...judgUs] as JudgmentRecord[]
-const EVALUATIONS = evaluations as Evaluation[]
+const EVALUATIONS = [...evaluationsWorked, ...evaluationsAi] as Evaluation[]
 const RESEARCH = ([...resIn, ...resUs] as ResearchItem[]).sort((a, b) => b.year - a.year)
 const RESOURCES = [...rsrcIn, ...rsrcUs] as Resource[]
 
