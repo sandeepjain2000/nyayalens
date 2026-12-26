@@ -8,6 +8,6 @@ compatibility_date = "2025-01-01"
 [vars]
 DB_URL = "libsql://nyayalens-jain35.aws-ap-south-1.turso.io"
 APP_URL = "https://sandeepjain2000.github.io/nyayalens/"
-WORKER_URL = "https://nyayalens-api.REPLACE_WITH_YOUR_SUBDOMAIN.workers.dev"
+WORKER_URL = "https://nyayalens-api.nyayalens.workers.dev"
 GOOGLE_CLIENT_ID = ""
 ALLOWED_ORIGINS = "http://localhost:5173,http://localhost:4173"
