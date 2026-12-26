@@ -12,6 +12,7 @@ import Research from './pages/Research'
 import About from './pages/About'
 import NotFound from './pages/NotFound'
 import Compare from './pages/Compare'
+import { Privacy, Terms } from './pages/Legal'
 import CommunityHome from './community/CommunityHome'
 import DiscussionNew from './community/DiscussionNew'
 import DiscussionView from './community/DiscussionView'
@@ -50,6 +51,8 @@ export default function App() {
         <Route path="moderation" element={<Moderation />} />
         <Route path="admin/cases" element={<CaseLibrary />} />
         <Route path="admin/storage" element={<Storage />} />
+        <Route path="privacy" element={<Privacy />} />
+        <Route path="terms" element={<Terms />} />
         <Route path="about" element={<About />} />
         <Route path="*" element={<NotFound />} />
       </Route>

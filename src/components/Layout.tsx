@@ -83,7 +83,8 @@ export function Layout() {
               </ul>
             </div>
           </div>
-          <p className="mt-10 border-t border-gold-100/15 pt-5 text-xs text-gold-100/60">
+          <p className="mt-8 text-sm"><Link className="hover:text-white" to="/privacy">Privacy policy</Link><span className="mx-2 text-gold-100/40">·</span><Link className="hover:text-white" to="/terms">Terms of service</Link><span className="mx-2 text-gold-100/40">·</span><Link className="hover:text-white" to="/community/guidelines">Community guidelines</Link></p>
+          <p className="mt-4 border-t border-gold-100/15 pt-5 text-xs text-gold-100/60">
             Not affiliated with, or endorsed by, any court or government body. Judgments are linked to their public sources; NyayaLens does not republish them.
           </p>
         </div>
