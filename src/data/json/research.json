@@ -82,19 +82,17 @@
       "bhc-unspecified"
     ],
     "caseIds": [
-      "param-bir-singh-cbi-inquiry",
       "attorney-general-v-satish",
-      "gn-saibaba-uapa-gadchiroli",
-      "mumbai-train-blasts-2006"
+      "gn-saibaba-uapa-gadchiroli"
     ],
-    "summary": "The ten tracked matters include a petition dismissed with brief reasons, appeals decided after leave, a set-aside-and-remand, and an interim stay. Each means something different for the High Court judgment below.",
+    "summary": "The tracked matters include appeals decided after leave was granted and a set-aside-and-remand. Each Supreme Court outcome means something different for the High Court judgment below it.",
     "body": [
-      "In Param Bir Singh the Supreme Court dismissed the petitions with brief reasons on 8 April 2021. That leaves the High Court's direction in place but says nothing about the truth of the allegations.",
-      "In the Nagpur POCSO matter, leave was granted, the appeals were allowed and the High Court judgments were set aside. In the UAPA matter from Gadchiroli, the Supreme Court first suspended an acquittal, then set it aside and remanded to a different Bench. In the 2006 train blasts case, the Supreme Court stayed the High Court's acquittal on 24 July 2025 without deciding the appeal.",
+      "In the Nagpur POCSO matter, leave was granted, the appeals were allowed and the High Court judgments were set aside. In the UAPA matter from Gadchiroli, the Supreme Court first suspended an acquittal, then set it aside and remanded to a different Bench.",
+      "Other kinds of Supreme Court order, such as a petition dismissed with brief reasons or an interim stay, mean different things again, and NyayaLens tags each one separately when a tracked matter includes it. See the Case Tracker outcome legend.",
       "NyayaLens tags each Supreme Court event with one of these outcome types and does not treat dismissal of a petition as approval of the High Court's legal reasoning."
     ],
     "basis": [
-      "Timeline events in the five case records named above",
+      "Timeline events in the case records named above",
       "Case Tracker outcome legend"
     ]
   },

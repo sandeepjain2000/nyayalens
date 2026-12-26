@@ -5,7 +5,7 @@ import { Container, Disclaimer, PageHeader, SectionTitle } from '../components/u
 
 const STATUS: { feature: string; state: 'Works today' | 'Works on sample data' | 'Needs configuration' | 'Needs a backend'; note: string }[] = [
   { feature: 'Navigation, responsive layout, accessibility basics', state: 'Works today', note: 'All pages work on desktop, tablet and mobile widths.' },
-  { feature: 'Judgment search and filters', state: 'Works on sample data', note: 'Runs in the browser over 18 real, source-linked cases (10 in Maharashtra, 8 in California). It is not an index of all judgments.' },
+  { feature: 'Judgment search and filters', state: 'Works on sample data', note: 'Runs in the browser over 13 real, source-linked cases (8 in Maharashtra, 5 in California), each with an AI evaluation. It is not an index of all judgments.' },
   { feature: 'Case detail pages', state: 'Works on sample data', note: 'Every page lists what was verified and what was not.' },
   { feature: 'Interactive case tracker and timelines', state: 'Works on sample data', note: 'Filter by court level; expand entries; unverified entries are marked.' },
   { feature: 'Provision pages with version dates', state: 'Works on sample data', note: 'Paraphrases and dates for the provisions the cases rely on. Not a statute database.' },

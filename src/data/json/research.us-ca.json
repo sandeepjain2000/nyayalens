@@ -1,39 +1,36 @@
 [
   {
-    "id": "res-us-two-systems", "region": "US-CA",
-    "title": "Two court systems, one dispute: the Proposition 8 litigation", "type": "Comparative note", "year": 2013,
-    "subjects": ["Federal courts", "Standing", "State and federal courts"], "legislation": ["Constitution of the United States", "Constitution of the State of California"],
-    "courtIds": ["nd-cal", "ca9", "ca-supreme", "scotus"], "caseIds": ["hollingsworth-v-perry-proposition-8"],
+    "id": "res-us-two-systems",
+    "region": "US-CA",
+    "title": "Two court systems, one dispute: the Proposition 8 litigation",
+    "type": "Comparative note",
+    "year": 2013,
+    "subjects": [
+      "Federal courts",
+      "Standing",
+      "State and federal courts"
+    ],
+    "legislation": [
+      "Constitution of the United States",
+      "Constitution of the State of California"
+    ],
+    "courtIds": [
+      "nd-cal",
+      "ca9",
+      "ca-supreme",
+      "scotus"
+    ],
+    "caseIds": [
+      "hollingsworth-v-perry-proposition-8"
+    ],
     "summary": "A California ballot initiative was challenged in federal court. The Ninth Circuit asked the California Supreme Court a question about state law, then ruled, and the U.S. Supreme Court decided the case on standing without reaching the merits.",
     "body": [
       "The district court held a bench trial and declared Proposition 8 unconstitutional. State officials declined to appeal; the initiative's proponents did. Whether they could depended on both state law (whether California lets proponents defend an initiative) and federal law (Article III standing).",
       "The Ninth Circuit certified the state-law question to the California Supreme Court, which answered in the affirmative, then held the proponents had standing and affirmed. The U.S. Supreme Court held the proponents lacked standing, so the Ninth Circuit lacked jurisdiction.",
       "Why it matters for readers: a federal appeals ruling that is later held to be without jurisdiction does not decide the merits. NyayaLens tags the final step as vacated or reversed, not as a ruling on Proposition 8's constitutionality."
     ],
-    "basis": ["U.S. Reports syllabus and Justia and Cornell listings (opinions not read in full)"]
-  },
-  {
-    "id": "res-us-adequate-state-ground", "region": "US-CA",
-    "title": "A state constitution as an independent ground: People v. Anderson and the denial of certiorari", "type": "Insight", "year": 1972,
-    "subjects": ["State constitutions", "Death penalty", "Certiorari"], "legislation": ["Constitution of the State of California"],
-    "courtIds": ["ca-supreme", "scotus"], "caseIds": ["people-v-anderson-1972"],
-    "summary": "California's highest court held the death penalty invalid under the state constitution. Because that rested on state law, the U.S. Supreme Court denied review, and the voters later amended the constitution.",
-    "body": [
-      "The California Supreme Court held that imposing the death penalty under the then-existing statutes was cruel or unusual under Article I, section 6. The U.S. Supreme Court, describing the decision as resting on an adequate state ground, denied the State's petition for certiorari.",
-      "A denial of certiorari is not a decision on the merits. NyayaLens records it as a distinct outcome type. A secondary source reports that voters approved Proposition 17 in November 1972 to reinstate capital punishment; that step is flagged as not verified on the case timeline."
-    ],
-    "basis": ["Justia listings of People v. Anderson and of the later U.S. Supreme Court opinion that describes it; Wikipedia summary for Proposition 17"]
-  },
-  {
-    "id": "res-us-dynamex-ab5", "region": "US-CA",
-    "title": "When the Legislature codifies and extends a decision: Dynamex and AB 5", "type": "Observation", "year": 2019,
-    "subjects": ["Employment law", "Legislative response"], "legislation": ["California Labor Code"],
-    "courtIds": ["ca-supreme"], "caseIds": ["dynamex-v-superior-court"],
-    "summary": "A unanimous 2018 California Supreme Court decision adopted the ABC test for wage order claims. The 2019 legislation, AB 5, states it is codifying that decision and extends the test further.",
-    "body": [
-      "Dynamex presumed that a worker is an employee for wage order purposes and put the burden on the hiring entity under the ABC test. AB 5's own findings refer to the decision, and commentators report that it expands the test to Labor Code violations, unemployment insurance and workers' compensation.",
-      "For a reader, the lesson is that the legal rule in force depends on the date: the case law rule from 30 April 2018, the statute from its later effective date, and any later amendments. NyayaLens's provision pages show versions by date for this reason; the dates for AB 5 here are from general knowledge and flagged accordingly."
-    ],
-    "basis": ["Justia listing of the decision; AB 5's text on leginfo; Holland and Knight and Labor Agency pages"]
+    "basis": [
+      "U.S. Reports syllabus and Justia and Cornell listings (opinions not read in full)"
+    ]
   }
 ]

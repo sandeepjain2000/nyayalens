@@ -460,28 +460,6 @@
     ]
   },
   {
-    "id": "mcoca-1999",
-    "region": "IN-MH",
-    "instrument": "Maharashtra Control of Organised Crime Act, 1999",
-    "instrumentType": "State Act",
-    "section": "Act as a whole",
-    "subject": "Control of organised crime",
-    "summary": "State law for the control of organised crime. Its application was in issue in the 2006 Mumbai train blasts appeals, and the Supreme Court's stay order addressed its use as a precedent in pending MCOCA trials.",
-    "versions": [
-      {
-        "label": "MCOCA",
-        "effectiveFrom": null,
-        "effectiveTo": null,
-        "note": "Commencement and amendments not verified in this dataset."
-      }
-    ],
-    "verifyUrl": "https://www.indiacode.nic.in/",
-    "tags": [
-      "organised crime",
-      "special courts"
-    ]
-  },
-  {
     "id": "bpa-33a",
     "region": "IN-MH",
     "instrument": "Bombay Police Act, 1951",

@@ -12,7 +12,7 @@ This repository is a **static website** (React + TypeScript + Vite + Tailwind CS
 | --- | --- |
 | Navigation, responsive layout (desktop, tablet, mobile) | Works |
 | Region switcher (Maharashtra / California) | Works |
-| Judgment search by case number, title, parties, court, judge, Act, provision, date, keywords; filters; sorting | Works on the bundled dataset (18 real cases: 10 Maharashtra, 8 California) |
+| Judgment search by case number, title, parties, court, judge, Act, provision, date, keywords; filters; sorting | Works on the bundled dataset (13 real cases: 8 Maharashtra, 5 California) |
 | Google sign-in, community discussions, moderation, notifications | Built, tested on a local SQLite copy of the schema; **needs the API Worker deployed, Google OAuth and Turnstile** (docs/SETUP.md) |
 | Ask NyayaLens, admin case ingestion and analysis with DeepSeek | Built, logic tested live; **needs the API Worker deployed and a DeepSeek key** |
 | Private Drive archive via Apps Script (pps-script/) | Written, syntax-checked only; **needs your Google account** |

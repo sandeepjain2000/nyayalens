@@ -1,10 +1,108 @@
 [
-  { "id": "scotus-2013-06-26-perry", "caseId": "hollingsworth-v-perry-proposition-8", "courtId": "scotus", "date": "2013-06-26", "datePrecision": "day", "caseNumber": "No. 12-144", "title": "Hollingsworth v. Perry", "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": "570 U.S. 693 (2013)", "originalUrl": "https://supreme.justia.com/cases/federal/us/570/693/", "originalUrlLabel": "Opinion on Justia", "outcome": "Petitioners lacked standing to appeal; the Ninth Circuit lacked jurisdiction.", "summary": "Proponents of a voter initiative did not have standing to appeal the district court's judgment against it.", "verifiedParagraphs": [], "textNote": "U.S. Reports opinions are cited by page, not paragraph. No page pin-cites were verified for this record." },
-  { "id": "scotus-2011-05-23-plata", "caseId": "brown-v-plata-prison-population", "courtId": "scotus", "date": "2011-05-23", "datePrecision": "day", "caseNumber": "No. 09-1233", "title": "Brown v. Plata", "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": "563 U.S. 493 (2011)", "originalUrl": "https://supreme.justia.com/cases/federal/us/563/493/", "originalUrlLabel": "Opinion on Justia", "outcome": "Affirmed.", "summary": "The three-judge court's population limit was necessary to remedy the violations and was authorised by the Prison Litigation Reform Act.", "verifiedParagraphs": [], "textNote": "No page pin-cites were verified for this record." },
-  { "id": "scotus-2011-06-27-brown-ema", "caseId": "brown-v-entertainment-merchants-video-games", "courtId": "scotus", "date": "2011-06-27", "datePrecision": "day", "caseNumber": "No. 08-1448", "title": "Brown v. Entertainment Merchants Association", "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": "564 U.S. 786 (2011)", "originalUrl": "https://supreme.justia.com/cases/federal/us/564/786/", "originalUrlLabel": "Opinion on Justia", "outcome": "Affirmed.", "summary": "A content-based restriction on protected speech is invalid unless it passes strict scrutiny, which California's statute did not.", "verifiedParagraphs": [], "textNote": "No page pin-cites were verified for this record." },
-  { "id": "scotus-2021-04-05-google-oracle", "caseId": "google-v-oracle-java-api", "courtId": "scotus", "date": "2021-04-05", "datePrecision": "day", "caseNumber": "No. 18-956", "title": "Google LLC v. Oracle America, Inc.", "bench": ["6-2 decision; Breyer J. wrote the opinion of the Court"], "benchVerified": true, "author": "Breyer J.", "citation": "593 U.S. ___ (2021), 141 S. Ct. 1183 (as listed)", "originalUrl": "https://www.supremecourt.gov/opinions/20pdf/18-956diff_n6p1.pdf", "originalUrlLabel": "Opinion on supremecourt.gov", "outcome": "Fair use as a matter of law; Federal Circuit reversed and remanded.", "summary": "Google's copying of declaring code in the Java SE API was a fair use.", "verifiedParagraphs": [], "textNote": "No page pin-cites were verified for this record." },
-  { "id": "ca-supreme-2018-04-30-dynamex", "caseId": "dynamex-v-superior-court", "courtId": "ca-supreme", "date": "2018-04-30", "datePrecision": "day", "caseNumber": "S222732", "title": "Dynamex Operations West, Inc. v. Superior Court", "bench": ["Unanimous; Cantil-Sakauye C.J. wrote the opinion"], "benchVerified": true, "author": "Cantil-Sakauye C.J.", "citation": "(2018) 4 Cal.5th 903", "originalUrl": "https://law.justia.com/cases/california/supreme-court/2018/s222732.html", "originalUrlLabel": "Opinion on Justia", "outcome": "ABC test adopted for wage order claims.", "summary": "A worker is presumed an employee for wage order purposes unless the hirer proves the ABC test.", "verifiedParagraphs": [], "textNote": "No page pin-cites were verified for this record." },
-  { "id": "scotus-2014-06-25-riley", "caseId": "riley-v-california-cell-phone", "courtId": "scotus", "date": "2014-06-25", "datePrecision": "day", "caseNumber": "No. 13-132 (with No. 13-212)", "title": "Riley v. California", "bench": ["Roberts C.J. (opinion of the Court, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer, Sotomayor and Kagan JJ.)", "Alito J. (concurring in part and concurring in the judgment)"], "benchVerified": true, "author": "Roberts C.J.", "citation": "573 U.S. 373 (2014); 134 S. Ct. 2473", "originalUrl": "https://supreme.justia.com/cases/federal/us/573/373/", "originalUrlLabel": "Opinion on Justia", "outcome": "No. 13-132 reversed and remanded; No. 13-212 affirmed.", "summary": "Police generally may not, without a warrant, search digital information on a cell phone seized from an arrested person.", "verifiedParagraphs": [], "textNote": "No page pin-cites were verified for this record." },
-  { "id": "ca-supreme-1976-07-01-tarasoff", "caseId": "tarasoff-v-regents", "courtId": "ca-supreme", "date": "1976-07-01", "datePrecision": "day", "caseNumber": "17 Cal.3d 425", "title": "Tarasoff v. Regents of the University of California", "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": "(1976) 17 Cal.3d 425; 551 P.2d 334; 131 Cal.Rptr. 14", "originalUrl": "https://law.justia.com/cases/california/supreme-court/3d/17/425.html", "originalUrlLabel": "Opinion on Justia", "outcome": "Duty to protect recognised; claims against therapists and employer allowed by amendment; police defendants' dismissal affirmed.", "summary": "Mental health professionals have a duty to protect individuals threatened with bodily harm by a patient.", "verifiedParagraphs": [], "textNote": "No page pin-cites were verified for this record." },
-  { "id": "ca-supreme-1972-02-18-anderson", "caseId": "people-v-anderson-1972", "courtId": "ca-supreme", "date": "1972-02-18", "datePrecision": "day", "caseNumber": "6 Cal.3d 628", "title": "People v. Anderson", "bench": ["Wright C.J., Tobriner, Mosk, Burke, Sullivan and McComb JJ. (per a secondary source)"], "benchVerified": false, "author": null, "citation": "(1972) 6 Cal.3d 628; 100 Cal.Rptr. 152; 493 P.2d 880", "originalUrl": "https://law.justia.com/cases/california/supreme-court/3d/6/628.html", "originalUrlLabel": "Opinion on Justia", "outcome": "Death penalty under the then-existing statutes held cruel or unusual under Art. I, section 6 of the California Constitution.", "summary": "State constitutional ruling; the U.S. Supreme Court later denied the State's petition for certiorari.", "verifiedParagraphs": [], "textNote": "No page pin-cites were verified for this record." }
+  {
+    "id": "scotus-2013-06-26-perry",
+    "caseId": "hollingsworth-v-perry-proposition-8",
+    "courtId": "scotus",
+    "date": "2013-06-26",
+    "datePrecision": "day",
+    "caseNumber": "No. 12-144",
+    "title": "Hollingsworth v. Perry",
+    "bench": [
+      "Not captured"
+    ],
+    "benchVerified": false,
+    "author": null,
+    "citation": "570 U.S. 693 (2013)",
+    "originalUrl": "https://supreme.justia.com/cases/federal/us/570/693/",
+    "originalUrlLabel": "Opinion on Justia",
+    "outcome": "Petitioners lacked standing to appeal; the Ninth Circuit lacked jurisdiction.",
+    "summary": "Proponents of a voter initiative did not have standing to appeal the district court's judgment against it.",
+    "verifiedParagraphs": [],
+    "textNote": "U.S. Reports opinions are cited by page, not paragraph. No page pin-cites were verified for this record."
+  },
+  {
+    "id": "scotus-2011-05-23-plata",
+    "caseId": "brown-v-plata-prison-population",
+    "courtId": "scotus",
+    "date": "2011-05-23",
+    "datePrecision": "day",
+    "caseNumber": "No. 09-1233",
+    "title": "Brown v. Plata",
+    "bench": [
+      "Not captured"
+    ],
+    "benchVerified": false,
+    "author": null,
+    "citation": "563 U.S. 493 (2011)",
+    "originalUrl": "https://supreme.justia.com/cases/federal/us/563/493/",
+    "originalUrlLabel": "Opinion on Justia",
+    "outcome": "Affirmed.",
+    "summary": "The three-judge court's population limit was necessary to remedy the violations and was authorised by the Prison Litigation Reform Act.",
+    "verifiedParagraphs": [],
+    "textNote": "No page pin-cites were verified for this record."
+  },
+  {
+    "id": "scotus-2011-06-27-brown-ema",
+    "caseId": "brown-v-entertainment-merchants-video-games",
+    "courtId": "scotus",
+    "date": "2011-06-27",
+    "datePrecision": "day",
+    "caseNumber": "No. 08-1448",
+    "title": "Brown v. Entertainment Merchants Association",
+    "bench": [
+      "Not captured"
+    ],
+    "benchVerified": false,
+    "author": null,
+    "citation": "564 U.S. 786 (2011)",
+    "originalUrl": "https://supreme.justia.com/cases/federal/us/564/786/",
+    "originalUrlLabel": "Opinion on Justia",
+    "outcome": "Affirmed.",
+    "summary": "A content-based restriction on protected speech is invalid unless it passes strict scrutiny, which California's statute did not.",
+    "verifiedParagraphs": [],
+    "textNote": "No page pin-cites were verified for this record."
+  },
+  {
+    "id": "scotus-2021-04-05-google-oracle",
+    "caseId": "google-v-oracle-java-api",
+    "courtId": "scotus",
+    "date": "2021-04-05",
+    "datePrecision": "day",
+    "caseNumber": "No. 18-956",
+    "title": "Google LLC v. Oracle America, Inc.",
+    "bench": [
+      "6-2 decision; Breyer J. wrote the opinion of the Court"
+    ],
+    "benchVerified": true,
+    "author": "Breyer J.",
+    "citation": "593 U.S. ___ (2021), 141 S. Ct. 1183 (as listed)",
+    "originalUrl": "https://www.supremecourt.gov/opinions/20pdf/18-956diff_n6p1.pdf",
+    "originalUrlLabel": "Opinion on supremecourt.gov",
+    "outcome": "Fair use as a matter of law; Federal Circuit reversed and remanded.",
+    "summary": "Google's copying of declaring code in the Java SE API was a fair use.",
+    "verifiedParagraphs": [],
+    "textNote": "No page pin-cites were verified for this record."
+  },
+  {
+    "id": "scotus-2014-06-25-riley",
+    "caseId": "riley-v-california-cell-phone",
+    "courtId": "scotus",
+    "date": "2014-06-25",
+    "datePrecision": "day",
+    "caseNumber": "No. 13-132 (with No. 13-212)",
+    "title": "Riley v. California",
+    "bench": [
+      "Roberts C.J. (opinion of the Court, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer, Sotomayor and Kagan JJ.)",
+      "Alito J. (concurring in part and concurring in the judgment)"
+    ],
+    "benchVerified": true,
+    "author": "Roberts C.J.",
+    "citation": "573 U.S. 373 (2014); 134 S. Ct. 2473",
+    "originalUrl": "https://supreme.justia.com/cases/federal/us/573/373/",
+    "originalUrlLabel": "Opinion on Justia",
+    "outcome": "No. 13-132 reversed and remanded; No. 13-212 affirmed.",
+    "summary": "Police generally may not, without a warrant, search digital information on a cell phone seized from an arrested person.",
+    "verifiedParagraphs": [],
+    "textNote": "No page pin-cites were verified for this record."
+  }
 ]

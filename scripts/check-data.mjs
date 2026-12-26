@@ -25,8 +25,8 @@ const dup = (xs, label) => { const seen = new Set(); xs.forEach((x) => { if (see
 for (const [xs, l] of [[courts, 'court'], [provisions, 'provision'], [precedents, 'precedent'], [judgments, 'judgment'], [evaluations, 'evaluation'], [cases, 'case']]) dup(xs, l)
 const courtIds = ids(courts), provIds = ids(provisions), precIds = ids(precedents), judgIds = ids(judgments), caseIds = ids(cases)
 
-if (cases.filter((c) => c.region === 'IN-MH').length < 10) err('need at least 10 Maharashtra cases')
-if (cases.filter((c) => c.region === 'US-CA').length < 8) err('need at least 8 California cases')
+if (cases.filter((c) => c.region === 'IN-MH').length < 8) err('need at least 8 Maharashtra cases')
+if (cases.filter((c) => c.region === 'US-CA').length < 5) err('need at least 5 California cases')
 const courtRegion = new Map(courts.map((c) => [c.id, c.region]))
 const provRegion = new Map(provisions.map((p) => [p.id, p.region]))
 

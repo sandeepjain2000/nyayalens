@@ -66,7 +66,7 @@ export const REGIONS: Record<RegionId, RegionInfo> = {
       { title: 'California Supreme Court', body: 'Final word on California law, including the California Constitution. Also answers questions certified by federal courts.' },
       { title: 'U.S. Supreme Court', body: 'Certiorari from state high courts and federal circuits on federal questions, and direct appeal from three-judge courts.' },
     ],
-    progressionNote: 'A state-law ruling that rests on an adequate state ground is not reviewed by the U.S. Supreme Court, as with People v. Anderson.',
+    progressionNote: 'A state-law ruling that rests on an adequate state ground is not reviewed by the U.S. Supreme Court.',
     outcomes: ['cert-denied', 'cert-granted-decided', 'affirmed', 'reversed-or-vacated', 'modified-or-remanded'],
     outcomeHeading: 'A denial of certiorari is not a ruling on the merits',
     outcomeBlurb: 'NyayaLens records a denial of certiorari as its own outcome and never treats it as approval of the lower court\'s reasoning.',

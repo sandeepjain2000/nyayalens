@@ -34,7 +34,7 @@ def run(browser, label, viewport):
 
     routes = ["/", "/search", "/tracker", "/tracker/attorney-general-v-satish", "/analysis", "/analysis/eval-attorney-general-v-satish",
               "/analysis/eval-dashrath-rupsingh-rathod", "/analysis/eval-ai-vodafone-international-holdings", "/analysis/eval-ai-riley-v-california-cell-phone", "/resources", "/research", "/about", "/case/attorney-general-v-satish",
-              "/case/mumbai-train-blasts-2006", "/provision/pocso-7", "/provision/crpc-273",
+              "/case/vodafone-international-holdings", "/provision/pocso-7", "/provision/crpc-273",
               "/compare/attorney-general-v-satish", "/ask", "/community", "/community/new", "/community/guidelines", "/privacy", "/terms", "/account", "/notifications", "/moderation", "/admin/cases", "/admin/storage", "/community/d/00000000-0000-0000-0000-000000000000"]
     for r in routes:
         go(r)
@@ -73,7 +73,7 @@ def run(browser, label, viewport):
     # ---- search + filters ----
     go("/search")
     total = pg.locator("article").count()
-    check(f"[{label}] search lists all 10 cases", total == 10, f"(got {total})")
+    check(f"[{label}] search lists all 8 cases", total == 8, f"(got {total})")
     pg.locator("#s-q").fill("cheque")
     pg.get_by_role("button", name="Search", exact=True).click()
     pg.wait_for_timeout(300)
@@ -99,7 +99,7 @@ def run(browser, label, viewport):
     sw.get_by_role("button", name="USA: California").click()
     pg.wait_for_timeout(300)
     n_ca = pg.locator("article").count()
-    check(f"[{label}] California region lists 8 cases", n_ca == 8, f"(got {n_ca})")
+    check(f"[{label}] California region lists 5 cases", n_ca == 5, f"(got {n_ca})")
     check(f"[{label}] California list excludes Maharashtra cases", "Satish" not in pg.inner_text("main"))
     go("/case/riley-v-california-cell-phone")
     check(f"[{label}] California case page renders with verification limits", "Not verified" in pg.inner_text("main") and pg.locator("h1").count() == 1)
@@ -107,7 +107,7 @@ def run(browser, label, viewport):
     sw.get_by_role("button", name="India: Maharashtra").click()
     pg.wait_for_timeout(200)
     go("/search")
-    check(f"[{label}] switching back restores 10 Maharashtra cases", pg.locator("article").count() == 10)
+    check(f"[{label}] switching back restores 8 Maharashtra cases", pg.locator("article").count() == 8)
     # ---- unconfigured backend: honest state, no fake data ----
     for r in ("/community", "/ask", "/account", "/moderation", "/admin/cases"):
         go(r)
