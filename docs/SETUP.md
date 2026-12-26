@@ -1,116 +1,113 @@
-# NyayaLens backend setup
+# NyayaLens backend setup (Cloudflare Worker + Turso)
 
 The website works without any of this. Following this guide switches on sign-in, community discussions, the AI window and Drive storage.
-Nothing in the repository is a secret. Public values go into GitHub repository **variables**; private values go into **Supabase secrets**.
+Nothing in the repository is a secret. Public values go into GitHub repository **variables**; private values go into **Cloudflare Worker secrets**.
 
-Hosting stays on GitHub Pages. No AWS service is used.
+Hosting stays on GitHub Pages. No Supabase and no AWS service is used by the project itself (Turso runs its database in a region you choose; the current one is `aws-ap-south-1`).
+
+```
+browser (GitHub Pages)  ->  Cloudflare Worker (worker/)  ->  Turso database (tables nl_*)
+                                 |-> Google (sign-in)  |-> Cloudflare Turnstile  |-> DeepSeek  |-> Apps Script -> Google Drive
+```
+
+The browser never holds the Turso token, the Google client secret, the Turnstile secret or the DeepSeek key. SQLite has no row-level security, so the Worker is the only gate: it checks the signed-in user, role, CAPTCHA pass, rate limit and input on every write.
 
 ## 0. Status of each part
 
-| Part | Written | Tested here | Needs you |
+| Part | Written | Tested | Still needs you |
 | --- | --- | --- | --- |
-| Database schema, RLS policies and RPCs (`supabase/migrations`) | Yes | Yes: 129 checks on an in-process PostgreSQL (PGlite) with a Supabase-style role shim (`npm run test:db`) | Run migrations on a real project |
-| Edge Function logic (URL guard, source verification, paragraph checking, record normalisation) | Yes | Yes: 49 offline checks, plus 10 live checks against the real DeepSeek API (`npm run test:functions`) | Deploy to Supabase and run once |
-| Edge Function entry points (`verify-turnstile`, `ai-chat`, `drive-request`, `drive-sync`) | Yes | **No.** Deno and the Supabase CLI were not available, so these files were never run on Deno | Deploy and smoke-test (section 7) |
-| Front end (pages, auth, community, AI window, admin) | Yes | Yes against the built site with no backend (shows "not configured" states). **Not** tested against a live Supabase | Section 7 |
-| Google sign-in | Yes | **No** (needs your Google OAuth client) | Section 3 |
-| Cloudflare Turnstile | Yes | **No** (needs a Turnstile widget) | Section 4 |
-| Apps Script and Drive | Yes (syntax-checked only) | **No** (needs your Google account) | Section 6 |
+| Database schema (`worker/schema`, all tables prefixed `nl_`) | Yes | Yes. Applied to the real Turso database `nyayalens` (21 tables, 8 categories) | Nothing |
+| Worker logic (sign-in, community, moderation, catalogue, AI window, Drive bridge, sync) | Yes | Yes. 206 checks, run on local SQLite **and** on a throwaway real Turso database through the production HTTP adapter (`npm run test:worker`) | Deploy it |
+| AI logic (URL guard, source verification, paragraph checks) | Yes | Yes. 49 checks, plus live DeepSeek checks earlier (`npm run test:logic`) | Nothing |
+| Front end against the API | Yes | Built and browser-tested with no API configured (honest "not switched on" states). **Not** tested against a deployed Worker | Deploy, then smoke-test (section 8) |
+| Google sign-in | Yes | Flow logic tested with Google stubbed. **Not** tested against real Google | Section 4 |
+| Cloudflare Turnstile | Yes | Logic tested with Cloudflare stubbed. **Not** tested live | Section 3 |
+| Apps Script and Drive | Yes (syntax-checked only) | **No** | Section 7 |
 
-## 1. Create the Supabase project
+## 1. Turso database (done)
 
-1. Create a free project at supabase.com. Note the **project ref** (the part before `.supabase.co`), the **anon key** and the **service role key** (Project Settings > API).
-2. Install the Supabase CLI and log in: `supabase login`.
-3. In `supabase/config.toml` replace `REPLACE_WITH_YOUR_PROJECT_REF`, then `supabase link --project-ref <ref>`.
-4. Apply the schema: `supabase db push` (applies both files in `supabase/migrations`). Or paste each file into the SQL editor in order.
-5. Authentication > Providers: leave **only Google** enabled. Turn off email, phone and every other provider.
+The database exists: `libsql://nyayalens-jain35.aws-ap-south-1.turso.io` (organization `jain35`). Its token is stored outside the repo in `keysai\turso_nyayalens.json`.
+To rebuild the schema anywhere: `node --experimental-strip-types worker/scripts/apply-schema.mjs <credentials.json>` (safe to repeat). After setup, **revoke the platform token** (Turso > Settings > API Tokens).
 
-## 2. First administrator
-
-Roles can only be changed by an administrator or from the SQL editor, which only you can open. After you have signed in once with Google:
-
-```sql
-update public.profiles set role = 'admin' where id = '<your user id from Authentication > Users>';
-```
-
-Moderators are then appointed from the admin tools (`admin_set_role`).
-
-## 3. Google sign-in
-
-1. Google Cloud Console > create a project > APIs & Services > OAuth consent screen (External). Scopes: `openid`, `email`, `profile` only.
-2. Credentials > Create OAuth client ID > **Web application**.
-   - Authorised redirect URI: `https://<project-ref>.supabase.co/auth/v1/callback`
-   - (Authorised JavaScript origins can stay empty; the redirect goes through Supabase.)
-3. Copy the client ID and client secret into Supabase > Authentication > Providers > Google. The secret stays in Supabase.
-4. Supabase > Authentication > URL configuration:
-   - Site URL: `https://<your-github-user>.github.io/nyayalens/`
-   - Redirect URLs: the same URL, plus `http://localhost:5173/nyayalens/` for development.
-5. While the consent screen is in "Testing", only listed test users can sign in. Publish the app to let everyone in.
-
-This Google account for visitors is **separate** from the Drive storage account in section 6.
-
-## 4. Cloudflare Turnstile
-
-1. Cloudflare dashboard > Turnstile > add a widget for `<your-github-user>.github.io` (and `localhost` for development).
-2. The **site key** is public (goes in `VITE_TURNSTILE_SITE_KEY`). The **secret key** goes only into Supabase secrets.
-3. Cloudflare's documented test keys can be used for development (site key `1x00000000000000000000AA` always passes). Do not use them in production.
-
-Posting is refused unless the `verify-turnstile` function has confirmed a token with Cloudflare. To disable the requirement for local development only: `update public.app_settings set value = 'false'::jsonb where key = 'captcha_required';`. Set it back to `true` before going live.
-
-## 5. Supabase secrets and function deployment
+## 2. Deploy the Worker
 
 ```bash
-supabase secrets set DEEPSEEK_API_KEY=...            # https://platform.deepseek.com
-supabase secrets set TURNSTILE_SECRET_KEY=...
-supabase secrets set APPS_SCRIPT_SHARED_SECRET=...   # a long random string you make up (24+ characters); also used in section 6
-supabase secrets set APPS_SCRIPT_URL=...             # the deployed web app URL from section 6 (can be set later)
-# optional
-supabase secrets set ALLOWED_ORIGIN=https://<your-github-user>.github.io
-supabase secrets set FETCH_ALLOWLIST=indiankanoon.org,sci.gov.in,...   # replaces the built-in list of court hosts
-
-supabase functions deploy verify-turnstile
-supabase functions deploy ai-chat
-supabase functions deploy drive-request
-supabase functions deploy drive-sync --no-verify-jwt
+cd worker
+npm install
+npx wrangler login                 # opens a browser; click Allow
+npx wrangler deploy                # first deploy: note the URL it prints, https://nyayalens-api.<subdomain>.workers.dev
 ```
 
-`SUPABASE_URL`, `SUPABASE_ANON_KEY` and `SUPABASE_SERVICE_ROLE_KEY` are provided to Edge Functions automatically. The service role key never leaves Supabase. DeepSeek is only ever called from `ai-chat`, never from the browser.
+1. Put that URL in `worker/wrangler.toml` as `WORKER_URL`, and your Google client id as `GOOGLE_CLIENT_ID` (section 4), then deploy again.
+2. Set the secrets (each command asks for the value; nothing is written to disk or to git):
 
-## 6. Google Drive and Apps Script
+```bash
+npx wrangler secret put DB_TOKEN                    # from keysai/turso_nyayalens.json
+npx wrangler secret put SESSION_SECRET              # any long random string (32+ characters)
+npx wrangler secret put GOOGLE_CLIENT_SECRET        # section 4
+npx wrangler secret put TURNSTILE_SECRET_KEY        # section 3
+npx wrangler secret put DEEPSEEK_API_KEY
+npx wrangler secret put ADMIN_EMAILS                # your Google email; comma-separate several
+npx wrangler secret put APPS_SCRIPT_SHARED_SECRET   # a long random string; also used in section 7
+npx wrangler secret put APPS_SCRIPT_URL             # section 7 (can be added later)
+# optional: FETCH_ALLOWLIST  (comma-separated hosts that replace the built-in list of court sites)
+```
 
-The storage account is whichever Google account deploys the script. Nothing is hardcoded.
+Check it: open `<worker url>/health` in a browser. It should answer `{"ok":true,...}`.
 
-1. Sign in to the Google account you want to own the archive (it can be different from your visitor-login account).
+## 3. Cloudflare Turnstile
+
+Add a widget for `sandeepjain2000.github.io` (and `localhost` for development). The **site key** is public and goes in the GitHub variable `VITE_TURNSTILE_SITE_KEY`. The **secret key** is the Worker secret `TURNSTILE_SECRET_KEY`.
+
+Posting is refused unless the Worker has verified a token with Cloudflare. To switch the requirement off for local development only, run against the database: `UPDATE nl_settings SET value='false' WHERE key='captcha_required';` and set it back to `'true'` before going live. Cloudflare's test site key `1x00000000000000000000AA` always passes (development only).
+
+## 4. Google sign-in
+
+1. Google Cloud Console > project `NyayaLens` > Google Auth Platform. Branding: app name and support email. Data Access: `openid`, `email`, `profile`. Audience: External.
+2. Clients > Create client > **Web application**.
+   - Authorised redirect URI: `https://nyayalens-api.<subdomain>.workers.dev/auth/google/callback` (the Worker URL from section 2).
+3. Copy the client id into `GOOGLE_CLIENT_ID` in `wrangler.toml` (it is public) and the client secret into the Worker secret `GOOGLE_CLIENT_SECRET`.
+4. While the app is in "Testing", only the test users you list can sign in. Publish it (Audience > Publish) for everyone.
+
+Your own email in `ADMIN_EMAILS` makes your account an administrator when you sign in with that verified Google address. Moderators are appointed by an administrator later.
+
+How the sign-in is protected: the Worker does the OAuth code exchange (the client secret never leaves it); the browser gets a one-time code that only works with a secret verifier held in that browser tab; sessions are random tokens of which only a hash is stored; there are no cookies.
+
+## 5. Switch the website on
+
+GitHub repository > Settings > Secrets and variables > Actions > **Variables**: `VITE_API_URL` (the Worker URL) and `VITE_TURNSTILE_SITE_KEY`. Then re-run the "Deploy NyayaLens to GitHub Pages" workflow. For local work copy `.env.example` to `.env.local`.
+
+## 6. Cloudflare/Worker costs and limits
+
+The free Workers plan allows a generous number of requests per day and a short CPU time per request; the AI calls wait on DeepSeek, which does not count as CPU. Turso's free plan includes a monthly storage and read/write allowance. Check both dashboards for current limits. DeepSeek is pay-as-you-go: the Worker limits AI calls per user per hour and only administrators can run ingestion.
+
+## 7. Google Drive and Apps Script (optional archive of source documents)
+
+1. Sign in to the Google account that should own the archive (it can differ from your visitor-login account).
 2. script.google.com > New project. Copy the files from `apps-script/` (`appsscript.json` via Project Settings > "Show appsscript.json", then each `.gs`).
-3. Project Settings > Script properties, add:
-   - `SHARED_SECRET` = the same value as `APPS_SCRIPT_SHARED_SECRET`
-   - `SYNC_URL` = `https://<project-ref>.supabase.co/functions/v1/drive-sync`
-4. Run `setup()` in the editor. Google asks you to authorise Drive, Docs and external requests for this account. This creates `NyayaLens/` and its sub-folders and logs the root folder ID. Running it again reuses existing folders and creates no duplicates. `whoAmI()` shows which account is in use.
-5. Deploy > New deployment > Web app. Execute as **Me**, access **Anyone** (the shared secret is the gate; requests without it are refused). Copy the web app URL and set it as the Supabase secret `APPS_SCRIPT_URL`.
-6. In the site, sign in as admin > account menu > **Document storage**: paste the root folder ID, give the account a label, press **Test connection**, then **Create folder structure**.
-7. Drive stays private. Nothing is shared publicly, and the site only stores Drive file IDs, never links to private files.
+3. Project Settings > Script properties: `SHARED_SECRET` (same value as the Worker secret `APPS_SCRIPT_SHARED_SECRET`) and `SYNC_URL` = `https://nyayalens-api.<subdomain>.workers.dev/sync`.
+4. Run `setup()` and authorise. It creates `NyayaLens/` with its sub-folders (re-running creates no duplicates) and logs the root folder id. `whoAmI()` shows which account is in use.
+5. Deploy > New deployment > Web app. Execute as **Me**, access **Anyone** (the shared secret is the gate). Set the web app URL as the Worker secret `APPS_SCRIPT_URL`.
+6. On the site (admin) open **Document storage**: paste the root folder id, press **Test connection**, then **Create folder structure**.
+7. Drive stays private. The site stores Drive file ids, never links to private files.
 
-**Switching the storage account.** Repeat steps 1 to 6 with the new account, test a sample document there, then update the Supabase secrets and the root folder ID in the admin page. Documents already stored are not moved or deleted; keep the old Drive until you have verified the new one. Re-deploying is also required after any code change (Deploy > Manage deployments > New version).
+**Switching the storage account:** repeat 1 to 6 with the new account, test a sample document there, update the secrets and the folder id. Nothing already stored is moved or deleted. Redeploy the web app as a new version after any code change.
 
-**Quotas and costs (check Google's current limits).** Consumer Google accounts have a Drive quota shared with Gmail and Photos (15 GB free at the time of writing). Apps Script has daily limits for URL Fetch calls and total trigger run time, and a 6-minute limit per execution; the collection queue works in time-boxed batches and resumes. Drive's built-in OCR is free, accepts files up to about 10 MB, and is best-effort; anything bigger or poor is marked `needs-ocr` rather than guessed. DeepSeek is pay-as-you-go: the app limits AI calls per user per hour (`check_ai_rate`) and the admin tools are admin-only. Watch usage in the Apps Script dashboard, Drive storage page and the DeepSeek console.
+**PDF to AI pipeline:** in the AI window, after saving a case: Store source document in Drive, then Extract text from the stored document (Drive's OCR, files up to about 10 MB; larger or poor scans are reported as needing other OCR), then Run AI analysis on the extracted text. Paragraph references that do not exist in the text are dropped.
 
-**Source sites.** Only allow-listed court and government hosts are fetched, with a delay between requests. A login, CAPTCHA or access refusal is reported as an error and never bypassed; upload the document by hand and record its URL instead. Check each source's terms before collecting in bulk.
+**Source sites:** only allow-listed court and government hosts are fetched, with a delay between requests. A login, CAPTCHA or refusal is reported and never bypassed.
 
-## 7. Build with the backend and smoke-test
+## 8. Smoke test, in order
 
-GitHub repository > Settings > Secrets and variables > Actions > **Variables** (not secrets): `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_TURNSTILE_SITE_KEY`. The deploy workflow passes them to the build. For local work copy `.env.example` to `.env.local`.
-
-Smoke test, in order:
-
-1. Open the site: header shows **Continue with Google**. Sign in, choose a display name (Account page).
-2. Community: start a discussion (CAPTCHA appears), comment, reply, support, report. Check the notification arrives for the other user.
+1. Open the site: the header shows **Continue with Google**. Sign in; choose a display name (Account page).
+2. Community: start a discussion (a CAPTCHA appears), comment, reply, support, report. Check the other user gets a notification.
 3. As admin: Ask NyayaLens > **Add a case**. Paste an official URL, identify, draft, confirm. Read the "found in source / NOT in source" chips before publishing.
-4. Run AI analysis on the saved case, save it as a draft, then publish it in the Case library.
-5. Document storage: test connection, create folders, then store a source document. Store the same URL again: the second attempt must report a duplicate and create no new file.
+4. Save, store in Drive, extract text, run the AI analysis, save it as a draft, publish it in the Case library.
+5. Store the same URL again: it must report a duplicate and create no new file.
 
-If a step fails, the page shows a plain-language error. The Edge Function logs are in the Supabase dashboard.
+If a step fails the page shows a plain-language error. Worker logs: Cloudflare dashboard > Workers > nyayalens-api > Logs.
 
-## 8. What the AI may and may not claim
+## 9. What the AI may and may not claim
 
 - A field is shown as verified only if it appears in the source text that was actually fetched or pasted.
 - With no source text the model can only suggest candidates from memory; they are labelled unverified.

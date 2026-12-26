@@ -10,21 +10,19 @@
     "preview": "vite preview",
     "typecheck": "tsc -b --noEmit",
     "check:data": "node scripts/check-data.mjs",
-    "test:db": "node scripts/test-db.mjs",
-    "test:functions": "node --experimental-strip-types scripts/test-functions.mjs"
+    "test:worker": "npm --prefix worker test",
+    "test:logic": "node --experimental-strip-types --no-warnings worker/test/test-logic.mjs"
   },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^6.0.0",
     "@fontsource-variable/newsreader": "^6.0.0",
     "@fontsource/ibm-plex-mono": "^6.0.0",
     "@marsidev/react-turnstile": "^1.7.0",
-    "@supabase/supabase-js": "^2.121.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.6.4",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",

@@ -39,7 +39,7 @@ export async function deepseek(o: DeepSeekOptions): Promise<string> {
       })
       if (res.status === 429 || res.status >= 500) { lastErr = new DeepSeekError(`DeepSeek temporarily unavailable (${res.status})`, 502); continue }
       if (!res.ok) throw new DeepSeekError(`DeepSeek request failed (${res.status})`, 502)
-      const data = await res.json()
+      const data = (await res.json()) as { choices?: { message?: { content?: unknown } }[] }
       const text = data?.choices?.[0]?.message?.content
       if (typeof text !== 'string' || !text.trim()) throw new DeepSeekError('DeepSeek returned an empty answer', 502)
       return text

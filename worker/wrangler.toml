@@ -1,0 +1,13 @@
+name = "nyayalens-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# Public, non-secret configuration. Secrets are set with `wrangler secret put` (see docs/SETUP.md) and are never committed:
+#   DB_TOKEN, SESSION_SECRET, GOOGLE_CLIENT_SECRET, TURNSTILE_SECRET_KEY, DEEPSEEK_API_KEY,
+#   APPS_SCRIPT_SHARED_SECRET, APPS_SCRIPT_URL, ADMIN_EMAILS
+[vars]
+DB_URL = "libsql://nyayalens-jain35.aws-ap-south-1.turso.io"
+APP_URL = "https://sandeepjain2000.github.io/nyayalens/"
+WORKER_URL = "https://nyayalens-api.REPLACE_WITH_YOUR_SUBDOMAIN.workers.dev"
+GOOGLE_CLIENT_ID = ""
+ALLOWED_ORIGINS = "http://localhost:5173,http://localhost:4173"

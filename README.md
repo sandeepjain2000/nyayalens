@@ -13,8 +13,8 @@ This repository is a **static website** (React + TypeScript + Vite + Tailwind CS
 | Navigation, responsive layout (desktop, tablet, mobile) | Works |
 | Region switcher (Maharashtra / California) | Works |
 | Judgment search by case number, title, parties, court, judge, Act, provision, date, keywords; filters; sorting | Works on the bundled dataset (18 real cases: 10 Maharashtra, 8 California) |
-| Google sign-in, community discussions, moderation, notifications | Built, database-tested; **needs Supabase, Google OAuth and Turnstile** (docs/SETUP.md) |
-| Ask NyayaLens, admin case ingestion and analysis with DeepSeek | Built, logic tested live; **needs Supabase Edge Functions deployed and a DeepSeek key** |
+| Google sign-in, community discussions, moderation, notifications | Built, tested on a local SQLite copy of the schema; **needs the API Worker deployed, Google OAuth and Turnstile** (docs/SETUP.md) |
+| Ask NyayaLens, admin case ingestion and analysis with DeepSeek | Built, logic tested live; **needs the API Worker deployed and a DeepSeek key** |
 | Private Drive archive via Apps Script (pps-script/) | Written, syntax-checked only; **needs your Google account** |
 | Case pages with verification notes and sources | Works on the bundled dataset |
 | Case tracker with interactive timeline (court-level filter, expandable events, SLP outcome types) | Works on the bundled dataset |
@@ -83,8 +83,8 @@ Deployment status: the repository has **not** been created or pushed from this w
 
 ## Backend (optional)
 
-- supabase/migrations: schema, row-level security and the only write paths (SECURITY DEFINER functions). npm run test:db runs 129 checks on in-process PostgreSQL.
-- supabase/functions: verify-turnstile, ai-chat (DeepSeek), drive-request, drive-sync. npm run test:functions (set DEEPSEEK_API_KEY for the live checks).
-- apps-script: Drive folder tree, hash-based duplicate detection, OCR, sync to Supabase.
+- worker/: the API (Cloudflare Worker) in front of a Turso (SQLite) database. All tables use the prefix nl_ (worker/schema). The Worker is the only way to reach the database: it checks roles, CAPTCHA, rate limits and input. npm run test:worker runs the real code and schema on local SQLite.
+- worker/src/shared: DeepSeek client, URL guard, source verification, record normalisation. npm run test:logic.
+- apps-script: Drive folder tree, hash-based duplicate detection, OCR, sync to the API Worker.
 - No secrets are committed. Public build values go in GitHub repository variables; see .env.example.
 - Hosted on GitHub Pages: https://sandeepjain2000.github.io/nyayalens/ (deployed by the workflow in .github/workflows/deploy.yml).

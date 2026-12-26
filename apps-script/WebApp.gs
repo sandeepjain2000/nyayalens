@@ -1,5 +1,5 @@
 /**
- * Web app entry point. Called ONLY by the Supabase Edge Function "drive-request" (which an administrator triggers from the site).
+ * Web app entry point. Called ONLY by the API Worker (method drive.request) (which an administrator triggers from the site).
  * Apps Script web apps cannot read request headers, so the shared secret travels in the JSON body over HTTPS and is compared in
  * constant time. Without the secret every action is refused. Deploy: Deploy > New deployment > Web app,
  * Execute as: Me, Who has access: Anyone (the secret is the gate). Redeploy as a NEW VERSION after any code change.

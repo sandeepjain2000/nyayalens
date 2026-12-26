@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Container, Empty, Loading, PageHeader } from '../components/ui'
 import { useAuth } from '../auth/AuthContext'
-import { callFunction, friendlyError, requireClient } from '../lib/backend'
+import { call, friendlyError } from '../lib/backend'
 import { useDocumentTitle } from '../lib/hooks'
 import { NeedsBackend, SignInPrompt, ago } from '../community/shared'
 
@@ -22,15 +22,9 @@ function Body() {
 
   const load = useCallback(async () => {
     try {
-      const sb = requireClient()
-      const { data, error } = await sb.rpc('admin_get_storage_config')
-      if (error) throw new Error(error.message)
-      const c = data as Config; setCfg(c); setRoot(c.root_folder_id ?? ''); setOwner(c.owner_label ?? ''); setNotes(c.notes ?? '')
-      const [j, d] = await Promise.all([
-        sb.from('processing_jobs').select('id,kind,status,attempts,last_error,created_at').order('created_at', { ascending: false }).limit(20),
-        sb.from('documents').select('id,case_title,court,document_type,drive_file_id,created_at').order('created_at', { ascending: false }).limit(20),
-      ])
-      setJobs((j.data ?? []) as Job[]); setDocs((d.data ?? []) as Doc[])
+      const c = await call<Config>('admin.storageGet'); setCfg(c); setRoot(c.root_folder_id ?? ''); setOwner(c.owner_label ?? ''); setNotes(c.notes ?? '')
+      const [j, d] = await Promise.all([call<Job[]>('admin.jobs'), call<Doc[]>('admin.documents')])
+      setJobs(j); setDocs(d)
     } catch (e) { setMsg({ ok: false, text: friendlyError(e) }) }
   }, [])
   useEffect(() => { if (isAdmin) void load() }, [isAdmin, load])
@@ -41,13 +35,13 @@ function Body() {
 
   const save = async (e: React.FormEvent) => {
     e.preventDefault(); setMsg(null)
-    const { error } = await requireClient().rpc('admin_set_storage_config', { p_root_folder_id: root.trim() || null, p_owner_label: owner.trim() || null, p_notes: notes.trim() || null })
-    setMsg(error ? { ok: false, text: friendlyError(error) } : { ok: true, text: 'Saved.' }); await load()
+    try { await call('admin.storageSet', { rootFolderId: root.trim() || null, ownerLabel: owner.trim() || null, notes: notes.trim() || null }); setMsg({ ok: true, text: 'Saved.' }) } catch (x) { setMsg({ ok: false, text: friendlyError(x) }) }
+    await load()
   }
-  const call = async (action: 'ping' | 'init_folders') => {
+  const driveAction = async (action: 'ping' | 'init_folders') => {
     setBusy(action); setMsg(null)
     try {
-      const r = await callFunction<{ ok: boolean; error?: string }>('drive-request', { action })
+      const r = await call<{ ok: boolean; error?: string }>('drive.request', { action })
       setMsg(r.ok ? { ok: true, text: action === 'ping' ? 'Apps Script answered and is authorised.' : 'Folder structure created or confirmed (existing folders are reused).' } : { ok: false, text: r.error ?? 'Apps Script reported an error.' })
     } catch (e) { setMsg({ ok: false, text: friendlyError(e) }) } finally { setBusy(null); await load() }
   }
@@ -62,7 +56,7 @@ function Body() {
           <div><label className="label" htmlFor="so">Owner label (not an email or password)</label><input id="so" className="field w-full" value={owner} onChange={(e) => setOwner(e.target.value)} placeholder="e.g. personal account A" /></div>
           <div className="sm:col-span-2"><label className="label" htmlFor="sn">Notes</label><textarea id="sn" rows={2} className="field w-full" value={notes} onChange={(e) => setNotes(e.target.value)} /></div>
           <p className="text-sm sm:col-span-2">Apps Script status: <span className="chip">{cfg.apps_script_status}</span> Last collection: {cfg.last_collection_at ? ago(cfg.last_collection_at) : 'never'} · Last sync: {cfg.last_sync_at ? ago(cfg.last_sync_at) : 'never'}</p>
-          <div className="flex flex-wrap gap-2 sm:col-span-2"><button className="btn">Save</button><button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void call('ping')}>{busy === 'ping' ? 'Testing…' : 'Test connection'}</button><button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void call('init_folders')}>{busy === 'init_folders' ? 'Creating…' : 'Create folder structure'}</button></div>
+          <div className="flex flex-wrap gap-2 sm:col-span-2"><button className="btn">Save</button><button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void driveAction('ping')}>{busy === 'ping' ? 'Testing…' : 'Test connection'}</button><button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void driveAction('init_folders')}>{busy === 'init_folders' ? 'Creating…' : 'Create folder structure'}</button></div>
         </form>
       )}
       <section><h2 className="text-xl text-navy-900">Stored documents</h2>

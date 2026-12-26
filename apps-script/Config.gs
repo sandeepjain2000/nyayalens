@@ -2,8 +2,8 @@
  * NyayaLens Apps Script: configuration.
  *
  * Nothing secret is written in this file. Secrets live in Project Settings > Script properties:
- *   SHARED_SECRET        random string (24+ chars). The same value is the Supabase secret APPS_SCRIPT_SHARED_SECRET.
- *   SYNC_URL             https://<project-ref>.supabase.co/functions/v1/drive-sync
+ *   SHARED_SECRET        random string (24+ chars). The same value is the Worker secret APPS_SCRIPT_SHARED_SECRET.
+ *   SYNC_URL             https://nyayalens-api.<your-subdomain>.workers.dev/sync
  *   ROOT_FOLDER_ID       (set by setupFolders(); do not edit by hand unless migrating)
  *   FOLDER_MAP           (JSON, maintained by Drive.gs)
  *   OCR_LANGUAGE         optional, default "en"
@@ -37,7 +37,7 @@ function safeEqual_(a, b) {
   return d === 0;
 }
 
-/** Only hosts of public courts and legal-information sites may be fetched. Keep in step with DEFAULT_ALLOWLIST / FETCH_ALLOWLIST in Supabase. */
+/** Only hosts of public courts and legal-information sites may be fetched. Keep in step with DEFAULT_ALLOWLIST / FETCH_ALLOWLIST in the Worker. */
 var ALLOWED_HOSTS = [
   'indiankanoon.org', 'sci.gov.in', 'ecourts.gov.in', 'bombayhighcourt.nic.in', 'indiacode.nic.in', 'livelaw.in',
   'supremecourt.gov', 'courts.ca.gov', 'leginfo.legislature.ca.gov', 'courtlistener.com', 'justia.com', 'law.cornell.edu',

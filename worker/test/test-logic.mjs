@@ -1,10 +1,10 @@
-// Tests the Edge Function logic (supabase/functions/_shared/*) in Node. Run:  npm run test:functions
+// Tests the shared AI logic (worker/src/shared/*) in Node. Run:  npm test (inside worker/)
 // Offline checks always run. The DeepSeek section runs only when DEEPSEEK_API_KEY is set in the environment; the key is never read from,
 // or written to, the repository.
-import { checkFetchUrl, fetchPublicSource, htmlToText, UrlRejected } from '../supabase/functions/_shared/urlguard.ts'
-import { checkField, dateVariants, paragraphExists, validateObservations, verifyCandidate } from '../supabase/functions/_shared/verify.ts'
-import { ANALYZE_SYSTEM, DRAFT_SYSTEM, IDENTIFY_SYSTEM, localCaseProblems, normalizeCaseRecord, slugify } from '../supabase/functions/_shared/ingest.ts'
-import { deepseek, deepseekJson, parseJsonAnswer } from '../supabase/functions/_shared/deepseek.ts'
+import { checkFetchUrl, fetchPublicSource, htmlToText, UrlRejected } from '../src/shared/urlguard.ts'
+import { checkField, dateVariants, paragraphExists, validateObservations, verifyCandidate } from '../src/shared/verify.ts'
+import { ANALYZE_SYSTEM, DRAFT_SYSTEM, IDENTIFY_SYSTEM, localCaseProblems, normalizeCaseRecord, slugify } from '../src/shared/ingest.ts'
+import { deepseek, deepseekJson, parseJsonAnswer } from '../src/shared/deepseek.ts'
 
 let pass = 0, fail = 0
 const ok = (name, cond, extra = '') => { if (cond) pass++; else { fail++; console.log('FAIL', name, extra) } }

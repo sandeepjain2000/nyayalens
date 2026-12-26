@@ -1,6 +1,6 @@
 /**
- * Metadata synchronisation to Supabase. Apps Script never holds a Supabase key: it calls the drive-sync Edge Function with a shared secret,
- * and the function (which holds the service role inside Supabase) validates and applies the change. Operations are idempotent:
+ * Metadata synchronisation to the NyayaLens database. Apps Script never holds a database token: it calls the Worker's /sync endpoint with a shared secret,
+ * and the Worker (which alone holds the Turso token) validates and applies the change. Operations are idempotent:
  * the database resolves duplicates by content hash, Drive file id or source URL, so a retry never creates a second row.
  */
 

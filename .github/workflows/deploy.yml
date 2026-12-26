@@ -30,8 +30,7 @@ jobs:
           # Project site: https://<user>.github.io/nyayalens/ . Change if the repository is renamed.
           VITE_BASE: /nyayalens/
           # PUBLIC values only (repository Settings > Secrets and variables > Actions > Variables). Leave unset to build without community features.
-          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+          VITE_API_URL: ${{ vars.VITE_API_URL }}
           VITE_TURNSTILE_SITE_KEY: ${{ vars.VITE_TURNSTILE_SITE_KEY }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

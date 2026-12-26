@@ -22,6 +22,7 @@ import Guidelines from './community/Guidelines'
 import AiWindow from './ai/AiWindow'
 import CaseLibrary from './admin/CaseLibrary'
 import Storage from './admin/Storage'
+import AuthCallback from './auth/AuthCallback'
 
 export default function App() {
   return (
@@ -38,6 +39,7 @@ export default function App() {
         <Route path="provision/:id" element={<ProvisionPage />} />
         <Route path="resources" element={<Resources />} />
         <Route path="research" element={<Research />} />
+        <Route path="auth/callback" element={<AuthCallback />} />
         <Route path="ask" element={<AiWindow />} />
         <Route path="community" element={<CommunityHome />} />
         <Route path="community/new" element={<DiscussionNew />} />

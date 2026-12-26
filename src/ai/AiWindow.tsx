@@ -5,7 +5,7 @@ import { useAuth } from '../auth/AuthContext'
 import { repo } from '../data'
 import { refreshRemote } from '../data/mergedRepository'
 import { COURTS, PROVISIONS } from '../data/localRepository'
-import { callFunction, friendlyError, requireClient } from '../lib/backend'
+import { call, friendlyError } from '../lib/backend'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
 import { useRegion } from '../lib/RegionContext'
 import { REGION_IDS, REGIONS } from '../lib/regions'
@@ -43,7 +43,7 @@ function Chat() {
       // The assistant sees the structured record the site holds: summary, issues, status, outcome of each judgment and the paragraphs that were actually read. It does not see full judgment text for bundled cases.
       const context = (cases.data ?? []).map((c) => ({ id: c.id, title: c.title, decided: c.decisionDate, status: c.statusDetail, summary: c.summary, issues: c.issues, acts: c.acts.slice(0, 6), unverified: c.verification.unverified.slice(0, 4),
         judgments: (byCase.get(c.id) ?? []).map((j) => ({ court: j.courtId, date: j.date, outcome: j.outcome, summary: j.summary.slice(0, 500), paragraphsRead: j.verifiedParagraphs.slice(0, 6).map((p) => ({ para: p.para, note: p.note })) })) }))
-      const r = await callFunction<{ answer: string }>('ai-chat', { action: 'chat', question, context })
+      const r = await call<{ answer: string }>('ai.chat', { question, context })
       setTurns((t) => [...t, { q: question, a: r.answer }]); setQ('')
     } catch (x) { setErr(friendlyError(x)) } finally { setBusy(false) }
   }
@@ -96,12 +96,12 @@ function Admin() {
   const src = { url: url.trim() || undefined, pastedText: pasted.trim() || undefined }
 
   const identify = () => run('Identifying', async () => {
-    const r = await callFunction<IdentifyOut>('ai-chat', { action: 'identify', query, region, ...src })
+    const r = await call<IdentifyOut>('ai.identify', { query, region, ...src })
     setIdent(r); setStep('candidates')
   })
   const makeDraft = (c: Candidate) => run('Drafting', async () => {
-    const r = await callFunction<DraftOut>('ai-chat', {
-      action: 'draft', candidate: c, region: c.region ?? region, ...src,
+    const r = await call<DraftOut>('ai.draft', {
+      candidate: c, region: c.region ?? region, ...src,
       knownCourtIds: COURTS.filter((x) => x.region === (c.region ?? region)).map((x) => x.id), knownProvisionIds: PROVISIONS.filter((x) => x.region === (c.region ?? region)).map((x) => x.id),
     })
     setDraft(r); setJson(JSON.stringify(r.record, null, 2)); setStep('preview')
@@ -109,32 +109,30 @@ function Admin() {
   const save = (status: 'draft' | 'published') => run('Saving', async () => {
     let record: unknown
     try { record = JSON.parse(json) } catch { throw new Error('The record is not valid JSON.') }
-    const { data, error } = await requireClient().rpc('admin_upsert_case', { p_record: record, p_status: status })
-    if (error) throw new Error(error.message)
+    const data = await call<string>('admin.upsertCase', { record, status })
     refreshRemote(); setSavedId(String(data)); setStep('saved'); note(`Case ${String(data)} saved as ${status}.`)
   })
   const store = () => run('Storing in Drive', async () => {
     const rec = draft?.record as Record<string, unknown> | undefined
-    const r = await callFunction<{ ok: boolean; error?: string; duplicate?: boolean; driveFileId?: string }>('drive-request', { action: 'store_from_url', url: url.trim(), caseId: savedId, caseTitle: rec?.title, caseNumber: rec?.caseNumber, judgmentDate: rec?.decisionDate, court: ident?.candidates[0]?.court, documentType: 'final-judgment', region })
+    const r = await call<{ ok: boolean; error?: string; duplicate?: boolean; driveFileId?: string }>('drive.request', { action: 'store_from_url', url: url.trim(), caseId: savedId, caseTitle: rec?.title, caseNumber: rec?.caseNumber, judgmentDate: rec?.decisionDate, court: ident?.candidates[0]?.court, documentType: 'final-judgment', region })
     if (r.ok && r.driveFileId) setDriveFileId(r.driveFileId)
     note(r.ok ? (r.duplicate ? 'Document was already stored in Drive (not duplicated).' : 'Document stored in Drive and recorded in the catalogue.') : `Drive storage failed: ${r.error ?? 'unknown error'}`)
   })
   const extract = () => run('Extracting text', async () => {
     if (!driveFileId) throw new Error('Store the source document in Drive first.')
-    const r = await callFunction<{ ok: boolean; error?: string; result?: { status?: string; text?: string; characters?: number; truncated?: boolean } }>('drive-request', { action: 'extract_text', driveFileId, returnText: true })
+    const r = await call<{ ok: boolean; error?: string; result?: { status?: string; text?: string; characters?: number; truncated?: boolean } }>('drive.request', { action: 'extract_text', driveFileId, returnText: true })
     const x = r.result
     if (!r.ok || !x?.text) { note(`Text extraction did not produce usable text (${r.error ?? x?.status ?? 'unknown'}). Paste the judgment text instead; scanned or very large PDFs may need a different OCR tool.`); return }
     setExtracted({ text: x.text, chars: x.characters ?? x.text.length, truncated: !!x.truncated })
     note(`Extracted ${x.characters ?? x.text.length} characters of text from the stored document${x.truncated ? ' (the first 90,000 are used for analysis)' : ''}.`)
   })
   const analyze = () => run('Analysing', async () => {
-    const r = await callFunction<AnalyzeOut>('ai-chat', { action: 'analyze', label: draft?.record.title, region, ...(extracted ? { text: extracted.text } : src) })
+    const r = await call<AnalyzeOut>('ai.analyze', { label: draft?.record.title, region, ...(extracted ? { text: extracted.text } : src) })
     setAnalysis(r); note(`Analysis returned ${r.observations.length} observations (${r.dropped} dropped, ${r.quotesRemoved} unsupported quotes removed).`)
   })
   const saveAnalysis = () => run('Saving analysis', async () => {
     if (!analysis || !savedId) return
-    const { error } = await requireClient().rpc('admin_save_analysis', { p_case_id: savedId, p_document_id: null, p_model: analysis.model, p_content: { observations: analysis.observations }, p_refs: [], p_dropped: analysis.dropped })
-    if (error) throw new Error(error.message)
+    await call('admin.saveAnalysis', { caseId: savedId, documentId: null, model: analysis.model, content: { observations: analysis.observations }, refs: [], dropped: analysis.dropped })
     setAnalysisSaved(true); note('Analysis saved as a DRAFT. Publish it from the Case library after reading it.')
   })
   const reset = () => { setStep('input'); setIdent(null); setDraft(null); setJson(''); setSavedId(null); setLog([]); setAnalysis(null); setAnalysisSaved(false); setErr(null); setDriveFileId(null); setExtracted(null) }

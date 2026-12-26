@@ -2,9 +2,9 @@ import type { CaseRecord, Evaluation, Observation, RegionId } from '../types'
 import type { NyayaRepository } from './repository'
 import { BUNDLED_CASES, COURTS, PROVISIONS, localRepository } from './localRepository'
 import { runSearch } from './search'
-import { isBackendConfigured, supabase } from '../lib/backend'
+import { call, isBackendConfigured } from '../lib/backend'
 
-// Published cases and analyses curated by an administrator live in Supabase. Bundled cases always win on an id clash.
+// Published cases and analyses curated by an administrator live in the NyayaLens database (read through the API). Bundled cases always win on an id clash.
 // If the backend is not configured, or a read fails, the site simply shows the bundled catalogue: nothing is invented.
 
 interface DbAnalysis { id: string; case_id: string; model: string; created_at: string; content: { observations?: Observation[]; background?: string[]; issues?: string[] } | Observation[]; dropped_count: number; status: string }
@@ -12,20 +12,16 @@ interface DbAnalysis { id: string; case_id: string; model: string; created_at: s
 let cache: Promise<{ cases: CaseRecord[]; analyses: Evaluation[] }> | null = null
 
 async function loadRemote() {
-  if (!isBackendConfigured || !supabase) return { cases: [] as CaseRecord[], analyses: [] as Evaluation[] }
+  if (!isBackendConfigured) return { cases: [] as CaseRecord[], analyses: [] as Evaluation[] }
   try {
-    const [c, a] = await Promise.all([
-      supabase.from('cases').select('id,record').eq('status', 'published').limit(500),
-      supabase.from('analyses').select('id,case_id,model,created_at,content,dropped_count,status').eq('status', 'published').limit(500),
-    ])
+    const r = await call<{ cases: { id: string; record: CaseRecord }[]; analyses: DbAnalysis[] }>('catalogue.published')
     const bundled = new Set(BUNDLED_CASES.map((x) => x.id))
-    const cases = ((c.data ?? []) as { id: string; record: CaseRecord }[]).filter((r) => !bundled.has(r.id) && r.record?.id === r.id).map((r) => r.record)
+    const cases = r.cases.filter((x) => !bundled.has(x.id) && x.record?.id === x.id).map((x) => x.record)
     const ids = new Set(cases.map((x) => x.id))
-    const analyses = ((a.data ?? []) as DbAnalysis[]).filter((x) => ids.has(x.case_id)).map(toEvaluation)
+    const analyses = r.analyses.filter((x) => ids.has(x.case_id)).map(toEvaluation)
     return { cases, analyses }
   } catch { return { cases: [], analyses: [] } }
 }
-
 export const refreshRemote = () => { cache = null }
 const remote = () => (cache ??= loadRemote())
 

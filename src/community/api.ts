@@ -1,4 +1,4 @@
-import { callFunction, requireClient } from '../lib/backend'
+import { call } from '../lib/backend'
 import type { RegionId } from '../types'
 
 export interface Category { id: number; slug: string; name: string; description: string; display_order: number; is_active: boolean }
@@ -24,112 +24,70 @@ export interface ReportRow {
 }
 export interface LogRow { id: number; actor_id: string; action: string; target_type: string; target_id: string; note: string | null; created_at: string }
 
-const ok = <T,>(r: { data: T | null; error: { message: string } | null }): T => { if (r.error) throw new Error(r.error.message); return r.data as T }
-
 // ---------------------------------------------------------------- reading (public)
 
-export const listCategories = async (): Promise<Category[]> =>
-  ok(await requireClient().from('categories').select('*').order('display_order'))
+export const listCategories = (): Promise<Category[]> => call('categories.list')
 
 export interface SearchParams { q?: string; category?: number | null; region?: RegionId | null; court?: string; from?: string; to?: string; sort?: 'newest' | 'active' | 'supported'; limit?: number; offset?: number }
 
-export async function searchDiscussions(p: SearchParams): Promise<Discussion[]> {
-  return ok(await requireClient().rpc('search_discussions', {
-    p_q: p.q?.trim() || null, p_category: p.category ?? null, p_region: p.region ?? null, p_court: p.court?.trim() || null,
-    p_from: p.from ? new Date(p.from).toISOString() : null, p_to: p.to ? new Date(new Date(p.to).getTime() + 86_400_000).toISOString() : null,
-    p_sort: p.sort ?? 'newest', p_limit: p.limit ?? 20, p_offset: p.offset ?? 0,
-  })) as Discussion[]
-}
+export const searchDiscussions = (p: SearchParams): Promise<Discussion[]> => call('discussions.search', {
+  q: p.q?.trim() || null, category: p.category ?? null, region: p.region ?? null, court: p.court?.trim() || null,
+  from: p.from ? new Date(p.from).toISOString() : null, to: p.to ? new Date(new Date(p.to).getTime() + 86_400_000).toISOString() : null,
+  sort: p.sort ?? 'newest', limit: p.limit ?? 20, offset: p.offset ?? 0,
+})
 
-export async function listDiscussions(opts: { order: 'created_at' | 'comment_count' | 'support_count' | 'last_activity_at'; limit?: number; commented?: boolean; courtLike?: string; region?: RegionId }): Promise<Discussion[]> {
-  let q = requireClient().from('public_discussions').select('*')
-  if (opts.commented) q = q.gt('comment_count', 0)
-  if (opts.courtLike) q = q.ilike('court_label', `%${opts.courtLike}%`)
-  if (opts.region) q = q.eq('region', opts.region)
-  return ok(await q.order(opts.order, { ascending: false }).limit(opts.limit ?? 5)) as Discussion[]
-}
+export const listDiscussions = (opts: { order: 'created_at' | 'comment_count' | 'support_count' | 'last_activity_at'; limit?: number; commented?: boolean; courtLike?: string; region?: RegionId }): Promise<Discussion[]> =>
+  call('discussions.list', { ...opts, limit: opts.limit ?? 5 })
 
-export async function categoryCounts(): Promise<Record<number, number>> {
-  const rows = ok(await requireClient().from('public_discussions').select('category_id').limit(1000)) as { category_id: number }[]
-  return rows.reduce<Record<number, number>>((a, r) => { a[r.category_id] = (a[r.category_id] ?? 0) + 1; return a }, {})
-}
+export const categoryCounts = (): Promise<Record<number, number>> => call('categories.counts')
+export const getDiscussion = (id: string): Promise<Discussion | null> => call('discussions.get', { id })
+export const listComments = (discussionId: string): Promise<CommentRow[]> => call('comments.list', { discussionId })
+export const discussionsForJudgment = (ref: string): Promise<Discussion[]> => call('discussions.forJudgment', { ref })
+export const observationDiscussionCounts = (ref: string): Promise<Record<string, number>> => call('discussions.obsCounts', { ref })
 
-export const getDiscussion = async (id: string): Promise<Discussion | null> =>
-  (ok(await requireClient().from('public_discussions').select('*').eq('id', id).maybeSingle()) as Discussion | null)
-
-export const listComments = async (discussionId: string): Promise<CommentRow[]> =>
-  ok(await requireClient().from('public_comments').select('*').eq('discussion_id', discussionId).order('created_at')) as CommentRow[]
-
-export const discussionsForJudgment = async (ref: string): Promise<Discussion[]> =>
-  ok(await requireClient().from('public_discussions').select('*').eq('judgment_ref', ref).order('last_activity_at', { ascending: false }).limit(50)) as Discussion[]
-
-export async function observationDiscussionCounts(ref: string): Promise<Record<string, number>> {
-  const rows = ok(await requireClient().from('public_discussions').select('observation_ref').eq('judgment_ref', ref).not('observation_ref', 'is', null)) as { observation_ref: string }[]
-  return rows.reduce<Record<string, number>>((a, r) => { a[r.observation_ref] = (a[r.observation_ref] ?? 0) + 1; return a }, {})
-}
-
-// ---------------------------------------------------------------- writing (signed in; every one goes through a database function)
+// ---------------------------------------------------------------- writing (signed in; the API checks role, CAPTCHA, rate limit and input)
 
 export interface NewDiscussion {
   title: string; body: string; categoryId: number; region: RegionId; judgmentRef?: string; judgmentTitle?: string; courtLabel?: string
   paragraphRef?: string; observationRef?: string; provisions: string[]; citations: string[]
 }
-export async function createDiscussion(d: NewDiscussion): Promise<string> {
-  return ok(await requireClient().rpc('create_discussion', {
-    p_title: d.title, p_body: d.body, p_category_id: d.categoryId, p_region: d.region, p_judgment_ref: d.judgmentRef ?? null, p_judgment_title: d.judgmentTitle ?? null,
-    p_court_label: d.courtLabel ?? null, p_paragraph_ref: d.paragraphRef ?? null, p_observation_ref: d.observationRef ?? null, p_provisions: d.provisions, p_citations: d.citations,
-  })) as string
-}
-export const createComment = async (discussionId: string, body: string, parentId?: string | null, stance?: string | null, paragraphRef?: string | null): Promise<string> =>
-  ok(await requireClient().rpc('create_comment', { p_discussion_id: discussionId, p_body: body, p_parent_id: parentId ?? null, p_stance: stance ?? null, p_paragraph_ref: paragraphRef ?? null })) as string
-export const editDiscussion = async (id: string, title: string, body: string) => { ok(await requireClient().rpc('edit_discussion', { p_id: id, p_title: title, p_body: body })) }
-export const editComment = async (id: string, body: string) => { ok(await requireClient().rpc('edit_comment', { p_id: id, p_body: body })) }
-export const deleteDiscussion = async (id: string) => { ok(await requireClient().rpc('delete_discussion', { p_id: id })) }
-export const deleteComment = async (id: string) => { ok(await requireClient().rpc('delete_comment', { p_id: id })) }
-export const toggleReaction = async (discussionId: string | null, commentId: string | null, kind: 'support' | 'like'): Promise<boolean> =>
-  ok(await requireClient().rpc('toggle_reaction', { p_discussion_id: discussionId, p_comment_id: commentId, p_kind: kind })) as boolean
-export const reportContent = async (discussionId: string | null, commentId: string | null, reason: string, description: string) =>
-  ok(await requireClient().rpc('report_content', { p_discussion_id: discussionId, p_comment_id: commentId, p_reason: reason, p_description: description })) as string
-export const setDisplayName = async (name: string, showAvatar: boolean) => { ok(await requireClient().rpc('set_display_name', { p_name: name, p_show_avatar: showAvatar })) }
+export const createDiscussion = (d: NewDiscussion): Promise<string> => call('discussions.create', { ...d })
+export const createComment = (discussionId: string, body: string, parentId?: string | null, stance?: string | null, paragraphRef?: string | null): Promise<string> =>
+  call('comments.create', { discussionId, body, parentId: parentId ?? null, stance: stance ?? null, paragraphRef: paragraphRef ?? null })
+export const editDiscussion = async (id: string, title: string, body: string) => { await call('discussions.edit', { id, title, body }) }
+export const editComment = async (id: string, body: string) => { await call('comments.edit', { id, body }) }
+export const deleteDiscussion = async (id: string) => { await call('discussions.delete', { id }) }
+export const deleteComment = async (id: string) => { await call('comments.delete', { id }) }
+export const toggleReaction = (discussionId: string | null, commentId: string | null, kind: 'support' | 'like'): Promise<boolean> => call('reactions.toggle', { discussionId, commentId, kind })
+export const reportContent = (discussionId: string | null, commentId: string | null, reason: string, description: string): Promise<string> => call('reports.create', { discussionId, commentId, reason, description })
+export const setDisplayName = async (name: string, showAvatar: boolean) => { await call('me.setName', { name, showAvatar }) }
 
 export async function myReactions(discussionId: string): Promise<{ discussion: boolean; comments: Set<string> }> {
-  const sb = requireClient()
-  const d = ok(await sb.from('reactions').select('id').eq('discussion_id', discussionId).eq('kind', 'support')) as unknown[]
-  const ids = (ok(await sb.from('public_comments').select('id').eq('discussion_id', discussionId)) as { id: string }[]).map((c) => c.id)
-  const c = ids.length ? (ok(await sb.from('reactions').select('comment_id').in('comment_id', ids).eq('kind', 'support')) as { comment_id: string }[]) : []
-  return { discussion: d.length > 0, comments: new Set(c.map((x) => x.comment_id)) }
+  const r = await call<{ discussion: boolean; comments: string[] }>('me.reactions', { discussionId })
+  return { discussion: r.discussion, comments: new Set(r.comments) }
 }
 
 // ---------------------------------------------------------------- notifications and profile
 
-export const listNotifications = async (): Promise<NotificationRow[]> =>
-  ok(await requireClient().from('notifications').select('id,type,discussion_id,comment_id,message,read,created_at').order('created_at', { ascending: false }).limit(60)) as NotificationRow[]
-export const markNotificationsRead = async (ids?: string[]) => { ok(await requireClient().rpc('mark_notifications_read', { p_ids: ids ?? null })) }
-export async function unreadCount(): Promise<number> {
-  const r = await requireClient().from('notifications').select('id', { count: 'exact', head: true }).eq('read', false)
-  return r.count ?? 0
-}
-export async function myCounts(userId: string): Promise<{ discussions: number; comments: number }> {
-  const r = ok(await requireClient().from('public_profiles').select('discussion_count,comment_count').eq('id', userId).maybeSingle()) as { discussion_count: number; comment_count: number } | null
-  return { discussions: Number(r?.discussion_count ?? 0), comments: Number(r?.comment_count ?? 0) }
-}
+export const listNotifications = (): Promise<NotificationRow[]> => call('notifications.list')
+export const markNotificationsRead = async (ids?: string[]) => { await call('notifications.markRead', ids ? { ids } : {}) }
+export const unreadCount = (): Promise<number> => call('notifications.unread')
+export const myCounts = (_userId?: string): Promise<{ discussions: number; comments: number }> => call('me.counts')
 
-// ---------------------------------------------------------------- moderation (the database refuses non-moderators)
+// ---------------------------------------------------------------- moderation (the API refuses non-moderators)
 
-export const listReports = async (status: 'open' | 'resolved' | 'dismissed'): Promise<ReportRow[]> =>
-  ok(await requireClient().from('reports').select('*').eq('status', status).order('created_at', { ascending: false }).limit(100)) as ReportRow[]
-export const modGetDiscussions = async (ids: string[]) => ids.length ? ok(await requireClient().from('discussions').select('id,title,body,status,author_id,created_at').in('id', ids)) as { id: string; title: string; body: string; status: string; author_id: string; created_at: string }[] : []
-export const modGetComments = async (ids: string[]) => ids.length ? ok(await requireClient().from('comments').select('id,body,status,author_id,discussion_id,created_at').in('id', ids)) as { id: string; body: string; status: string; author_id: string; discussion_id: string; created_at: string }[] : []
-export const modRecentDiscussions = async () => ok(await requireClient().from('discussions').select('id,title,status,author_id,created_at,comment_count').order('created_at', { ascending: false }).limit(60)) as { id: string; title: string; status: string; author_id: string; created_at: string; comment_count: number }[]
-export const modSetDiscussion = async (id: string, status: 'published' | 'hidden' | 'locked', note?: string) => { ok(await requireClient().rpc('mod_set_discussion_status', { p_id: id, p_status: status, p_note: note ?? null })) }
-export const modSetComment = async (id: string, status: 'published' | 'hidden' | 'removed', note?: string) => { ok(await requireClient().rpc('mod_set_comment_status', { p_id: id, p_status: status, p_note: note ?? null })) }
-export const modResolveReport = async (id: string, status: 'resolved' | 'dismissed', note?: string) => { ok(await requireClient().rpc('mod_resolve_report', { p_id: id, p_status: status, p_note: note ?? null })) }
-export const modSetAccount = async (userId: string, status: 'active' | 'suspended', note?: string) => { ok(await requireClient().rpc('mod_set_account_status', { p_user: userId, p_status: status, p_note: note ?? null })) }
-export const modUpsertCategory = async (c: { id?: number | null; slug: string; name: string; description: string; order: number; active: boolean }) =>
-  ok(await requireClient().rpc('mod_upsert_category', { p_id: c.id ?? null, p_slug: c.slug, p_name: c.name, p_description: c.description, p_order: c.order, p_active: c.active }))
-export const modLog = async (): Promise<LogRow[]> => ok(await requireClient().from('moderation_log').select('*').order('created_at', { ascending: false }).limit(100)) as LogRow[]
-export const modAllCategories = async (): Promise<Category[]> => ok(await requireClient().from('categories').select('*').order('display_order')) as Category[]
+export const listReports = (status: 'open' | 'resolved' | 'dismissed'): Promise<ReportRow[]> => call('mod.reports', { status })
+export const modGetDiscussions = (ids: string[]): Promise<{ id: string; title: string; body: string; status: string; author_id: string; created_at: string }[]> => (ids.length ? call('mod.getDiscussions', { ids }) : Promise.resolve([]))
+export const modGetComments = (ids: string[]): Promise<{ id: string; body: string; status: string; author_id: string; discussion_id: string; created_at: string }[]> => (ids.length ? call('mod.getComments', { ids }) : Promise.resolve([]))
+export const modRecentDiscussions = (): Promise<{ id: string; title: string; status: string; author_id: string; created_at: string; comment_count: number }[]> => call('mod.recentDiscussions')
+export const modSetDiscussion = async (id: string, status: 'published' | 'hidden' | 'locked', note?: string) => { await call('mod.setDiscussion', { id, status, note: note ?? null }) }
+export const modSetComment = async (id: string, status: 'published' | 'hidden' | 'removed', note?: string) => { await call('mod.setComment', { id, status, note: note ?? null }) }
+export const modResolveReport = async (id: string, status: 'resolved' | 'dismissed', note?: string) => { await call('mod.resolveReport', { id, status, note: note ?? null }) }
+export const modSetAccount = async (userId: string, status: 'active' | 'suspended', note?: string) => { await call('mod.setAccount', { userId, status, note: note ?? null }) }
+export const modUpsertCategory = (c: { id?: number | null; slug: string; name: string; description: string; order: number; active: boolean }) => call('mod.upsertCategory', { ...c })
+export const modLog = (): Promise<LogRow[]> => call('mod.log')
+export const modAllCategories = (): Promise<Category[]> => call('categories.list')
 
-// ---------------------------------------------------------------- CAPTCHA
+// ---------------------------------------------------------------- CAPTCHA: the API verifies the token with Cloudflare and records a short-lived pass
 
-export async function verifyTurnstile(token: string) { return callFunction<{ ok: boolean }>('verify-turnstile', { token }) }
+export const verifyTurnstile = (token: string) => call<{ ok: boolean }>('captcha.verify', { token })

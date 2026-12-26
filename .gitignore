@@ -7,3 +7,11 @@ dist/
 .DS_Store
 .vite/
 test-output/
+
+# credentials and review files that must never be committed
+Turso_Credentials*
+*_Credentials*.docx
+.dev.vars
+token.txt
+*token*.txt
+turnstile*.txt
