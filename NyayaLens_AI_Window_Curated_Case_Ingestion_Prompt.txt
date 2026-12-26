@@ -1,0 +1,289 @@
+NYAYALENS – CURATED CASE ADDITION THROUGH THE AI WINDOW
+Development prompt for the AI coding agent
+
+PROJECT CONTEXT
+NyayaLens is a personal project demonstrating AI-assisted judicial analysis. It is not intended initially to build a comprehensive database of every Indian case. The number of cases can remain small and curated.
+
+The owner should be able to decide which cases are added. Initially, cases will be added manually through the NyayaLens AI window/chat interface. The AI should accept a case name, case number, court, judgment URL, or a short natural-language instruction and help add that case to the platform.
+
+Keep the existing architecture:
+- React + TypeScript + Vite frontend hosted on GitHub Pages.
+- Supabase for application data, case metadata, discussions and authentication.
+- Google-only user authentication for ordinary users.
+- Google Drive, using the owner's selected existing Google account, for document storage.
+- Google Apps Script for suitable Drive automation.
+- Cloudflare Turnstile for bot protection where appropriate.
+- AI service for case identification, document retrieval assistance and legal analysis.
+- AWS is expressly excluded.
+
+OBJECTIVE
+Build a controlled, curated case-ingestion workflow operated through an AI chat window. Do not build large-scale automatic crawling or bulk ingestion as the initial approach.
+
+The owner should be able to type instructions such as:
+- “Add Kesavananda Bharati v. State of Kerala.”
+- “Add this Bombay High Court judgment: [URL].”
+- “Add the Supreme Court decision in this matter, and link it to the Bombay High Court case.”
+- “Add case number [case number] from the Bombay High Court.”
+- “Find the final Supreme Court judgment for this case and add it.”
+- “Add these two judgments and compare their reasoning.”
+
+The AI window should guide the owner through the process, identify the case, locate available authoritative documents, ask for clarification when necessary, and add verified records after confirmation.
+
+1. AI WINDOW AND ADMINISTRATOR ACCESS
+Provide an AI chat interface within NyayaLens for case research and case addition.
+
+Case ingestion and changes to the curated case catalogue must be restricted to an authorised project administrator. Do not allow ordinary visitors to add arbitrary cases to the official catalogue merely by using the public AI chat.
+
+Use the existing authentication approach, but implement a distinct administrator role assigned securely by the project owner. Users must not be able to grant themselves administrator privileges.
+
+The AI window should support two modes:
+- Public research mode: visitors can ask questions about cases already in the curated catalogue, subject to the available AI functionality.
+- Administrator case-management mode: the authorised owner can request that new cases be researched, added, updated or linked.
+
+Clearly show which mode is active. Never expose admin-only tools or credentials to ordinary users.
+
+2. NATURAL-LANGUAGE CASE INTAKE
+Allow the administrator to provide any useful starting information:
+- Case name or commonly used short name.
+- Petitioner and respondent.
+- Court.
+- Case number or appeal number.
+- Judgment date or approximate year.
+- Citation.
+- Public judgment URL.
+- Related lower-court or appellate case.
+- A description of the case if exact details are not known.
+
+Do not require every field at the beginning. The AI should search using the information supplied and ask only for essential clarification when multiple possible cases are found.
+
+If a URL is supplied, inspect that source through an appropriate supported retrieval method. Do not assume every URL is accessible or that the source permits automated downloads.
+
+3. CASE IDENTIFICATION AND VERIFICATION
+Before adding a case, the AI must:
+- Identify the likely case and court.
+- Verify the case title, case number, court and judgment date against authoritative sources where possible.
+- Identify whether the document is a final judgment, interim order, procedural order, petition or another document type.
+- Locate the original judgment or order from an official court or other reliable public source where available.
+- Record the original source URL.
+- Identify related appeal or connected case references where verifiable.
+- Detect whether the case or document already exists in the NyayaLens catalogue.
+
+If there are multiple possible matches, show the candidates and ask the administrator to choose. Do not silently select an uncertain match.
+
+Never invent case details, citations, court names, dates, paragraph numbers or document URLs. Mark unavailable or unverified information explicitly.
+
+4. PREVIEW AND CONFIRMATION BEFORE ADDING
+Before saving a new case, show the administrator a concise preview containing:
+- Case title.
+- Court and bench.
+- Case number and citation, if available.
+- Judgment date.
+- Document type.
+- Original source link.
+- Proposed related cases.
+- Whether a downloadable document was found.
+- Any missing or uncertain details.
+
+Ask the administrator to confirm before creating the official catalogue entry or storing a document.
+
+Provide clear actions:
+- Confirm and add case.
+- Edit details.
+- Search again.
+- Cancel.
+
+Do not claim that a case has been added until the document and metadata operations have actually succeeded. If only metadata or a source link can be saved, state that clearly.
+
+5. DOCUMENT RETRIEVAL AND GOOGLE DRIVE STORAGE
+After confirmation:
+- Retrieve the document only if permitted by the source's terms and access controls.
+- Do not bypass login, CAPTCHA, paywalls or other access restrictions.
+- If automated download is unavailable, allow the administrator to upload the PDF manually or save the verified source URL for later.
+- Store permitted PDF copies in the owner's private NyayaLens Google Drive repository.
+- Use the existing folder structure and Google Apps Script integration.
+- Keep the original file unchanged.
+- Record the Google Drive file ID, source URL, file type, size, retrieval date and content hash where feasible.
+- Detect duplicate files and avoid unnecessary copies.
+- Record processing status and errors.
+
+Use Google Drive as document storage, not GitHub repository files. Do not make the Drive repository public by default.
+
+6. CASE AND DOCUMENT RECORDS
+Create or update structured Supabase records.
+
+A case record should include, where available:
+- Internal case ID.
+- Case title.
+- Parties.
+- Court.
+- Bench or jurisdiction.
+- Case number.
+- Citation.
+- Case category.
+- Filing or decision dates.
+- Case status, if verified.
+- Related case IDs.
+- Source references.
+- Created and updated timestamps.
+
+A document record should include:
+- Document ID.
+- Case ID.
+- Document type.
+- Court and date.
+- Original source URL.
+- Google Drive file ID, if stored.
+- MIME type and file size.
+- Content hash, if available.
+- Text extraction status.
+- AI analysis status.
+- Verification status.
+
+Preserve source provenance. Make it possible to distinguish original official documents from user-uploaded copies, extracted text and AI-generated material.
+
+7. CASE RELATIONSHIPS AND JUDICIAL HISTORY
+Allow the administrator to add related stages of a case separately.
+
+For example:
+- Trial court judgment.
+- First appeal.
+- Bombay High Court judgment.
+- Special Leave Petition.
+- Supreme Court appeal and final judgment.
+
+Do not assume that case numbers remain the same across courts. Store each court proceeding as its own record and link proceedings only when the relationship is supported by a reliable reference or administrator confirmation.
+
+Represent the case history as a timeline. Clearly distinguish:
+- Verified relationship.
+- Relationship suggested by AI but awaiting confirmation.
+- Relationship supplied and confirmed by the administrator.
+
+Do not treat an SLP dismissal as a reasoned affirmation of every finding in the lower-court judgment.
+
+8. AI ANALYSIS AFTER CASE ADDITION
+Once a case and its available documents are added, offer to run the NyayaLens analysis.
+
+The AI should:
+- Extract or read the judgment text.
+- Identify legal issues and relevant statutory provisions.
+- Identify constitutional provisions where relevant.
+- Find and verify cited precedents where possible.
+- Examine the court's reasoning.
+- Identify possible legal inconsistencies or questions requiring further examination.
+- Compare linked judgments if their documents are available.
+- Cite exact paragraphs and sources wherever possible.
+- State clearly when documents or context are missing.
+
+Do not fabricate legal citations or claim to have checked documents that were not retrieved.
+
+Store the analysis separately from the original judgment. Record the model/analysis date and references used. Allow the administrator to rerun an analysis later without overwriting the original document.
+
+9. SMALL CURATED CATALOGUE – NO BULK CRAWLING
+The initial platform should support a deliberately small set of selected cases.
+
+Do not:
+- Attempt to download every judgment from Maharashtra.
+- Run uncontrolled bulk crawls.
+- Create a large dataset merely to make the website look populated.
+- Automatically add every search result.
+- Repeatedly download the same document.
+
+Instead, add cases only when the administrator requests them through the AI window or uses an explicit manual upload workflow.
+
+Build the architecture so that more cases can be added later through the same process without redesigning the database.
+
+10. ADMINISTRATOR CASE LIBRARY
+Provide an administrator view of the curated catalogue:
+- List of added cases.
+- Search by case title, court, number and date.
+- Document availability.
+- AI analysis status.
+- Related case count.
+- Last updated date.
+- Processing errors or missing documents.
+
+Allow the administrator to:
+- Open a case.
+- Add another judgment to its history.
+- Correct metadata.
+- Replace an incorrect document after confirmation.
+- Rerun text extraction or AI analysis.
+- Remove a catalogue entry, with a clear confirmation and safeguards against accidental deletion.
+
+Deleting a catalogue record should not automatically delete the original Drive document unless the administrator explicitly requests that separate action.
+
+11. USER-FACING EXPERIENCE
+Ordinary visitors should be able to:
+- Browse the selected cases.
+- Search the curated catalogue.
+- Read available case details and judgments.
+- View AI analysis where published.
+- Participate in discussions according to the site's authentication and moderation rules.
+
+Do not expose the administrator's case-ingestion controls, storage account details, Drive folder IDs, credentials or internal processing logs.
+
+The public website should make it clear that the catalogue is curated and not a complete database of all Indian judgments.
+
+12. ERROR HANDLING
+Handle these situations clearly:
+- No matching case found.
+- Multiple possible case matches.
+- Official source unavailable.
+- Source blocks automated retrieval.
+- Document is scanned and needs OCR.
+- PDF is corrupt or unreadable.
+- Duplicate case or document found.
+- Google Drive authorisation expired.
+- Drive quota or Apps Script quota reached.
+- Supabase update failed.
+- AI analysis failed or was incomplete.
+
+Preserve the work already completed and allow safe retries. Use idempotent operations so retries do not create duplicate cases or files.
+
+13. SECURITY
+- Keep the Drive repository private.
+- Keep Google credentials and tokens out of frontend code and public GitHub files.
+- Use secure backend operations for privileged storage and catalogue changes.
+- Enforce administrator permissions server-side and through database policies.
+- Validate all inputs and URLs.
+- Do not fetch arbitrary internal network URLs or allow server-side request forgery.
+- Do not let public users trigger privileged Apps Script operations.
+- Log administrator actions without unnecessarily collecting personal information.
+
+14. ACCEPTANCE CRITERIA
+The feature is complete when:
+1. An authorised administrator can open the NyayaLens AI window and request a case by name, number or URL.
+2. The AI can identify and verify candidate cases using available authoritative sources.
+3. Ambiguous matches are presented for administrator selection.
+4. The AI shows a preview before adding a case.
+5. The administrator must confirm the addition.
+6. A confirmed case is saved in Supabase.
+7. A permitted PDF can be stored in the selected personal Google Drive.
+8. The original source URL and document provenance are preserved.
+9. Duplicate cases and files are detected.
+10. Related court proceedings can be linked with appropriate verification.
+11. The administrator can initiate AI analysis after ingestion.
+12. Ordinary visitors cannot use administrator ingestion functions.
+13. The curated case catalogue can be expanded through the AI window without bulk crawling.
+14. Failures are visible and safely retryable.
+15. The existing GitHub Pages website continues to work.
+16. No AWS service is introduced.
+
+15. IMPLEMENTATION INSTRUCTIONS
+First inspect the existing NyayaLens codebase, AI window, Supabase schema, Google Drive integration and Apps Script setup.
+
+Extend the existing AI window rather than building a disconnected second chat interface. Preserve existing features.
+
+Implement the workflow in stages:
+A. Administrator access and case-intake chat commands.
+B. Case search, identification and candidate verification.
+C. Preview and confirmation.
+D. Supabase case/document metadata creation.
+E. Google Drive storage and Apps Script coordination.
+F. Related-case linking and judicial timeline.
+G. AI analysis initiation and status reporting.
+
+If external credentials, API access or Google authorisation are not configured, implement the integration points and provide exact setup instructions. Clearly identify what has and has not been tested. Do not simulate successful document storage or case ingestion.
+
+FINAL PRINCIPLE
+NyayaLens is a curated demonstration of AI's ability to research and examine judicial decisions. The owner, not an uncontrolled crawler, decides which cases enter the catalogue. New cases should be added conversationally through the administrator's AI window, verified, previewed and confirmed before being stored and analysed. The system should work well with a small, carefully selected collection and allow that collection to grow gradually.

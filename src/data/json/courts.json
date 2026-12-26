@@ -1,0 +1,112 @@
+[
+  {
+    "id": "sci",
+    "name": "Supreme Court of India",
+    "shortName": "Supreme Court",
+    "level": "supreme",
+    "location": "New Delhi",
+    "district": null,
+    "state": "India (national)",
+    "jurisdiction": "Appeals by special leave and certified appeals from High Courts; original writ jurisdiction under Article 32. Its decisions bind all courts (Article 141)."
+  },
+  {
+    "id": "bhc-mumbai",
+    "name": "High Court of Judicature at Bombay (Principal Seat)",
+    "shortName": "Bombay HC, Mumbai",
+    "level": "high",
+    "location": "Mumbai",
+    "district": "Mumbai",
+    "state": "Maharashtra",
+    "jurisdiction": "Appellate and writ jurisdiction over Maharashtra, Goa and the Union Territories of Dadra and Nagar Haveli and Daman and Diu, with original civil jurisdiction in Mumbai."
+  },
+  {
+    "id": "bhc-nagpur",
+    "name": "High Court of Judicature at Bombay, Nagpur Bench",
+    "shortName": "Bombay HC, Nagpur Bench",
+    "level": "high",
+    "location": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "jurisdiction": "Exercises the jurisdiction of the High Court for the Vidarbha districts of Maharashtra."
+  },
+  {
+    "id": "bhc-aurangabad",
+    "name": "High Court of Judicature at Bombay, Aurangabad Bench",
+    "shortName": "Bombay HC, Aurangabad Bench",
+    "level": "high",
+    "location": "Aurangabad (Chhatrapati Sambhajinagar)",
+    "district": "Aurangabad",
+    "state": "Maharashtra",
+    "jurisdiction": "Exercises the jurisdiction of the High Court for the Marathwada districts of Maharashtra."
+  },
+  {
+    "id": "special-mumbai",
+    "name": "Special Courts at Mumbai (trial level)",
+    "shortName": "Special Court, Mumbai",
+    "level": "district",
+    "location": "Mumbai",
+    "district": "Mumbai",
+    "state": "Maharashtra",
+    "jurisdiction": "Trial of offences notified to Special Courts, for example under the Maharashtra Control of Organised Crime Act, 1999 and terrorism-related statutes."
+  },
+  {
+    "id": "sessions-nagpur",
+    "name": "Sessions Court, Nagpur (Special POCSO / Extra Joint Additional Sessions Judge)",
+    "shortName": "Sessions Court, Nagpur",
+    "level": "district",
+    "location": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "jurisdiction": "Sessions trials and Special Court trials under the Protection of Children from Sexual Offences Act, 2012 for Nagpur district."
+  },
+  {
+    "id": "sessions-gadchiroli",
+    "name": "Sessions Court, Gadchiroli",
+    "shortName": "Sessions Court, Gadchiroli",
+    "level": "district",
+    "location": "Gadchiroli",
+    "district": "Gadchiroli",
+    "state": "Maharashtra",
+    "jurisdiction": "Sessions trials for Gadchiroli district, including trials under the Unlawful Activities (Prevention) Act, 1967."
+  },
+  {
+    "id": "jmfc-nagpur",
+    "name": "Court of the Judicial Magistrate First Class, Nagpur",
+    "shortName": "JMFC, Nagpur",
+    "level": "district",
+    "location": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "jurisdiction": "Magistrate-level trials and complaints, including complaints under Section 138 of the Negotiable Instruments Act, 1881."
+  },
+  {
+    "id": "jmfc-aurangabad",
+    "name": "Court of the Judicial Magistrate First Class, Aurangabad",
+    "shortName": "JMFC, Aurangabad",
+    "level": "district",
+    "location": "Aurangabad (Chhatrapati Sambhajinagar)",
+    "district": "Aurangabad",
+    "state": "Maharashtra",
+    "jurisdiction": "Magistrate-level trials and complaints for Aurangabad district."
+  },
+  {
+    "id": "bhc-unspecified",
+    "name": "High Court of Judicature at Bombay (seat not specified in the sources checked)",
+    "shortName": "Bombay HC (seat not stated)",
+    "level": "high",
+    "location": "Maharashtra",
+    "district": null,
+    "state": "Maharashtra",
+    "jurisdiction": "Used where the sources checked confirm a Bombay High Court proceeding but do not state which seat or bench heard it."
+  },
+  {
+    "id": "trial-unspecified",
+    "name": "Trial court (court not identified in the sources checked)",
+    "shortName": "Trial court (unspecified)",
+    "level": "district",
+    "location": "Maharashtra",
+    "district": null,
+    "state": "Maharashtra",
+    "jurisdiction": "Used where the sources checked confirm a trial-level proceeding but do not name the court."
+  }
+]

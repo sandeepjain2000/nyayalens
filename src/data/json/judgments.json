@@ -1,0 +1,161 @@
+[
+  {
+    "id": "hc-nagpur-2021-01-19-satish", "caseId": "attorney-general-v-satish", "courtId": "bhc-nagpur", "date": "2021-01-19", "datePrecision": "day",
+    "caseNumber": "Criminal Appeal No. 161 of 2020", "title": "Satish v. State of Maharashtra (Bombay High Court, Nagpur Bench)",
+    "bench": ["Single Judge (name not captured in the passages read)"], "benchVerified": false, "author": null, "citation": null,
+    "originalUrl": null, "originalUrlLabel": null,
+    "outcome": "Conviction under POCSO Section 8 set aside; conviction under IPC Sections 342 and 354 recorded; one year's and six months' rigorous imprisonment.",
+    "summary": "Held that, absent direct physical contact, \"skin to skin\", with sexual intent, the act of pressing the breast of a 12-year-old without specifics of whether clothing was removed was not sexual assault under Section 7 POCSO, and fell under Section 354 IPC. Set aside by the Supreme Court on 18 November 2021.",
+    "verifiedParagraphs": [
+      { "para": "18", "note": "Stricter proof required given the stringent punishment; pressing the breast, without specifics, held not to be sexual assault but Section 354 IPC. Read only as reproduced in SC para 5." },
+      { "para": "19", "note": "Pressing the breast can be criminal force with intent to outrage modesty (minimum one year). As reproduced in SC para 5." },
+      { "para": "26", "note": "No direct physical contact, \"skin to skin\", with sexual intent without penetration. As reproduced in SC para 5." }
+    ],
+    "textNote": "The full High Court judgment was not read. Paragraphs 20 to 25 are omitted in the Supreme Court's reproduction."
+  },
+  {
+    "id": "sci-2021-11-18-satish", "caseId": "attorney-general-v-satish", "courtId": "sci", "date": "2021-11-18", "datePrecision": "day",
+    "caseNumber": "Criminal Appeal No. 1410 of 2021 (arising out of SLP (Crl.) No. 925 of 2021) and connected appeals", "title": "Attorney General for India v. Satish",
+    "bench": ["U. U. Lalit", "S. Ravindra Bhat", "Bela M. Trivedi"], "benchVerified": true, "author": "Bela M. Trivedi", "citation": null,
+    "originalUrl": "https://indiankanoon.org/doc/123392914/", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "Appeals allowed; Nagpur Bench judgments set aside; Special Courts' judgments restored; Satish: three years' RI under Section 8 POCSO; Libnus: five years under Section 10 POCSO.",
+    "summary": "A three-Judge Bench held that skin-to-skin contact is not required for sexual assault under Section 7 POCSO; the key ingredient is sexual intent.",
+    "verifiedParagraphs": [
+      { "para": "1", "note": "Leave granted in all appeals." },
+      { "para": "2-4", "note": "Appeals arise from the 19.01.2021 and 15.01.2021 judgments of the Nagpur Bench; facts of Satish's case." },
+      { "para": "5", "note": "Reproduces High Court paras 18, 19 and 26." },
+      { "para": "7-9", "note": "Libnus: trial, High Court outcome and reproduced High Court paras including ejusdem generis reasoning." },
+      { "para": "12-17", "note": "Submissions of the Attorney General, NCW, amicus curiae, the State and the accused." },
+      { "para": "32-33", "note": "Touch and physical contact used interchangeably; skin-to-skin reading absurd; sexual intent is the key ingredient." },
+      { "para": "34", "note": "Foreign decisions are relevant though not pari materia." },
+      { "para": "38-39", "note": "Rule of lenity not available: no ambiguity." },
+      { "para": "40", "note": "High Court erred, including on the 'skin to skin' reading." },
+      { "para": "41", "note": "Ejusdem generis misapplied." },
+      { "para": "42", "note": "Section 30 presumption; not rebutted." },
+      { "para": "44-47", "note": "Orders: High Court judgments set aside, Special Courts' restored, sentences, surrender in four weeks." }
+    ],
+    "textNote": "Paragraph numbers were read from the repository text; read the full judgment for context."
+  },
+  {
+    "id": "sci-2014-08-01-dashrath", "caseId": "dashrath-rupsingh-rathod", "courtId": "sci", "date": "2014-08-01", "datePrecision": "day",
+    "caseNumber": "Criminal Appeal No. 2287 of 2009 and connected appeals", "title": "Dashrath Rupsingh Rathod v. State of Maharashtra",
+    "bench": ["T. S. Thakur", "Vikramajit Sen", "C. Nagappan"], "benchVerified": true, "author": "Vikramajit Sen", "citation": "(2014) 9 SCC 129",
+    "originalUrl": "https://indiankanoon.org/doc/100995424/", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "Territorial-jurisdiction rule laid down; appeals decided on that basis.",
+    "summary": "The offence under Section 138 NI Act is committed on dishonour of the cheque; the Magistrate at that place is ordinarily the forum.",
+    "verifiedParagraphs": [
+      { "para": "23", "note": "Appeals 1594, 1595 and 1601-1603 of 2014: facts identical to Crl. Appeal 1593 of 2014; dismissed." },
+      { "para": "24", "note": "Appeals 1596-1600 of 2014 (JMFC Nagpur and High Court); dismissed." },
+      { "para": "25", "note": "Appeal 1604 of 2014 (JMFC Aurangabad and High Court Aurangabad Bench); dismissed, while correcting the High Court's reasoning on cause of action." }
+    ],
+    "textNote": "The central holding on territorial jurisdiction was located in the text but its paragraph number was not captured."
+  },
+  {
+    "id": "bhc-2011-02-21-kasab", "caseId": "ajmal-kasab-v-state-of-maharashtra", "courtId": "bhc-unspecified", "date": "2011-02-21", "datePrecision": "day",
+    "caseNumber": "Number not captured", "title": "Mohammed Ajmal Mohammad Amir Kasab v. State of Maharashtra (Bombay High Court)",
+    "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": null,
+    "originalUrl": "https://indiankanoon.org/doc/1938562/", "originalUrlLabel": "Listing on Indian Kanoon",
+    "outcome": "Death sentence upheld (as reported).", "summary": "High Court judgment on the trial court's death sentence; not read for this record.",
+    "verifiedParagraphs": [], "textNote": "Listing only."
+  },
+  {
+    "id": "sci-2012-08-29-kasab", "caseId": "ajmal-kasab-v-state-of-maharashtra", "courtId": "sci", "date": "2012-08-29", "datePrecision": "day",
+    "caseNumber": "Criminal Appeal Nos. 1899-1900 of 2011", "title": "Mohammed Ajmal Mohammad Amir Kasab @ Abu Mujahid v. State of Maharashtra",
+    "bench": ["Aftab Alam", "Chandramauli Kr. Prasad"], "benchVerified": true, "author": "Aftab Alam", "citation": "[2012] 8 S.C.R. 295",
+    "originalUrl": "https://indiankanoon.org/doc/193792759/", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "Appeals dismissed; death sentence confirmed.", "summary": "Waging war against the country was the primary offence; the death sentence was confirmed.",
+    "verifiedParagraphs": [{ "para": "1", "note": "The appellant had earned five death penalties and an equal number of life terms at trial." }],
+    "textNote": "Only the opening paragraph was read for this record."
+  },
+  {
+    "id": "bhc-2006-04-12-dance-bars", "caseId": "indian-hotel-and-restaurant-association-dance-bars", "courtId": "bhc-unspecified", "date": "2006-04-12", "datePrecision": "day",
+    "caseNumber": "Writ Petition Nos. 2450, 2052, 2338 and 2587 of 2005", "title": "Indian Hotel and Restaurants Assn. v. State of Maharashtra (Bombay High Court)",
+    "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": null,
+    "originalUrl": "https://indiankanoon.org/doc/1434517/", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "Section 33A of the Bombay Police Act declared ultra vires Articles 14 and 19(1)(g).", "summary": "Challenge to Sections 33A and 33B inserted by the Bombay Police (Amendment) Act, 2005.",
+    "verifiedParagraphs": [], "textNote": "Only the opening passage was read."
+  },
+  {
+    "id": "sci-2013-07-16-dance-bars", "caseId": "indian-hotel-and-restaurant-association-dance-bars", "courtId": "sci", "date": "2013-07-16", "datePrecision": "day",
+    "caseNumber": "Civil Appeal No. 2704 of 2006 and connected appeals", "title": "State of Maharashtra v. Indian Hotel and Restaurants Assn.",
+    "bench": ["Altamas Kabir", "Surinder Singh Nijjar"], "benchVerified": true, "author": "Surinder Singh Nijjar", "citation": null,
+    "originalUrl": "https://indiankanoon.org/doc/38033723/", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "High Court judgment upheld (as reported).", "summary": "Appeals against the 12 April 2006 High Court judgment.",
+    "verifiedParagraphs": [{ "para": "2", "note": "Describes the High Court judgment and the provision declared ultra vires." }],
+    "textNote": "Outcome is from news reports."
+  },
+  {
+    "id": "sci-2019-01-17-dance-bars", "caseId": "indian-hotel-and-restaurant-association-dance-bars", "courtId": "sci", "date": "2019-01-17", "datePrecision": "day",
+    "caseNumber": "Writ Petition (C) No. 576 of 2016 and connected", "title": "Indian Hotel and Restaurants Assn. (AHAR) v. State of Maharashtra",
+    "bench": ["A. K. Sikri (author); Bench composition not captured"], "benchVerified": false, "author": "A. K. Sikri", "citation": null,
+    "originalUrl": "https://indiankanoon.org/doc/113334597/", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "2016 Act upheld; certain provisions struck down (as reported).", "summary": "Article 32 challenge to the 2016 Act and Rules.",
+    "verifiedParagraphs": [{ "para": "1", "note": "Describes the three writ petitions and the grounds under Articles 14, 15, 19(1)(a), 19(1)(g) and 21." }],
+    "textNote": "Outcome is from a Jurist report."
+  },
+  {
+    "id": "hc-nagpur-2024-03-05-saibaba", "caseId": "gn-saibaba-uapa-gadchiroli", "courtId": "bhc-nagpur", "date": "2024-03-05", "datePrecision": "day",
+    "caseNumber": "Criminal Appeal Nos. 136 and 137 of 2017", "title": "G. N. Saibaba v. State of Maharashtra (Bombay High Court, Nagpur Bench)",
+    "bench": ["Vinay Joshi", "Valmiki SA Menezes"], "benchVerified": true, "author": "Vinay Joshi", "citation": null,
+    "originalUrl": "https://indiankanoon.org/doc/69913829/", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "Appeals allowed; convictions set aside.", "summary": "Decided on remand after the Supreme Court's order of 19 April 2023; discusses the sanction requirement under Section 45 UAPA.",
+    "verifiedParagraphs": [
+      { "para": "2-4", "note": "Trial judgment of 7 March 2017; sessions case numbers; charges framed on 21 February 2015; 25 prosecution witnesses." },
+      { "para": "7", "note": "Appeals assigned to the Bench on 19 May 2023." },
+      { "para": "52-55", "note": "Submissions and discussion on sanction under Section 45 UAPA." }
+    ],
+    "textNote": "Only portions were read for this record."
+  },
+  {
+    "id": "sci-2012-01-20-vodafone", "caseId": "vodafone-international-holdings", "courtId": "sci", "date": "2012-01-20", "datePrecision": "day",
+    "caseNumber": "Number not captured", "title": "Vodafone International Holdings B.V. v. Union of India",
+    "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": "(2012) 6 SCC 613",
+    "originalUrl": "https://indiankanoon.org/doc/115852355/", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "High Court reversed in favour of the taxpayer (as reported).", "summary": "The Revenue sought to tax capital gains on the sale of the share capital of a foreign company that held Indian assets.",
+    "verifiedParagraphs": [], "textNote": "Only the opening passage was read."
+  },
+  {
+    "id": "bhc-2019-06-27-maratha-reservation", "caseId": "maratha-reservation-jaishri-patil", "courtId": "bhc-unspecified", "date": "2019-06-27", "datePrecision": "day",
+    "caseNumber": "WP 937/2017, 1208/2019, 2126/2019, PIL 175/2018 and connected", "title": "Dr. Jaishri Laxmanrao Patil v. The Chief Minister (Bombay High Court)",
+    "bench": ["Ranjit More", "Bharati Dangre"], "benchVerified": false, "author": null, "citation": null,
+    "originalUrl": null, "originalUrlLabel": null,
+    "outcome": "SEBC Act upheld; quota reduced to 12% (education) and 13% (jobs) (as reported).", "summary": "Bench names are from the Times of India report.",
+    "verifiedParagraphs": [], "textNote": "The High Court judgment was not read; its description comes from the Supreme Court's judgment (para 5) and news reports."
+  },
+  {
+    "id": "sci-2021-05-05-maratha-reservation", "caseId": "maratha-reservation-jaishri-patil", "courtId": "sci", "date": "2021-05-05", "datePrecision": "day",
+    "caseNumber": "Civil Appeal No. 3123 of 2020 and connected", "title": "Dr. Jaishri Laxmanrao Patil v. The Chief Minister (Supreme Court Constitution Bench)",
+    "bench": ["Five-Judge Constitution Bench (full list not captured)"], "benchVerified": false, "author": null, "citation": null,
+    "originalUrl": "https://indiankanoon.org/doc/189806642/", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "SEBC Act struck down for exceeding the 50% ceiling without exceptional circumstances (as reported).", "summary": "The Bench held the 50% limit in Indra Sawhney remains good law.",
+    "verifiedParagraphs": [
+      { "para": "1-7", "note": "Opinion of S. Ravindra Bhat J.: background, High Court judgment, leave granted, reference to a Constitution Bench and the points framed on 8 March 2021." }
+    ],
+    "textNote": "The full list of opinions was not read."
+  },
+  {
+    "id": "bhc-2001-04-23-praful-desai", "caseId": "state-of-maharashtra-v-praful-desai", "courtId": "bhc-unspecified", "date": "2001-04-23", "datePrecision": "day",
+    "caseNumber": "Number not captured", "title": "Dr. Praful B. Desai v. State of Maharashtra (Bombay High Court)",
+    "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": null,
+    "originalUrl": null, "originalUrlLabel": null,
+    "outcome": "Video-conference evidence held impermissible under Section 273 CrPC.", "summary": "Described in the opening passage of the Supreme Court judgment, which gives the date as 23rd/24th April 2001.",
+    "verifiedParagraphs": [], "textNote": "Not read directly."
+  },
+  {
+    "id": "sci-2003-04-01-praful-desai", "caseId": "state-of-maharashtra-v-praful-desai", "courtId": "sci", "date": "2003-04-01", "datePrecision": "day",
+    "caseNumber": "Number not captured", "title": "State of Maharashtra v. Dr. Praful B. Desai",
+    "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": "(2003) 4 SCC 601",
+    "originalUrl": "https://indiankanoon.org/doc/560467", "originalUrlLabel": "Full text on Indian Kanoon",
+    "outcome": "Evidence may be recorded by video conferencing (as reported).", "summary": "Decided whether, in a criminal trial, evidence can be recorded by video conferencing.",
+    "verifiedParagraphs": [{ "para": "1", "note": "States the question and the High Court's reading of Section 273 CrPC." }],
+    "textNote": "Only the opening passage was read."
+  },
+  {
+    "id": "bhc-2021-04-05-param-bir-singh", "caseId": "param-bir-singh-cbi-inquiry", "courtId": "bhc-unspecified", "date": "2021-04-05", "datePrecision": "day",
+    "caseNumber": "Number not captured", "title": "Param Bir Singh v. State of Maharashtra and Others (Bombay High Court)",
+    "bench": ["Not captured"], "benchVerified": false, "author": null, "citation": null,
+    "originalUrl": "https://www.casemine.com/judgement/in/6073d9b09fca1942f4abfee5", "originalUrlLabel": "Listing on Casemine",
+    "outcome": "CBI preliminary inquiry directed.", "summary": "Not read for this record.",
+    "verifiedParagraphs": [], "textNote": "Listing only."
+  }
+]

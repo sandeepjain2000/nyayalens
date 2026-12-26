@@ -1,0 +1,141 @@
+NYAYALENS – INTEGRATED LEGAL DISCUSSION AND COMMUNITY MODULE
+Development brief for the AI coding agent
+
+OBJECTIVE
+Extend the existing NyayaLens website with a public legal discussion platform. Visitors must be able to read and participate in discussions entirely within NyayaLens. Never redirect users to GitHub or Supabase, and never expose either service's branding in the user-facing discussion experience.
+
+Keep the existing GitHub Pages hosting and website architecture. Do not rebuild or remove existing features.
+
+TECHNOLOGY
+- Frontend: existing React + TypeScript + Vite application.
+- Styling: retain the existing Tailwind CSS design system.
+- Hosting: GitHub Pages, deployed through the existing GitHub Actions workflow.
+- Discussion database and authentication: Supabase PostgreSQL and Supabase Auth.
+- Use the Supabase publishable/anon key in the frontend only. Never expose the service-role key or other privileged secrets.
+- Configure environment variables and document the required GitHub Pages build configuration.
+- Use Supabase Row Level Security (RLS) for all data access. Do not rely on frontend checks for security.
+- GitHub Pages remains the static frontend host; Supabase provides the backend services.
+
+USER EXPERIENCE
+Add a “Community Discussions” item to the main navigation. Also add a Discussion tab to each judgment page, alongside “Judgment” and “AI Analysis”.
+
+Users should be able to browse public discussions without registering. Require registration and login to create discussions, comment, reply, or react. Users should never need a GitHub account.
+
+Build a professional legal-research interface consistent with NyayaLens: navy, white/off-white and restrained gold accents; readable typography; clean layouts; responsive desktop, tablet and mobile views. Avoid social-media-style clutter.
+
+DISCUSSION CATEGORIES
+Create these initial categories:
+1. Constitutional Interpretation
+2. Supreme Court Judgments
+3. Bombay High Court Judgments
+4. Statutory Interpretation
+5. Judicial Precedents
+6. Contradictory Judgments
+7. AI Analysis Review
+8. General Legal Discussion
+
+CORE FEATURES
+1. Create discussions with title, description, category, optional linked judgment, legal provisions and citations.
+2. List and read public discussions.
+3. Add comments and nested replies.
+4. Allow authors to edit or delete their own discussions and comments.
+5. Allow reactions such as “support” or “like”; prevent duplicate reactions of the same type by the same user on the same item.
+6. Search discussion titles, descriptions, comments, case names and legal provisions.
+7. Filter by category, court and date; sort by newest or most active.
+8. Show comment counts, author display names and last activity dates.
+9. Provide pagination or efficient incremental loading.
+10. Add in-website notifications for replies, responses and reactions. Email notifications can be deferred.
+
+JUDGMENT-SPECIFIC DISCUSSIONS
+Every judgment should have a discussion area. When a user starts a discussion from a judgment page, automatically associate it with that judgment.
+
+Show the linked judgment's title, court, case number, date, bench and link to the original judgment. Allow participants to cite paragraph numbers. Where judgment text is available, make paragraph references link to the relevant paragraph.
+
+AI OBSERVATION DISCUSSIONS
+Allow users to discuss individual AI-generated observations. Each observation should have a stable ID, evaluation category, supporting judgment paragraph and relevant legal authority. Users may support, challenge or supplement an observation.
+
+Keep the original AI observation separate from community comments. Community reactions must not automatically change the AI's findings. A future enhancement may summarise community arguments and identify competing interpretations.
+
+AUTHENTICATION AND PROFILES
+Use Supabase Auth for email registration, email verification, login, logout and password recovery.
+
+Allow users to choose a public display name. Profiles may show display name, join date, discussion count and comment count. Never expose private email addresses publicly.
+
+DATABASE
+Create a suitable PostgreSQL schema with foreign keys, indexes, constraints and timestamps. At minimum include:
+
+- profiles: user ID, display name, avatar URL, role, account status, created date.
+- discussion_categories: ID, name, description, display order.
+- discussions: ID, title, description, category ID, optional judgment ID, author ID, status, created and updated dates.
+- comments: ID, discussion ID, optional parent comment ID for nested replies, author ID, content, status, created and updated dates.
+- reactions: ID, user ID, optional discussion ID or comment ID, reaction type, created date. Enforce uniqueness to prevent duplicate reactions.
+- notifications: ID, recipient user ID, notification type, reference ID, message, read status, created date.
+- reports: ID, reporter ID, optional discussion/comment reference, reason, description, status, created date.
+
+Adapt the schema if needed for sound relational design, but preserve these capabilities.
+
+SECURITY AND ACCESS CONTROL
+- Public visitors can read published discussions and visible comments.
+- Authenticated users can create discussions and comments.
+- Users can edit/delete only their own contributions, subject to moderation rules.
+- Only authorised moderators and administrators can moderate content or manage categories.
+- Users must not be able to grant themselves elevated roles.
+- Protect private profile data.
+- Validate all writes through database policies and, where needed, secure server-side functions.
+- Add basic spam protection and rate limiting.
+- Do not place privileged credentials in frontend code.
+
+MODERATION
+Create an administrator/moderator interface to:
+- View discussions and reported content.
+- Hide, restore or lock discussions.
+- Remove inappropriate comments.
+- Review and resolve reports.
+- Suspend accounts where justified.
+- Manage categories.
+- View moderation history.
+
+Allow visitors to report spam, harassment, personal attacks, misleading legal information, inappropriate content or other concerns. Distinguish disagreement about legal interpretation from misconduct. Do not remove content merely because it challenges an AI observation or another participant's view.
+
+COMMUNITY PAGE
+Create a Community Discussions landing page with:
+- Latest discussions.
+- Most active discussions.
+- Most supported discussions.
+- Recently commented discussions.
+- Discussions by category.
+- Discussions linked to Supreme Court and Bombay High Court judgments.
+- Search and filters.
+
+LEGAL GUIDELINES
+Add community guidelines encouraging respectful disagreement, reasoned legal arguments, and references to legislation and precedents. Discourage personal attacks, unsupported allegations, defamatory statements, irrelevant political campaigning, spam and advertising.
+
+Clearly state that user discussions are individual opinions, not official judicial findings or legal advice.
+
+IMPLEMENTATION ORDER
+Phase 1: Inspect the existing codebase; integrate Supabase; create schema, RLS policies and authentication.
+Phase 2: Build community page, categories, discussion creation and discussion listing.
+Phase 3: Add comments, nested replies, reactions, search and filtering.
+Phase 4: Integrate judgment-specific and AI-observation discussions; add notifications.
+Phase 5: Build moderation tools; test security, responsiveness and deployment.
+
+ACCEPTANCE CRITERIA
+- Public visitors can browse discussions without logging in.
+- Users can register and log in without a GitHub account.
+- Authenticated users can create discussions, comment, reply and react.
+- Discussions can be linked to individual judgments and AI observations.
+- Search, filters and sorting work against the real database.
+- Users can report content and authorised moderators can act on reports.
+- Data persists in Supabase.
+- The complete discussion experience remains inside NyayaLens.
+- No GitHub or Supabase redirect or branding is shown to visitors.
+- No privileged credentials are exposed.
+- The existing GitHub Pages deployment continues to work.
+- Test actual database operations and RLS policies; do not call a feature complete if it is only a visual mock-up.
+
+AGENT INSTRUCTIONS
+First inspect the existing repository and preserve its current structure and working features. Then implement the module in manageable stages. Do not overwrite existing configuration without checking it. If Supabase project credentials or project setup are not available, build the integration structure, provide exact setup instructions, and clearly identify what remains blocked; do not fake successful persistence with local-only data.
+
+Deliver working code, SQL migrations/schema, RLS policies, environment-variable documentation, setup instructions and any required deployment updates. Report which features are fully working and which require configuration or future backend work.
+
+The guiding principle: NyayaLens is the only platform users should see. GitHub is used for source control and website hosting; Supabase is an invisible backend service.

@@ -1,0 +1,165 @@
+NYAYALENS – GOOGLE-ONLY AUTHENTICATION, REGISTRATION AND CAPTCHA
+Separate development brief for the AI coding agent
+
+OBJECTIVE
+Add secure user registration and login to the existing NyayaLens website. Google must be the only supported sign-in provider. Add CAPTCHA/bot protection to the relevant authentication and public contribution flows.
+
+The website is hosted on GitHub Pages. Keep the existing React + TypeScript + Vite frontend and Supabase backend architecture. The user-facing experience must remain entirely within NyayaLens, apart from the standard Google account consent/sign-in flow. Do not send users to GitHub or Supabase.
+
+1. AUTHENTICATION PROVIDER
+Use Google OAuth through Supabase Auth.
+
+Support only:
+- Continue with Google.
+- Sign in with Google.
+- Sign out.
+
+Do not implement Facebook, LinkedIn, Apple, GitHub, email/password, phone/OTP or any other identity provider.
+
+Use a clearly visible “Continue with Google” button with the Google brand treatment and compliant branding. Do not create a fake Google login form or ask users to enter their Google password on NyayaLens.
+
+2. GOOGLE OAUTH CONFIGURATION
+Implement Supabase Google OAuth using the supported Supabase authentication flow.
+
+Document the configuration steps required by the site administrator:
+- Create or configure a Google OAuth client in Google Cloud Console.
+- Configure the authorised redirect URI supplied by the Supabase project.
+- Enable Google as an identity provider in Supabase Auth.
+- Configure the NyayaLens production GitHub Pages URL and permitted callback/redirect URLs in Supabase.
+- Configure any local development URLs separately.
+- Ensure the final OAuth callback returns the user to the correct NyayaLens page, including the GitHub Pages repository base path if applicable.
+
+Do not invent client IDs, secrets, project URLs or callback addresses. Use placeholders in documentation until the administrator supplies the real values.
+
+Never put a Google OAuth client secret or Supabase service-role key in frontend code.
+
+3. REGISTRATION AND FIRST LOGIN
+Google authentication should provide both registration and login:
+- If a Google account signs in for the first time, create a NyayaLens user profile.
+- If the user has already registered, sign them in to the existing profile.
+- Do not create duplicate profiles for the same Supabase user ID.
+- Use the stable Supabase Auth user ID as the internal user identifier.
+- Store the Google email and provider details only where necessary and protect them from public access.
+- Ask first-time users to choose or confirm a public display name.
+- Make it clear that the display name is visible to other NyayaLens users.
+- Do not expose private email addresses on public profiles, discussions or comments.
+
+Create a profile record automatically after successful first sign-in. Make profile creation safe against duplicate requests and interrupted callbacks.
+
+4. USER PROFILE
+Provide a simple account/profile area containing:
+- Public display name.
+- Optional avatar sourced from the Google profile, subject to user-interface and privacy choices.
+- Account creation date.
+- Number of discussions.
+- Number of comments.
+- Sign-out control.
+
+Allow users to change their public display name. Do not allow users to change their role or account privileges.
+
+5. CAPTCHA AND BOT PROTECTION
+Integrate Cloudflare Turnstile as the preferred CAPTCHA/bot-protection service, provided it works with the selected Supabase and frontend flow.
+
+Do not assume that merely displaying a CAPTCHA widget provides security. Verify the Turnstile token server-side before accepting protected operations. Since GitHub Pages cannot securely verify a secret token, use a secure backend function or Supabase Edge Function for verification.
+
+Protect these operations:
+- New account/profile creation where appropriate.
+- Creating a discussion.
+- Posting a comment.
+- Posting a reply.
+- Other high-risk public write operations.
+
+For Google OAuth, do not claim that CAPTCHA is protecting the OAuth provider flow unless the token is actually validated in a trusted backend step before the application accepts the relevant operation. Keep the Google sign-in process usable and avoid unnecessary CAPTCHA friction for returning users.
+
+If the chosen CAPTCHA integration cannot be securely verified in the current architecture, explain the limitation and implement a secure server-side verification path rather than a client-only imitation.
+
+Use environment variables for the Turnstile site key and server-side secret. The site key may be public; the secret must never be included in frontend assets or GitHub repository files.
+
+6. RATE LIMITING AND ABUSE PREVENTION
+In addition to CAPTCHA, implement sensible abuse controls:
+- Rate-limit discussion creation, comments, replies and reactions.
+- Prevent rapid duplicate submissions.
+- Validate and limit text length.
+- Reject empty or malformed submissions.
+- Add server-side checks for authenticated user status.
+- Record relevant abuse/security events without unnecessarily collecting personal data.
+- Provide clear error messages when a rate limit or CAPTCHA check fails.
+
+Do not rely exclusively on CAPTCHA. Use database constraints, RLS policies and trusted server-side validation.
+
+7. AUTHENTICATION STATES AND USER EXPERIENCE
+Provide clear UI states:
+- Signed out.
+- Google sign-in in progress.
+- First-time registration/profile setup.
+- Signed in.
+- Authentication cancelled.
+- Authentication failed.
+- Session expired.
+
+After successful login, return the user to the page they originally intended to visit where safe and valid. Validate redirect destinations to prevent open-redirect vulnerabilities.
+
+Show the user's display name or avatar in the navigation when signed in. When signed out, show “Continue with Google”.
+
+Allow public visitors to browse judgments and discussions without signing in. Require Google authentication only when a user attempts to create a discussion, comment, reply, react or perform another account-based action.
+
+8. SUPABASE SECURITY
+Configure Supabase Row Level Security:
+- Public users can read published public content.
+- Only authenticated users can create permitted contributions.
+- Users can edit or delete only their own permitted content.
+- Users cannot modify their own role or account status.
+- Only authorised moderators/administrators can moderate content.
+- Profile email and other private fields must not be publicly readable.
+- Verify that a user ID supplied to a write operation matches the authenticated Supabase user.
+- Apply CAPTCHA verification and rate limits through trusted backend functions for protected writes.
+
+Do not expose Supabase service-role credentials in the browser. Do not bypass RLS for convenience.
+
+9. REQUIRED CONFIGURATION DOCUMENTATION
+Add a setup document explaining:
+- How to configure Google OAuth in Google Cloud Console.
+- How to enable Google authentication in Supabase.
+- Which redirect URLs must be configured.
+- How to configure GitHub Pages and the repository base path.
+- How to configure Cloudflare Turnstile.
+- Which environment variables are required.
+- How to deploy any Supabase Edge Functions.
+- How to test login, logout, first-time registration and returning-user login.
+- How to test CAPTCHA failure and rate limiting.
+
+Use placeholders for credentials. Never commit secrets to GitHub.
+
+10. TESTING AND ACCEPTANCE CRITERIA
+The implementation is complete only when:
+1. Google is the only available sign-in provider.
+2. Users can register through their Google account.
+3. Returning users can sign in through Google.
+4. No email/password or alternative social login is displayed or enabled.
+5. First-time users receive a profile without duplicate records.
+6. Users can choose a public display name.
+7. Private email addresses are not exposed publicly.
+8. Users can sign out.
+9. Public browsing works without registration.
+10. Posting discussions, comments, replies and reactions requires authentication.
+11. CAPTCHA/bot protection is actually verified through a trusted backend.
+12. CAPTCHA secrets and privileged keys are not exposed in frontend code.
+13. Rate limiting and server-side validation work.
+14. Authentication callbacks work on the deployed GitHub Pages URL.
+15. The implementation is tested against the real Supabase project, not only mocked UI states.
+
+11. IMPLEMENTATION INSTRUCTIONS
+First inspect the existing NyayaLens repository and the current Supabase integration. Preserve existing working features and avoid replacing existing configuration unnecessarily.
+
+Implement Google-only authentication and CAPTCHA as a separate, modular feature. Integrate it with the existing discussion module.
+
+If administrator credentials or provider configuration are unavailable, implement the code and provide exact setup instructions. Clearly identify any step that requires the administrator to configure Google Cloud, Supabase or Cloudflare. Do not claim that authentication or CAPTCHA is operational until it has been tested.
+
+FINAL REQUIREMENT
+NyayaLens must offer a simple, trustworthy registration experience:
+- One sign-in option: Google.
+- No password to create or remember on NyayaLens.
+- CAPTCHA and abuse protection where appropriate.
+- Public reading without an account.
+- Registration required for participation.
+- No GitHub or Supabase branding in the user-facing experience.

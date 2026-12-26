@@ -1,0 +1,267 @@
+NYAYALENS – GOOGLE DRIVE DOCUMENT STORAGE AND GOOGLE APPS SCRIPT INTEGRATION
+Development prompt for the AI coding agent
+
+PROJECT CONTEXT
+NyayaLens is an independent personal project, not a company project. The website is hosted on GitHub Pages. AWS is expressly excluded and must not be used.
+
+The existing architecture includes:
+- React + TypeScript + Vite frontend on GitHub Pages.
+- Supabase for authentication, discussions and structured metadata.
+- Google OAuth as the only NyayaLens user sign-in provider.
+- Cloudflare Turnstile for CAPTCHA/bot protection.
+- Google Drive as the repository for judicial documents.
+- Google Apps Script for document automation and coordination.
+- An AI service for legal analysis.
+
+OBJECTIVE
+Implement a secure, configurable Google Drive document-storage integration for NyayaLens. The document repository must use one of the user's existing personal Google accounts. The account must not be hardcoded in the application. The administrator should be able to select and configure the storage account during setup, and change it later without redesigning the website or database.
+
+IMPORTANT ACCOUNT SEPARATION
+There are two distinct Google account roles:
+1. NyayaLens visitor authentication: users sign in to NyayaLens using their own Google accounts through Supabase Google OAuth.
+2. NyayaLens document storage administration: the project owner selects one personal Google account to own and administer the Drive repository and authorise Google Apps Script.
+
+Do not assume these accounts are the same. Do not require visitors to have access to the storage account. Never expose the storage account's credentials or private Drive files to website visitors.
+
+1. GOOGLE DRIVE STORAGE
+Use Google Drive as the primary storage location for original judicial documents and related files.
+
+Create or use a top-level folder named:
+NyayaLens
+
+Recommended folder structure:
+
+NyayaLens/
+  Maharashtra/
+    Bombay-High-Court/
+      Mumbai/
+      Nagpur/
+      Aurangabad/
+      Other-Benches/
+    District-Courts/
+    Supreme-Court/
+  Legislation/
+    Constitution/
+    Central-Acts/
+    Maharashtra-Acts/
+  Extracted-Text/
+  AI-Analysis/
+  Processing-Logs/
+  Temporary-Processing/
+
+Create folders programmatically when they do not already exist. Avoid creating duplicate folders on repeated setup or execution.
+
+The folder IDs should be stored in configuration or a secure administrative record. Do not rely solely on folder names, because names are not unique in Google Drive.
+
+2. SELECTABLE STORAGE ACCOUNT
+Provide a setup process that allows the project owner to choose which existing Google account will own the document repository.
+
+Requirements:
+- Do not hardcode an email address.
+- Do not assume the account used for visitor login is the storage account.
+- Use Google authorisation and consent for the selected storage account.
+- Clearly document which Google account is currently authorised to run the Apps Script and access the Drive folder.
+- Provide instructions for changing the authorised storage account.
+- Make the storage configuration independent of the public website.
+- Do not attempt to access or enumerate all Google accounts on the user's device.
+- Do not request or store Google account passwords.
+- Do not use a personal account's password or browser session as an integration mechanism.
+
+If Apps Script is deployed from the selected Google account, document that the script executes under the configured deployment/authorisation identity. Explain how to re-authorise or redeploy if the storage owner changes.
+
+3. GOOGLE APPS SCRIPT
+Use Google Apps Script for appropriate automation, including:
+- Creating and maintaining the Drive folder structure.
+- Saving permitted documents retrieved from public judicial sources.
+- Recording file IDs and metadata.
+- Detecting duplicate downloads.
+- Extracting or preparing document text where practical.
+- Updating processing status.
+- Recording failures and retry information.
+- Scheduled collection jobs where permitted.
+- Generating an administrative processing summary.
+
+Keep Apps Script modular. Separate document collection, Drive storage, metadata updates, text extraction and logging into separate functions or files where practical.
+
+Do not make Apps Script responsible for large or long-running AI jobs. Respect Apps Script execution-time, URL Fetch, Drive and trigger quotas. Use resumable batches and checkpoints. If a task exceeds Apps Script limits, record its state and continue in a later execution.
+
+4. DOCUMENT COLLECTION
+Design a document ingestion workflow for publicly accessible judicial documents.
+
+For each document:
+- Identify the court and jurisdiction.
+- Capture the case title and case number where available.
+- Capture the judgment/order date.
+- Record the document type.
+- Preserve the original source URL.
+- Record the retrieval date.
+- Download only where access and reuse terms permit.
+- Save the file in the appropriate Drive folder.
+- Record the Drive file ID.
+- Calculate or store a content hash where feasible for duplicate detection.
+- Record download and processing status.
+
+Do not assume public visibility means unrestricted bulk downloading or reuse. Respect the source portal's terms, access restrictions, rate limits and robots or automation policies. Do not bypass CAPTCHA, login, paywalls or other access controls. If automated retrieval is not permitted or practical, support administrator-assisted upload and recording of the original source URL.
+
+5. DOCUMENT CATALOGUE IN SUPABASE
+Use Supabase PostgreSQL for searchable metadata and references. Do not store large PDF binary content in Supabase.
+
+Create a documents table with fields such as:
+- id: internal unique document ID.
+- court.
+- jurisdiction/state.
+- bench/district.
+- case_title.
+- case_number.
+- parties, where available.
+- document_type.
+- judgment_date.
+- source_url.
+- drive_file_id.
+- drive_folder_id.
+- mime_type.
+- file_size.
+- content_hash.
+- retrieval_date.
+- text_extraction_status.
+- ai_processing_status.
+- availability_status.
+- created_at.
+- updated_at.
+
+Add appropriate indexes for court, case number, title, judgment date and document type.
+
+Store Drive file IDs rather than relying on publicly shared Drive URLs. Store the selected repository/folder configuration securely. Do not expose private Drive folder IDs unnecessarily to public users.
+
+6. DOCUMENT ACCESS AND SECURITY
+The Google Drive repository must remain private by default.
+
+Never:
+- Make the entire NyayaLens Drive folder public.
+- Embed Google access tokens, refresh tokens, OAuth client secrets or service-account private keys in frontend code.
+- Put privileged credentials in the GitHub repository.
+- expose private Drive file URLs to unauthorised visitors.
+- use the Drive API directly from public frontend code with privileged credentials.
+
+Use an appropriate secure access mechanism:
+- A trusted backend or Google Apps Script web app for controlled operations.
+- Google Drive API authorisation under the storage owner's account.
+- Short-lived, controlled document access where needed.
+- Server-side checks before returning protected files.
+
+GitHub Pages is static hosting and cannot securely hold privileged Google credentials. Do not pretend that a private Drive file can be accessed securely by placing its URL in frontend code.
+
+For public judicial documents that are lawfully intended for public access, decide whether to serve a controlled copy through a backend or link visitors to the original public source. Keep internal processing files and AI working files private.
+
+7. GOOGLE APPS SCRIPT ↔ SUPABASE COORDINATION
+Design a secure method for Apps Script to update the Supabase document catalogue.
+
+Do not expose Supabase service-role keys in Apps Script source files or public repositories. Store secrets in an appropriate protected configuration mechanism and document the security implications of Apps Script project access.
+
+Use authenticated, narrowly scoped backend operations. Prefer a controlled Supabase Edge Function or other trusted endpoint for privileged updates. Validate requests and prevent unauthorised document metadata changes.
+
+Make operations idempotent so retrying a job does not create duplicate records or files.
+
+8. TEXT EXTRACTION AND AI PROCESSING
+After a document is stored:
+- Extract embedded PDF text where available.
+- Use OCR for scanned documents when necessary.
+- Save extracted text in an appropriate Drive folder or other suitable storage location.
+- Record the extracted-text file ID and processing status in Supabase.
+- Preserve the original PDF unchanged.
+- Record extraction errors and allow retries.
+
+Do not assume Google Apps Script alone is suitable for every OCR or large-PDF task. Assess practical Google services and quotas, and document the chosen approach. AI analysis should operate on extracted text and relevant legal materials, with references back to the original document and paragraph/page locations.
+
+9. ADMINISTRATIVE CONFIGURATION
+Create an administrator-facing configuration or setup guide showing:
+- Which Google account owns/administers the repository.
+- Whether Apps Script authorisation is active.
+- The root NyayaLens Drive folder ID.
+- Folder initialisation status.
+- Last successful document collection.
+- Last successful metadata synchronisation.
+- Pending and failed processing jobs.
+- Storage usage information where available.
+- Apps Script quota or execution errors where available.
+
+Do not display private account credentials or tokens.
+
+Provide a clear procedure to switch the storage account:
+1. Authorise the new Google account.
+2. Create or select its NyayaLens root folder.
+3. Initialise the folder structure.
+4. Verify read/write access.
+5. Update the storage configuration.
+6. Test a sample upload and metadata update.
+7. Retain the old repository until migration or verification is complete.
+
+Do not silently switch accounts or move/delete existing documents.
+
+10. GOOGLE SHEETS ADMINISTRATIVE REGISTER
+Optionally provide a Google Sheets register for administrator convenience. It may show document ID, court, case number, date, document type, source URL, Drive file ID and processing status.
+
+Treat Supabase as the primary structured application catalogue unless the existing project architecture specifies otherwise. The Sheet is an administrative view/export, not a competing source of truth. Avoid duplicate or conflicting records.
+
+11. COST AND QUOTA AWARENESS
+This is a personal project. Prefer existing Google account services and free tiers where practical.
+
+Do not introduce AWS or paid infrastructure unnecessarily.
+
+Document:
+- Google Drive storage limits applicable to the selected account.
+- Apps Script execution and service quotas.
+- Google Drive API quotas if used.
+- Any potential costs for OCR, AI processing or other Google services.
+- How to monitor usage and avoid unexpected charges.
+
+Do not promise unlimited storage or unlimited Apps Script execution.
+
+12. TESTING AND ACCEPTANCE CRITERIA
+The integration is complete only when:
+1. The owner can configure one of their existing Google accounts as the storage account.
+2. The storage account is not hardcoded.
+3. Visitor Google authentication remains separate from storage administration.
+4. The NyayaLens Drive folder structure is created without duplicates.
+5. A permitted sample PDF can be saved to Drive.
+6. Its Drive file ID and metadata are recorded in Supabase.
+7. Duplicate detection works.
+8. Failed jobs are logged and can be retried.
+9. The original source URL is retained.
+10. Private Drive files remain private.
+11. No privileged credentials are exposed in frontend code or public GitHub files.
+12. The process respects source-site access restrictions.
+13. The system handles Apps Script quotas using batches and checkpoints.
+14. The website continues to deploy through GitHub Pages.
+15. No AWS service is used.
+
+13. IMPLEMENTATION INSTRUCTIONS
+First inspect the existing NyayaLens repository and current Supabase configuration. Preserve existing working features.
+
+Implement this integration in modular stages:
+- Drive account authorisation and configuration.
+- Folder initialisation.
+- Sample document upload.
+- Supabase metadata integration.
+- Document collection and duplicate detection.
+- Text extraction and processing status.
+- Administrative monitoring and documentation.
+
+If the agent cannot configure Google Cloud, Google Drive or Apps Script directly, provide exact manual setup instructions and identify the steps requiring the project owner's consent. Do not claim a connection is active until it has been tested using the selected account.
+
+DELIVERABLES
+Provide:
+- Apps Script source files.
+- Required Supabase schema/migrations.
+- Secure integration functions or endpoints.
+- Configuration and deployment instructions.
+- Google account authorisation instructions.
+- Folder structure initialisation procedure.
+- Sample document ingestion test.
+- Error handling and retry documentation.
+- A clear list of configured, tested and pending items.
+
+FINAL PRINCIPLE
+NyayaLens is a personal project. Use the owner's existing Google Drive account, selected during setup, as the document repository. Keep the storage account private and configurable. Keep GitHub Pages as the website host, Supabase as the application database, and Google Apps Script as the automation layer.
+
+AWS is expressly prohibited for this project. Do not add AWS S3, Lambda, EC2, or any other AWS service.

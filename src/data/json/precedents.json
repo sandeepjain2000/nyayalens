@@ -1,0 +1,92 @@
+[
+  {
+    "id": "indra-sawhney",
+    "name": "Indra Sawhney v. Union of India",
+    "citation": "1992 Supp (3) SCC 217",
+    "court": "Supreme Court of India (nine-judge Bench)",
+    "authority": "binding-on-HC",
+    "principle": "Reservations under Articles 15(4) and 16(4) are ordinarily capped at 50%; going beyond is permissible only in extraordinary situations (the Supreme Court in the Maratha reservation appeals refers to paragraph 810 of this judgment).",
+    "treatment": "Followed by the Supreme Court Constitution Bench in the Maratha reservation appeals (2021), which declined to refer it to a larger Bench. The Bombay High Court (2019) had accepted that extraordinary circumstances justified exceeding the ceiling.",
+    "sourceNote": "Citation and description as quoted in the Supreme Court judgment of 5 May 2021 (Indian Kanoon doc 189806642)."
+  },
+  {
+    "id": "nagaraj",
+    "name": "M. Nagaraj v. Union of India",
+    "citation": "(2006) 8 SCC 212",
+    "court": "Supreme Court of India (Constitution Bench)",
+    "authority": "binding-on-HC",
+    "principle": "The 50% ceiling is a constitutional requirement; breaching it threatens the structure of equality under Article 16.",
+    "treatment": "Cited with approval in the 2021 Maratha reservation judgment.",
+    "sourceNote": "As summarised in the Supreme Court judgment of 5 May 2021."
+  },
+  {
+    "id": "jarnail-singh",
+    "name": "Jarnail Singh v. Lachhmi Narain Gupta",
+    "citation": "(2018) 10 SCC 396",
+    "court": "Supreme Court of India (Constitution Bench)",
+    "authority": "binding-on-HC",
+    "principle": "Declined a request to refer Nagaraj to a larger Bench.",
+    "treatment": "Cited in the 2021 Maratha reservation judgment on the threshold for revisiting settled decisions.",
+    "sourceNote": "As summarised in the Supreme Court judgment of 5 May 2021."
+  },
+  {
+    "id": "bhaskaran",
+    "name": "K. Bhaskaran v. Sankaran Vaidhyan Balan",
+    "citation": "(1999) 7 SCC 510",
+    "court": "Supreme Court of India (two-Judge Bench)",
+    "authority": "binding-on-HC",
+    "principle": "Read Section 138 of the Negotiable Instruments Act as an offence completed through a concatenation of several acts, which affected where a complaint could be filed.",
+    "treatment": "Discussed in Dashrath Rupsingh Rathod (2014), where a three-Judge Bench held that the offence is committed on dishonour of the cheque and the court at that place is ordinarily the forum. How the later Bench treated this decision should be read in the 2014 judgment itself.",
+    "sourceNote": "Reference confirmed in the opening passage of the 2014 judgment (Indian Kanoon doc 100995424)."
+  },
+  {
+    "id": "praful-desai",
+    "name": "State of Maharashtra v. Dr. Praful B. Desai",
+    "citation": "(2003) 4 SCC 601",
+    "court": "Supreme Court of India",
+    "authority": "binding-on-HC",
+    "principle": "Evidence of a witness in a criminal trial may be recorded by video conferencing; the Bombay High Court's reading of Section 273 CrPC to the contrary was not accepted.",
+    "treatment": "Arose from a Bombay High Court judgment dated 23rd/24th April 2001. A case record on NyayaLens tracks this matter.",
+    "sourceNote": "Citation from the Drishti Judiciary and SSRN case notes; the question presented is stated in the opening passage of the judgment (Indian Kanoon doc 560467)."
+  },
+  {
+    "id": "vodafone",
+    "name": "Vodafone International Holdings B.V. v. Union of India",
+    "citation": "(2012) 6 SCC 613",
+    "court": "Supreme Court of India",
+    "authority": "binding-on-HC",
+    "principle": "Decided that the Indian tax authorities could not tax the offshore transfer of shares in the manner claimed under the law as it then stood. Parliament responded with retrospective legislation, later withdrawn (secondary sources).",
+    "treatment": "Reversed the Bombay High Court (September 2010) in favour of the taxpayer. A case record on NyayaLens tracks this matter.",
+    "sourceNote": "Citation from the Nyayanishtha case note; outcome from Lexology and Taxguru summaries."
+  },
+  {
+    "id": "bifulco",
+    "name": "Bifulco v. United States",
+    "citation": "447 U.S. 381 (1980)",
+    "court": "Supreme Court of the United States",
+    "authority": "persuasive",
+    "principle": "The rule of lenity applies only where a penal statute is genuinely ambiguous; courts may not manufacture ambiguity to defeat plain legislative intent.",
+    "treatment": "Quoted through a California Court of Appeal decision in the Supreme Court of India's POCSO judgment (paragraph 38) as a persuasive authority.",
+    "sourceNote": "As quoted in the Supreme Court judgment of 18 November 2021 (Indian Kanoon doc 123392914)."
+  },
+  {
+    "id": "regina-h",
+    "name": "Regina v. H",
+    "citation": "(2005) 1 WLR 2005 (as cited in the judgment)",
+    "court": "Court of Appeal (England and Wales)",
+    "authority": "persuasive",
+    "principle": "Touching through clothing can satisfy the statutory word 'touching' in the Sexual Offences Act 2003. The Supreme Court of India treated this as relevant but not pari materia.",
+    "treatment": "Discussed in paragraph 34 of the Supreme Court judgment of 18 November 2021.",
+    "sourceNote": "Citation reproduced as it appears in the Supreme Court judgment."
+  },
+  {
+    "id": "noor-aga",
+    "name": "Noor Aga v. State of Punjab",
+    "citation": null,
+    "court": "Supreme Court of India",
+    "authority": "cited-in-judgment",
+    "principle": "Cited by counsel for the accused on reverse burdens and strict construction of penal statutes (paragraph 17 of the 2021 judgment).",
+    "treatment": "Relied on in argument only; the Supreme Court did not adopt the accused's proposed strict construction of Section 7 POCSO.",
+    "sourceNote": "Name as it appears in the judgment; citation not captured in this dataset."
+  }
+]

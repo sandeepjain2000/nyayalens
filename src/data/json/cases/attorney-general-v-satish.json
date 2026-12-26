@@ -1,0 +1,62 @@
+{
+  "id": "attorney-general-v-satish",
+  "title": "Attorney General for India v. Satish (the POCSO \"skin-to-skin\" appeals, with State of Maharashtra v. Libnus)",
+  "shortTitle": "Attorney General for India v. Satish",
+  "caseNumber": "Criminal Appeal No. 1410 of 2021 (arising out of SLP (Crl.) No. 925 of 2021)",
+  "caseNumbers": [
+    { "courtId": "sessions-nagpur", "number": "Special Child Protection Case No. 28 of 2017", "role": "Trial (accused Satish)" },
+    { "courtId": "bhc-nagpur", "number": "Criminal Appeal No. 161 of 2020", "role": "Appeal by accused Satish" },
+    { "courtId": "sessions-gadchiroli", "number": "Special POCSO Case No. 07 of 2019", "role": "Trial (accused Libnus; linked matter)" },
+    { "courtId": "bhc-nagpur", "number": "Criminal Appeal No. 445 of 2020", "role": "Appeal by accused Libnus (linked matter)" },
+    { "courtId": "sci", "number": "Criminal Appeal Nos. 1410, 1413 and 1414 of 2021 (and connected appeals)", "role": "Appeals decided together" }
+  ],
+  "domain": "Criminal",
+  "category": "Child protection and sexual offences",
+  "state": "Maharashtra",
+  "districts": ["Nagpur", "Gadchiroli"],
+  "originCourtId": "sessions-nagpur",
+  "courtIds": ["sessions-nagpur", "sessions-gadchiroli", "bhc-nagpur", "sci"],
+  "petitioners": ["Attorney General for India", "National Commission for Women", "State of Maharashtra", "Satish (accused; own appeal against his conviction)"],
+  "respondents": ["Satish", "Libnus s/o Fransis Kujur", "State of Maharashtra"],
+  "filingDate": null,
+  "decisionDate": "2021-11-18",
+  "status": "Concluded",
+  "statusDetail": "On 18 November 2021 the Supreme Court set aside both Nagpur Bench judgments and restored the Special Courts' convictions. Both accused were directed to surrender within four weeks (paragraph 47).",
+  "acts": ["Protection of Children from Sexual Offences Act, 2012", "Indian Penal Code, 1860"],
+  "provisionIds": ["pocso-7", "pocso-8", "pocso-30", "ipc-354", "ipc-342", "ipc-363"],
+  "keywords": ["POCSO", "sexual assault", "physical contact", "skin-to-skin", "sexual intent", "rule of lenity", "ejusdem generis", "Nagpur Bench"],
+  "judges": ["U. U. Lalit", "S. Ravindra Bhat", "Bela M. Trivedi (author)"],
+  "summary": "Two Bombay High Court (Nagpur Bench) judgments of January 2021 held that touching a child's body without direct skin contact did not amount to \"sexual assault\" under Section 7 of the POCSO Act, and reduced convictions to lesser IPC offences. The Attorney General, the National Commission for Women and the State appealed. A three-Judge Bench of the Supreme Court held that skin-to-skin contact is not required and that sexual intent is the key ingredient.",
+  "issues": [
+    "Whether \"physical contact\" in the second limb of Section 7 POCSO requires direct skin-to-skin contact.",
+    "Whether the principle of ejusdem generis and the rule of lenity narrow the offence.",
+    "Whether the severity of the prescribed punishment can justify requiring stricter proof or a narrower reading of the offence."
+  ],
+  "hasAnalysis": true,
+  "sources": [
+    { "id": "sat-sc", "label": "Attorney General for India v. Satish, Supreme Court, 18 November 2021 (full text)", "url": "https://indiankanoon.org/doc/123392914/", "publisher": "Indian Kanoon (repository of the Supreme Court judgment)", "kind": "repository" },
+    { "id": "sat-ll", "label": "LiveLaw report: main ingredient is sexual intent, not skin-to-skin contact", "url": "https://www.livelaw.in/top-stories/sec-7-pocso-main-ingredient-of-offence-of-sexual-assault-is-sexual-intent-and-not-skin-to-skin-contact-supreme-court-185840", "publisher": "LiveLaw", "kind": "news" }
+  ],
+  "verification": {
+    "level": "verified",
+    "checkedOn": "2026-12-07",
+    "notes": [
+      "Court numbers, dates, orders and paragraph references were read directly from the Supreme Court judgment text (Indian Kanoon doc 123392914).",
+      "Bombay High Court paragraphs 18, 19 and 26 are known only as reproduced in the Supreme Court judgment."
+    ],
+    "unverified": [
+      "Name of the High Court judge (not stated in the passages read).",
+      "Reported citation (SCC) of the Supreme Court judgment.",
+      "Dates on which the special leave petitions were filed."
+    ]
+  },
+  "timeline": [
+    { "id": "sat-e1", "courtId": "sessions-nagpur", "date": "2016-12-14", "datePrecision": "day", "kind": "incident", "title": "Alleged incident, Nagpur", "detail": "The prosecution case is that on 14 December 2016 the accused took a 12-year-old girl to his house and pressed her breast. Registered as Crime No. 405 of 2016, Police Station Gittikhadan, Nagpur.", "sourceIds": ["sat-sc"], "verified": true },
+    { "id": "sat-e2", "courtId": "sessions-nagpur", "date": "2020-02-05", "datePrecision": "day", "kind": "trial-judgment", "title": "Special Court, Nagpur: conviction", "detail": "The Extra Joint Additional Sessions Judge, Nagpur (Special Court), in Special Child Protection Case No. 28 of 2017, convicted Satish under Sections 342, 354 and 363 IPC and Section 8 POCSO (SC judgment, para 3).", "caseNumber": "Special Child Protection Case No. 28 of 2017", "sourceIds": ["sat-sc"], "verified": true },
+    { "id": "sat-e3", "courtId": "sessions-gadchiroli", "date": "2020-10-05", "datePrecision": "day", "kind": "trial-judgment", "title": "Special Court, Gadchiroli: conviction in the linked Libnus matter", "detail": "In Special POCSO Case No. 07 of 2019 the accused Libnus was convicted under Sections 448 and 354-A(1)(i) IPC and Sections 8 and 10 read with 9(m) and 12 POCSO (para 7). The victim was a child of about five years.", "caseNumber": "Special POCSO Case No. 07 of 2019", "sourceIds": ["sat-sc"], "verified": true },
+    { "id": "sat-e4", "courtId": "bhc-nagpur", "date": "2021-01-15", "datePrecision": "day", "kind": "final-judgment", "title": "Nagpur Bench: Libnus appeal partly allowed", "detail": "In Criminal Appeal No. 445 of 2020 the High Court maintained the convictions under Sections 448 and 354-A(1)(i) IPC read with Section 12 POCSO but set aside the convictions under Sections 8 and 10 POCSO. The sentence was reduced to the period already undergone (para 7).", "caseNumber": "Criminal Appeal No. 445 of 2020", "outcome": "modified-or-remanded", "outcomeNote": "Conviction under the main POCSO offence set aside; lesser convictions maintained.", "sourceIds": ["sat-sc"], "verified": true },
+    { "id": "sat-e5", "courtId": "bhc-nagpur", "date": "2021-01-19", "datePrecision": "day", "kind": "final-judgment", "title": "Nagpur Bench: Satish appeal partly allowed", "detail": "In Criminal Appeal No. 161 of 2020 the High Court acquitted the accused under Section 8 POCSO and convicted him under Sections 342 and 354 IPC, with one year's rigorous imprisonment under Section 354 and six months under Section 342. It reasoned that, absent direct physical contact, \"skin to skin\", with sexual intent, the act was not sexual assault (paras 18, 19, 26 as reproduced in SC para 5).", "caseNumber": "Criminal Appeal No. 161 of 2020", "judgmentId": "hc-nagpur-2021-01-19-satish", "outcome": "modified-or-remanded", "outcomeNote": "Conviction under POCSO Section 8 set aside; conviction under IPC Sections 342 and 354 recorded.", "sourceIds": ["sat-sc"], "verified": true },
+    { "id": "sat-e6", "courtId": "sci", "date": "2021", "datePrecision": "year", "kind": "slp", "title": "Appeals reach the Supreme Court", "detail": "Four appeals arise from the 19 January 2021 judgment: by the Attorney General for India (SLP (Crl.) No. 925 of 2021), the National Commission for Women, the State of Maharashtra (SLP (Crl.) No. 5071 of 2021) and the accused Satish (SLP (Crl.) No. 7472 of 2021). The State also appeals the 15 January 2021 Libnus judgment. Leave was granted in all appeals (para 1).", "sourceIds": ["sat-sc"], "verified": true },
+    { "id": "sat-e7", "courtId": "sci", "date": "2021-11-18", "datePrecision": "day", "kind": "final-judgment", "title": "Supreme Court: appeals allowed", "detail": "The Court held that touch and physical contact are used interchangeably in Section 7, that a skin-to-skin requirement is an absurd, narrow reading, and that sexual intent is the key ingredient (paras 32-33). It rejected the rule of lenity (paras 38-39) and the ejusdem generis approach (para 41). The High Court judgments were set aside and the Special Courts' judgments restored (para 44). Satish: three years' rigorous imprisonment under Section 8 POCSO (para 45). Libnus: five years under Section 10 POCSO (para 46).", "caseNumber": "Criminal Appeal No. 1410 of 2021 and connected appeals", "judgmentId": "sci-2021-11-18-satish", "outcome": "leave-granted-appeal-decided", "outcomeNote": "Leave granted in all appeals; appeals allowed; High Court judgments set aside.", "sourceIds": ["sat-sc"], "verified": true }
+  ]
+}

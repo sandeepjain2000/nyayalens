@@ -1,0 +1,62 @@
+{
+  "id": "indian-hotel-and-restaurant-association-dance-bars",
+  "title": "Indian Hotel and Restaurant Association v. State of Maharashtra (dance bar prohibition: 2006, 2013, 2015, 2019)",
+  "shortTitle": "Dance bars: Indian Hotel and Restaurant Association v. State of Maharashtra",
+  "caseNumber": "Writ Petition Nos. 2450, 2052, 2338 and 2587 of 2005 (Bombay HC); Civil Appeal No. 2704 of 2006 and connected appeals (SC, 2013)",
+  "caseNumbers": [
+    { "courtId": "bhc-unspecified", "number": "Writ Petition Nos. 2450 of 2005, 2052 of 2005, 2338 of 2005 and 2587 of 2005", "role": "Challenge to Section 33A of the Bombay Police Act" },
+    { "courtId": "sci", "number": "Civil Appeal No. 2704 of 2006 with Civil Appeal No. 5504 of 2013 (arising out of SLP (C) No. 14534 of 2006) and others", "role": "State's appeals against the High Court judgment (2013)" },
+    { "courtId": "sci", "number": "Writ Petition (Civil) No. 576 of 2016, 24 of 2017 and 119 of 2017", "role": "Article 32 challenge to the 2016 Act (2019)" }
+  ],
+  "domain": "Constitutional",
+  "category": "Regulation of trade and public entertainment",
+  "state": "Maharashtra",
+  "districts": ["Mumbai"],
+  "originCourtId": "bhc-unspecified",
+  "courtIds": ["bhc-unspecified", "sci"],
+  "petitioners": ["Indian Hotel and Restaurant Association", "Association of hotel and bar owners (Writ Petition (C) No. 576 of 2016)"],
+  "respondents": ["State of Maharashtra"],
+  "filingDate": "2005",
+  "decisionDate": "2019-01-17",
+  "status": "Concluded at Supreme Court, legislative follow-up",
+  "statusDetail": "The Supreme Court upheld the validity of the 2016 Act on 17 January 2019 while striking down certain provisions. Later compliance or litigation is outside this record.",
+  "acts": ["Bombay Police Act, 1951", "Constitution of India", "Maharashtra Prohibition of Obscene Dance in Hotels, Restaurant and Bar Rooms and Protection of Dignity of Women (Working therein) Act, 2016"],
+  "provisionIds": ["art-14", "art-19-1-g", "bpa-33a", "mh-dance-2016"],
+  "keywords": ["dance bars", "Section 33A", "Article 19(1)(g)", "Article 14", "legislative re-enactment", "unconstitutional"],
+  "judges": ["Altamas Kabir", "Surinder Singh Nijjar (author, 2013)", "A. K. Sikri (author, 2019)"],
+  "summary": "In 2006 the Bombay High Court declared Section 33A of the Bombay Police Act (inserted in 2005) ultra vires Articles 14 and 19(1)(g). The Supreme Court upheld that judgment in 2013. Maharashtra legislated again in 2014 and 2016. The Supreme Court stayed the 2014 amendment in 2015 and, on 17 January 2019, upheld the 2016 Act while striking down some of its provisions.",
+  "issues": [
+    "Whether a prohibition on dance performances in establishments below a classification threshold violated Articles 14 and 19(1)(g).",
+    "How far a legislature may re-enact a restriction after a court strikes it down.",
+    "Which parts of the 2016 Act and Rules were unreasonable restrictions."
+  ],
+  "hasAnalysis": false,
+  "sources": [
+    { "id": "dance-hc", "label": "Indian Hotel and Restaurants Assn. v. State of Maharashtra, Bombay High Court, 12 April 2006", "url": "https://indiankanoon.org/doc/1434517/", "publisher": "Indian Kanoon (repository)", "kind": "repository" },
+    { "id": "dance-sc13", "label": "State of Maharashtra v. Indian Hotel and Restaurants Assn., Supreme Court, 16 July 2013", "url": "https://indiankanoon.org/doc/38033723/", "publisher": "Indian Kanoon (repository)", "kind": "repository" },
+    { "id": "dance-sc19", "label": "Indian Hotel and Restaurants Assn. (AHAR) v. State of Maharashtra, Supreme Court, 17 January 2019", "url": "https://indiankanoon.org/doc/113334597/", "publisher": "Indian Kanoon (repository)", "kind": "repository" },
+    { "id": "dance-jurist", "label": "Jurist: Supreme Court eases restrictions on Mumbai dance bars", "url": "https://www.jurist.org/news/2019/01/india-supreme-court-eases-restrictions-on-mumbai-dance-bars/", "publisher": "Jurist", "kind": "news" },
+    { "id": "dance-hindu", "label": "The Hindu: Maharashtra ban on dancing in bars ultra vires Constitution (2013)", "url": "https://www.thehindu.com/news/national/other-states/maharashtra-ban-on-dancing-in-bars-ultra-vires-constitution-court/article4921795.ece", "publisher": "The Hindu", "kind": "news" }
+  ],
+  "verification": {
+    "level": "partly-verified",
+    "checkedOn": "2026-12-07",
+    "notes": [
+      "High Court writ petition numbers, the provision declared ultra vires, and the Supreme Court appeal numbers were read from the 2013 Supreme Court judgment text.",
+      "The 2013 outcome and the 2019 outcome come from news reports (The Hindu, Jurist, Indian Express). The 2019 case header was read from the judgment PDF listing (A. K. Sikri J.)."
+    ],
+    "unverified": [
+      "Which High Court seat and which judges decided the 2006 writ petitions.",
+      "Exact date the 2005 amendment came into force and the date of the 2014 and 2016 enactments.",
+      "Reported SCC citations of the 2013 and 2019 judgments.",
+      "Operative directions of the 2013 and 2019 judgments (outcomes only, from news reports)."
+    ]
+  },
+  "timeline": [
+    { "id": "dance-e1", "courtId": "bhc-unspecified", "date": "2005-07-23", "datePrecision": "day", "kind": "legislative", "title": "Bombay Police (Amendment) Act, 2005 passed", "detail": "The Bill inserting Section 33A and 33B was passed by the Legislative Assembly on 21 July 2005 and the Legislative Council on 23 July 2005 and came into force (High Court judgment, opening passage).", "sourceIds": ["dance-hc"], "verified": true },
+    { "id": "dance-e2", "courtId": "bhc-unspecified", "date": "2006-04-12", "datePrecision": "day", "kind": "final-judgment", "title": "Bombay High Court: Section 33A ultra vires", "detail": "In Writ Petition Nos. 2450, 2052, 2338 and 2587 of 2005 the High Court declared Section 33A of the Bombay Police Act ultra vires Articles 14 and 19(1)(g) of the Constitution (as described in the Supreme Court's 2013 judgment, para 2).", "caseNumber": "Writ Petition No. 2450 of 2005 and connected", "judgmentId": "bhc-2006-04-12-dance-bars", "outcome": "other", "outcomeNote": "Statute declared ultra vires.", "sourceIds": ["dance-hc", "dance-sc13"], "verified": true },
+    { "id": "dance-e3", "courtId": "sci", "date": "2013-07-16", "datePrecision": "day", "kind": "final-judgment", "title": "Supreme Court: High Court judgment upheld", "detail": "A Bench of Altamas Kabir and Surinder Singh Nijjar JJ. decided the State's appeals (Civil Appeal No. 2704 of 2006 and connected matters). News reports state the Court upheld the High Court's striking down of the prohibition.", "caseNumber": "Civil Appeal No. 2704 of 2006 and connected appeals", "judgmentId": "sci-2013-07-16-dance-bars", "outcome": "appeal-dismissed", "outcomeNote": "State's appeals dismissed per news reports; operative paragraph not read for this record.", "sourceIds": ["dance-sc13", "dance-hindu"], "verified": true },
+    { "id": "dance-e4", "courtId": "sci", "date": "2015-10-15", "datePrecision": "day", "kind": "interim-order", "title": "Supreme Court stays the 2014 amendment", "detail": "A secondary source (LawBhoomi case brief) states the Supreme Court on 15 October 2015 stayed the operation of the Maharashtra Police (Second Amendment) Act, 2014 which had banned dance performances in bars.", "outcome": "other", "outcomeNote": "Interim stay.", "sourceIds": [], "verified": false },
+    { "id": "dance-e5", "courtId": "sci", "date": "2019-01-17", "datePrecision": "day", "kind": "final-judgment", "title": "Supreme Court: 2016 Act upheld in part", "detail": "On Article 32 petitions (W.P.(C) Nos. 576 of 2016, 24 and 119 of 2017) challenging the 2016 Act and Rules, a Bench including A. K. Sikri J. upheld the Act's constitutional validity but struck down certain provisions as unconstitutional and unreasonable (Jurist report).", "caseNumber": "Writ Petition (C) No. 576 of 2016 and connected", "judgmentId": "sci-2019-01-17-dance-bars", "outcome": "other", "outcomeNote": "Original writ jurisdiction: Act upheld, certain provisions struck down.", "sourceIds": ["dance-sc19", "dance-jurist"], "verified": true }
+  ]
+}

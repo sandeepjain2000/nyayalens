@@ -1,0 +1,63 @@
+{
+  "id": "gn-saibaba-uapa-gadchiroli",
+  "title": "State of Maharashtra v. Mahesh Kariman Tirki and G. N. Saibaba (UAPA prosecution, Gadchiroli)",
+  "shortTitle": "Saibaba / Tirki UAPA appeals",
+  "caseNumber": "Criminal Appeal Nos. 136 and 137 of 2017 (Bombay HC, Nagpur Bench)",
+  "caseNumbers": [
+    { "courtId": "sessions-gadchiroli", "number": "Sessions Case Nos. 13 of 2014 and 130 of 2015", "role": "Trial; common judgment of conviction dated 7 March 2017" },
+    { "courtId": "bhc-nagpur", "number": "Criminal Appeal Nos. 136 and 137 of 2017", "role": "Appeals by the convicted accused" },
+    { "courtId": "sci", "number": "State's appeals / special leave petitions (numbers not captured)", "role": "Challenges to the October 2022 acquittal (order of 15 October 2022; judgment of 19 April 2023)" }
+  ],
+  "domain": "Criminal",
+  "category": "Terrorism (UAPA)",
+  "state": "Maharashtra",
+  "districts": ["Gadchiroli", "Nagpur"],
+  "originCourtId": "sessions-gadchiroli",
+  "courtIds": ["sessions-gadchiroli", "bhc-nagpur", "sci"],
+  "petitioners": ["Mahesh Kariman Tirki and four others (Criminal Appeal No. 136 of 2017)", "G. N. Saibaba (Criminal Appeal No. 137 of 2017)", "State of Maharashtra (before the Supreme Court)"],
+  "respondents": ["State of Maharashtra, through PSO Aheri, Gadchiroli", "Mahesh Kariman Tirki (before the Supreme Court)"],
+  "filingDate": null,
+  "decisionDate": "2024-03-05",
+  "status": "Pending (appeal / stay)",
+  "statusDetail": "The Bombay High Court acquitted the appellants on 5 March 2024. A subsequent State challenge in the Supreme Court was not verified for this record. Mr. Saibaba is reported to have died on 12 October 2024 (The Wire).",
+  "acts": ["Unlawful Activities (Prevention) Act, 1967", "Indian Penal Code, 1860", "Code of Criminal Procedure, 1973"],
+  "provisionIds": ["uapa-45", "ipc-120b"],
+  "keywords": ["UAPA", "sanction", "acquittal", "remand", "Gadchiroli", "Nagpur Bench", "stay of acquittal"],
+  "judges": ["Rohit Deo and Anil Pansare (Bombay HC, October 2022)", "Vinay Joshi (author) and Valmiki SA Menezes (Bombay HC, March 2024)"],
+  "summary": "A Gadchiroli Sessions Court convicted six accused under the UAPA and Section 120-B IPC in March 2017. The Nagpur Bench acquitted them in October 2022. The Supreme Court suspended that order the next day and, on 19 April 2023, set it aside and remanded the appeals to a different Bench. A new Bench of the High Court allowed the appeals and acquitted the accused on 5 March 2024.",
+  "issues": [
+    "Whether sanction to prosecute under Section 45 UAPA, including the independent-review requirement, was valid.",
+    "Whether the prosecution proved its case beyond reasonable doubt.",
+    "Whether the Supreme Court should interfere with an appellate acquittal and, if so, how (suspension, remand)."
+  ],
+  "hasAnalysis": false,
+  "sources": [
+    { "id": "sai-hc24", "label": "G. N. Saibaba v. State of Maharashtra, Bombay HC (Nagpur Bench), 5 March 2024", "url": "https://indiankanoon.org/doc/69913829/", "publisher": "Indian Kanoon (repository of the High Court judgment)", "kind": "repository" },
+    { "id": "sai-sc22", "label": "State of Maharashtra v. Mahesh Kariman Tirki, Supreme Court, 15 October 2022", "url": "https://indiankanoon.org/doc/197675570/", "publisher": "Indian Kanoon (repository)", "kind": "repository" },
+    { "id": "sai-sc23", "label": "Supreme Court, 19 April 2023 (LiveLaw copy of the judgment)", "url": "https://www.livelaw.in/pdf_upload/438-state-of-maharashtra-v-mahesh-kariman-tirki-19-apr-2023-475264.pdf", "publisher": "LiveLaw", "kind": "news" },
+    { "id": "sai-toi22", "label": "Times of India: Bombay HC acquits Prof Saibaba, four others (14 October 2022)", "url": "https://timesofindia.indiatimes.com/india/bombay-hc-acquits-prof-saibaba-4-others-of-charges-related-to-maoist-links-waging-war-against-nation/articleshow/94854643.cms", "publisher": "The Times of India", "kind": "news" },
+    { "id": "sai-wire", "label": "The Wire: The G. N. Saibaba case, the legacy of a belated acquittal", "url": "https://thewire.in/law/the-gn-saibaba-case-the-legacy-of-a-belated-acquittal", "publisher": "The Wire", "kind": "news" }
+  ],
+  "verification": {
+    "level": "partly-verified",
+    "checkedOn": "2026-12-07",
+    "notes": [
+      "The Sessions Case numbers, trial judgment date (7 March 2017), appeal numbers, the 2024 Bench and the pronouncement date (5 March 2024) were read from the Bombay High Court's 2024 judgment text.",
+      "The October 2022 acquittal, the Supreme Court's 15 October 2022 order and the 19 April 2023 remand are from the repository listings and news reports. The Supreme Court's judgment text was not read for this record."
+    ],
+    "unverified": [
+      "Supreme Court bench composition for the 2022 and 2023 orders.",
+      "Whether any Supreme Court challenge to the March 2024 acquittal is pending or decided.",
+      "Reported citations."
+    ]
+  },
+  "timeline": [
+    { "id": "sai-e1", "courtId": "sessions-gadchiroli", "date": "2013-08-22", "datePrecision": "day", "kind": "filing", "title": "Crime No. 3017/2013 registered, Police Station Aheri", "detail": "The case was initially registered against three accused; the roles of three more (including Saibaba) emerged in the investigation. Sessions Case No. 13/2014 followed; a supplementary charge-sheet filed on 31 October 2015 became Sessions Case No. 130/2015 (HC 2024 judgment, paras 3-4).", "sourceIds": ["sai-hc24"], "verified": true },
+    { "id": "sai-e2", "courtId": "sessions-gadchiroli", "date": "2017-03-07", "datePrecision": "day", "kind": "trial-judgment", "title": "Sessions Court, Gadchiroli: convictions", "detail": "A common judgment of 7 March 2017 in Sessions Case Nos. 13/2014 and 130/2015 convicted the accused under the UAPA and Section 120-B IPC (HC 2024 judgment, para 2). The prosecution examined 25 witnesses (para 4).", "caseNumber": "Sessions Case Nos. 13 of 2014 and 130 of 2015", "sourceIds": ["sai-hc24"], "verified": true },
+    { "id": "sai-e3", "courtId": "bhc-nagpur", "date": "2022-10-14", "datePrecision": "day", "kind": "final-judgment", "title": "Nagpur Bench: appeals allowed, accused acquitted", "detail": "A Bench of Rohit Deo and Anil Pansare JJ. acquitted the appellants and directed their release unless required in another case (Times of India report).", "caseNumber": "Criminal Appeal Nos. 136 and 137 of 2017", "outcome": "appeal-allowed", "outcomeNote": "Conviction set aside (first High Court decision).", "sourceIds": ["sai-toi22"], "verified": true },
+    { "id": "sai-e4", "courtId": "sci", "date": "2022-10-15", "datePrecision": "day", "kind": "interim-order", "title": "Supreme Court suspends the acquittal order", "detail": "On 15 October 2022 the Supreme Court dealt with the State's challenge and suspended the High Court's order (repository listing: State of Maharashtra v. Mahesh Kariman Tirki, 15 October 2022). The operative terms were not read for this record.", "outcome": "other", "outcomeNote": "Interim suspension of the High Court order.", "sourceIds": ["sai-sc22"], "verified": true },
+    { "id": "sai-e5", "courtId": "sci", "date": "2023-04-19", "datePrecision": "day", "kind": "final-judgment", "title": "Supreme Court sets aside the acquittal and remands", "detail": "The Supreme Court set aside the Bombay High Court's order acquitting the accused and remanded the matter to be considered afresh by a different Bench (LiveLaw summary of the 19 April 2023 judgment).", "outcome": "modified-or-remanded", "outcomeNote": "High Court order set aside; matter remanded to a different Bench.", "sourceIds": ["sai-sc23"], "verified": true },
+    { "id": "sai-e6", "courtId": "bhc-nagpur", "date": "2023-05-19", "datePrecision": "day", "kind": "hearing", "title": "Appeals reassigned to a new Bench", "detail": "The Acting Chief Justice assigned both appeals to a Bench headed by Vinay Joshi J. on 19 May 2023 (HC 2024 judgment, para 7). Judgment was reserved on 7 September 2023.", "sourceIds": ["sai-hc24"], "verified": true },
+    { "id": "sai-e7", "courtId": "bhc-nagpur", "date": "2024-03-05", "datePrecision": "day", "kind": "final-judgment", "title": "Nagpur Bench (new Bench): appeals allowed", "detail": "A Bench of Vinay Joshi (author) and Valmiki SA Menezes JJ. pronounced judgment on 5 March 2024. The summary of the judgment as reported: the prosecution failed to prove its case beyond reasonable doubt. The judgment also discussed the sanction requirement under Section 45 UAPA (paras 52-55).", "caseNumber": "Criminal Appeal Nos. 136 and 137 of 2017", "judgmentId": "hc-nagpur-2024-03-05-saibaba", "outcome": "appeal-allowed", "outcomeNote": "Convictions set aside (second High Court decision, on remand).", "sourceIds": ["sai-hc24"], "verified": true }
+  ]
+}

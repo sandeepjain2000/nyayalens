@@ -1,0 +1,197 @@
+[
+  {
+    "id": "art-14", "instrument": "Constitution of India", "instrumentType": "Constitution", "section": "Article 14",
+    "subject": "Equality before the law",
+    "summary": "Guarantees equality before the law and equal protection of the laws. Used to test whether a classification or restriction is arbitrary.",
+    "versions": [{ "label": "Article 14 (as originally enacted; text unchanged in substance)", "effectiveFrom": "1950-01-26", "effectiveTo": null, "note": "Constitution came into force on 26 January 1950." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["fundamental rights", "equality"]
+  },
+  {
+    "id": "art-15-4", "instrument": "Constitution of India", "instrumentType": "Constitution", "section": "Article 15(4)",
+    "subject": "Special provision for socially and educationally backward classes",
+    "summary": "Permits the State to make special provisions for the advancement of socially and educationally backward classes. Relevant to reservation in education.",
+    "versions": [{ "label": "Article 15(4) (inserted by the Constitution (First Amendment) Act, 1951)", "effectiveFrom": "1951-06-18", "effectiveTo": null, "note": "Verify exact commencement and later amendments on India Code." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["reservation", "fundamental rights"]
+  },
+  {
+    "id": "art-16-4", "instrument": "Constitution of India", "instrumentType": "Constitution", "section": "Article 16(4)",
+    "subject": "Reservation in public employment",
+    "summary": "Permits reservation of appointments or posts in favour of any backward class of citizens not adequately represented in State services.",
+    "versions": [{ "label": "Article 16(4)", "effectiveFrom": "1950-01-26", "effectiveTo": null, "note": "Read with the 50% ceiling discussed in Indra Sawhney (see Precedents)." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["reservation", "employment"]
+  },
+  {
+    "id": "art-19-1-g", "instrument": "Constitution of India", "instrumentType": "Constitution", "section": "Article 19(1)(g)",
+    "subject": "Freedom to practise any profession or carry on any trade or business",
+    "summary": "Guarantees the freedom to practise any profession or carry on any occupation, trade or business, subject to reasonable restrictions under Article 19(6).",
+    "versions": [{ "label": "Article 19(1)(g)", "effectiveFrom": "1950-01-26", "effectiveTo": null, "note": "Restrictions must be reasonable and in the interests of the general public." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["fundamental rights", "trade"]
+  },
+  {
+    "id": "art-21", "instrument": "Constitution of India", "instrumentType": "Constitution", "section": "Article 21",
+    "subject": "Protection of life and personal liberty",
+    "summary": "No person may be deprived of life or personal liberty except according to procedure established by law. Read by the Supreme Court to require that the procedure be fair, just and reasonable.",
+    "versions": [{ "label": "Article 21", "effectiveFrom": "1950-01-26", "effectiveTo": null, "note": "Interpretation has expanded through case law, not through amendment of the text." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["fundamental rights", "liberty", "fair procedure"]
+  },
+  {
+    "id": "art-226", "instrument": "Constitution of India", "instrumentType": "Constitution", "section": "Article 226",
+    "subject": "Power of High Courts to issue writs",
+    "summary": "Empowers every High Court to issue directions, orders or writs for the enforcement of fundamental rights and for any other purpose within its territorial jurisdiction.",
+    "versions": [{ "label": "Article 226", "effectiveFrom": "1950-01-26", "effectiveTo": null, "note": "A High Court may be approached directly under this Article; appeal to the Supreme Court follows." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["writ jurisdiction", "high court"]
+  },
+  {
+    "id": "art-342a", "instrument": "Constitution of India", "instrumentType": "Constitution", "section": "Article 342A",
+    "subject": "Socially and educationally backward classes (inserted by the 102nd Amendment)",
+    "summary": "Inserted by the Constitution (102nd Amendment) Act, 2018. Concerns the specification of socially and educationally backward classes. Its effect on State powers was central to the Maratha reservation appeals.",
+    "versions": [{ "label": "Article 342A (102nd Amendment)", "effectiveFrom": "2018-08-15", "effectiveTo": null, "note": "The Supreme Court's judgment records that the 102nd Amendment was brought into force on 15 August 2018 and added Articles 338B, 342A and 366(26C)." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["reservation", "amendment"]
+  },
+  {
+    "id": "pocso-7", "instrument": "Protection of Children from Sexual Offences Act, 2012", "instrumentType": "Central Act", "section": "Section 7",
+    "subject": "Sexual assault",
+    "summary": "Defines sexual assault of a child as touching specified body parts with sexual intent, or doing any other act with sexual intent that involves physical contact without penetration. Its two limbs and the phrase 'physical contact' were the subject of the appeals.",
+    "versions": [{ "label": "Section 7 as in force on 14 Dec 2016 (date of the Nagpur incident)", "effectiveFrom": "2012-11-14", "effectiveTo": null, "note": "Act commenced 14 November 2012. Check India Code for any later amendment affecting Section 7." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["children", "sexual offences"]
+  },
+  {
+    "id": "pocso-8", "instrument": "Protection of Children from Sexual Offences Act, 2012", "instrumentType": "Central Act", "section": "Section 8",
+    "subject": "Punishment for sexual assault",
+    "summary": "Prescribes the punishment for sexual assault. The Bombay High Court recorded the range as three to five years' imprisonment and fine, and relied on the severity of that punishment in its reasoning.",
+    "versions": [{ "label": "Section 8 (range recorded at HC para 18: not less than 3 years, up to 5 years)", "effectiveFrom": "2012-11-14", "effectiveTo": null, "note": "Range taken from the High Court passage reproduced in the Supreme Court judgment." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["children", "punishment"]
+  },
+  {
+    "id": "pocso-30", "instrument": "Protection of Children from Sexual Offences Act, 2012", "instrumentType": "Central Act", "section": "Section 30",
+    "subject": "Presumption of culpable mental state",
+    "summary": "Allows the Special Court to presume a culpable mental state on the part of the accused, which the accused may rebut. Applied by the Supreme Court in the Nagpur appeals.",
+    "versions": [{ "label": "Section 30", "effectiveFrom": "2012-11-14", "effectiveTo": null, "note": "Read with Section 29 (presumption as to certain offences)." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["children", "presumption", "evidence"]
+  },
+  {
+    "id": "ipc-354", "instrument": "Indian Penal Code, 1860", "instrumentType": "Central Act", "section": "Section 354",
+    "subject": "Assault or criminal force to a woman with intent to outrage modesty",
+    "summary": "Punishes assault or criminal force on a woman with intent to outrage her modesty. The High Court treated the Nagpur conduct as falling here rather than under POCSO Section 8.",
+    "versions": [
+      { "label": "IPC Section 354", "effectiveFrom": "1862-01-01", "effectiveTo": "2024-06-30", "note": "Applied to the 2016 incident and the 2020-2021 decisions." },
+      { "label": "Bharatiya Nyaya Sanhita, 2023, Section 74 (indicative corresponding provision)", "effectiveFrom": "2024-07-01", "effectiveTo": null, "note": "Mapping shown for orientation; confirm against the BNS table of corresponding provisions." }
+    ],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["penal code", "outraging modesty"]
+  },
+  {
+    "id": "ipc-342", "instrument": "Indian Penal Code, 1860", "instrumentType": "Central Act", "section": "Section 342",
+    "subject": "Punishment for wrongful confinement",
+    "summary": "Punishes wrongful confinement.",
+    "versions": [
+      { "label": "IPC Section 342", "effectiveFrom": "1862-01-01", "effectiveTo": "2024-06-30", "note": "" },
+      { "label": "BNS Section 127(2) (indicative corresponding provision)", "effectiveFrom": "2024-07-01", "effectiveTo": null, "note": "Confirm against the BNS table of corresponding provisions." }
+    ],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["penal code"]
+  },
+  {
+    "id": "ipc-363", "instrument": "Indian Penal Code, 1860", "instrumentType": "Central Act", "section": "Section 363",
+    "subject": "Punishment for kidnapping",
+    "summary": "Punishes kidnapping.",
+    "versions": [
+      { "label": "IPC Section 363", "effectiveFrom": "1862-01-01", "effectiveTo": "2024-06-30", "note": "" },
+      { "label": "BNS Section 137(2) (indicative corresponding provision)", "effectiveFrom": "2024-07-01", "effectiveTo": null, "note": "Confirm against the BNS table of corresponding provisions." }
+    ],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["penal code"]
+  },
+  {
+    "id": "ipc-120b", "instrument": "Indian Penal Code, 1860", "instrumentType": "Central Act", "section": "Section 120-B",
+    "subject": "Punishment of criminal conspiracy",
+    "summary": "Punishes criminal conspiracy. Charged together with offences under the Unlawful Activities (Prevention) Act in the Gadchiroli trial.",
+    "versions": [
+      { "label": "IPC Section 120-B", "effectiveFrom": "1862-01-01", "effectiveTo": "2024-06-30", "note": "" },
+      { "label": "BNS Section 61(2) (indicative corresponding provision)", "effectiveFrom": "2024-07-01", "effectiveTo": null, "note": "Confirm against the BNS table of corresponding provisions." }
+    ],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["penal code", "conspiracy"]
+  },
+  {
+    "id": "crpc-177", "instrument": "Code of Criminal Procedure, 1973", "instrumentType": "Procedure code", "section": "Section 177",
+    "subject": "Ordinary place of inquiry and trial",
+    "summary": "Provides that every offence is ordinarily inquired into and tried by a court within whose local jurisdiction it was committed. The Supreme Court relied on it to fix where Section 138 complaints must be filed.",
+    "versions": [
+      { "label": "CrPC Section 177", "effectiveFrom": "1974-04-01", "effectiveTo": "2024-06-30", "note": "In force when Dashrath Rupsingh Rathod was decided (2014)." },
+      { "label": "BNSS Section 197 (indicative corresponding provision)", "effectiveFrom": "2024-07-01", "effectiveTo": null, "note": "Bharatiya Nagarik Suraksha Sanhita, 2023 replaced the CrPC from 1 July 2024. Confirm the mapping on India Code." }
+    ],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["territorial jurisdiction", "procedure"]
+  },
+  {
+    "id": "crpc-273", "instrument": "Code of Criminal Procedure, 1973", "instrumentType": "Procedure code", "section": "Section 273",
+    "subject": "Evidence to be taken in presence of the accused",
+    "summary": "Requires evidence in a trial to be taken in the presence of the accused (or his pleader). The Bombay High Court read this to bar video-conference evidence; the Supreme Court disagreed.",
+    "versions": [
+      { "label": "CrPC Section 273", "effectiveFrom": "1974-04-01", "effectiveTo": "2024-06-30", "note": "In force in 2001 (High Court) and 2003 (Supreme Court)." },
+      { "label": "BNSS Section 308 (indicative corresponding provision)", "effectiveFrom": "2024-07-01", "effectiveTo": null, "note": "Confirm the mapping and the BNSS provisions on electronic evidence on India Code." }
+    ],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["evidence", "video conferencing"]
+  },
+  {
+    "id": "ni-138", "instrument": "Negotiable Instruments Act, 1881", "instrumentType": "Central Act", "section": "Section 138",
+    "subject": "Dishonour of cheque for insufficiency of funds",
+    "summary": "Makes dishonour of a cheque for insufficiency of funds, among other grounds, an offence once statutory conditions (presentation, notice, non-payment) are met.",
+    "versions": [{ "label": "Section 138 as in force on 1 August 2014", "effectiveFrom": null, "effectiveTo": null, "note": "Chapter XVII was inserted in 1988. Exact commencement date not verified in this dataset." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["cheque dishonour", "territorial jurisdiction"]
+  },
+  {
+    "id": "ni-142", "instrument": "Negotiable Instruments Act, 1881", "instrumentType": "Central Act", "section": "Section 142",
+    "subject": "Cognizance of offences",
+    "summary": "Deals with cognizance of Section 138 complaints. Territorial jurisdiction rules for such complaints were later addressed by Parliament; the 2014 Supreme Court ruling applied the position before that change.",
+    "versions": [
+      { "label": "Section 142 as in force on 1 August 2014", "effectiveFrom": null, "effectiveTo": "2015-06-14", "note": "Dates not verified in this dataset." },
+      { "label": "Section 142 as amended in 2015 (Negotiable Instruments (Amendment) Act, 2015)", "effectiveFrom": "2015-06-15", "effectiveTo": null, "note": "NOT VERIFIED here. Confirm the amendment and its commencement on India Code before relying on it." }
+    ],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["cheque dishonour", "amendment"]
+  },
+  {
+    "id": "uapa-45", "instrument": "Unlawful Activities (Prevention) Act, 1967", "instrumentType": "Central Act", "section": "Section 45",
+    "subject": "Cognizance of offences and sanction",
+    "summary": "Requires previous sanction for prosecution under the Act, with an independent review of the evidence before sanction. The validity of sanction was a ground in the Bombay High Court's 2024 judgment.",
+    "versions": [{ "label": "Section 45 as applied in 2024 (sub-section (2) review mechanism discussed in the HC judgment)", "effectiveFrom": null, "effectiveTo": null, "note": "Amendment history not verified in this dataset." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["sanction", "terrorism"]
+  },
+  {
+    "id": "mcoca-1999", "instrument": "Maharashtra Control of Organised Crime Act, 1999", "instrumentType": "State Act", "section": "Act as a whole",
+    "subject": "Control of organised crime",
+    "summary": "State law for the control of organised crime. Its application was in issue in the 2006 Mumbai train blasts appeals, and the Supreme Court's stay order addressed its use as a precedent in pending MCOCA trials.",
+    "versions": [{ "label": "MCOCA", "effectiveFrom": null, "effectiveTo": null, "note": "Commencement and amendments not verified in this dataset." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["organised crime", "special courts"]
+  },
+  {
+    "id": "bpa-33a", "instrument": "Bombay Police Act, 1951", "instrumentType": "State Act", "section": "Section 33A (inserted 2005; later versions 2014)",
+    "subject": "Prohibition of dance performances in certain establishments",
+    "summary": "Inserted by the Bombay Police (Amendment) Act, 2005 and declared by the Bombay High Court (12 April 2006) ultra vires Articles 14 and 19(1)(g). A 2014 amendment (Maharashtra Police (Second Amendment) Act, 2014) was later challenged.",
+    "versions": [
+      { "label": "Section 33A as inserted by the 2005 amendment", "effectiveFrom": "2005-08-01", "effectiveTo": null, "note": "Passed by the Legislature on 21 and 23 July 2005 per the Bombay High Court judgment. Exact commencement date not verified." },
+      { "label": "Section 33A as inserted by the 2014 Second Amendment", "effectiveFrom": "2014-01-01", "effectiveTo": null, "note": "Year only; exact date not verified. Stayed by the Supreme Court on 15 October 2015 per a secondary source." }
+    ],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["dance bars", "public order"]
+  },
+  {
+    "id": "mh-dance-2016", "instrument": "Maharashtra Prohibition of Obscene Dance in Hotels, Restaurant and Bar Rooms and Protection of Dignity of Women (Working therein) Act, 2016", "instrumentType": "State Act", "section": "Act and Rules, 2016",
+    "subject": "Regulation of dance performances in hotels, restaurants and bars",
+    "summary": "State law enacted in 2016 and challenged under Article 32. The Supreme Court on 17 January 2019 upheld its validity but struck down certain provisions.",
+    "versions": [{ "label": "2016 Act and Rules", "effectiveFrom": "2016-01-01", "effectiveTo": null, "note": "Year only; exact commencement not verified." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["dance bars", "regulation"]
+  },
+  {
+    "id": "it-9-1-i", "instrument": "Income-tax Act, 1961", "instrumentType": "Central Act", "section": "Section 9(1)(i)",
+    "subject": "Income deemed to accrue or arise in India",
+    "summary": "Treats income accruing through a business connection or through transfer of a capital asset situated in India as deemed to accrue in India. Central to the question whether an offshore share sale was taxable.",
+    "versions": [
+      { "label": "Section 9(1)(i) as it stood when the Supreme Court decided Vodafone (2012)", "effectiveFrom": null, "effectiveTo": "2012-03-31", "note": "Dates not verified in this dataset." },
+      { "label": "Section 9(1)(i) after the retrospective amendment by the Finance Act, 2012", "effectiveFrom": "2012-04-01", "effectiveTo": null, "note": "Retrospective effect and the 2021 withdrawal are reported by secondary sources (see case sources). Confirm on India Code." }
+    ],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["tax", "retrospective amendment"]
+  },
+  {
+    "id": "sebc-act-2018", "instrument": "Maharashtra State Reservation (of seats for admission in educational institutions in the State and for appointments in the public services and posts under the State for Socially and Educationally Backward Classes) Act, 2018 (Maharashtra Act No. LXII of 2018)", "instrumentType": "State Act", "section": "Act as a whole",
+    "subject": "Reservation for the Maratha community (SEBC)",
+    "summary": "Provided reservation (16% as enacted) for the Maratha community as a socially and educationally backward class. Brought into force on 30 November 2018 per the Supreme Court's judgment.",
+    "versions": [{ "label": "SEBC Act, 2018 (as enacted: 16%)", "effectiveFrom": "2018-11-30", "effectiveTo": null, "note": "The Bombay High Court reduced the quantum to 12% (education) and 13% (jobs) per news reports; the Supreme Court later decided the validity of the Act." }],
+    "verifyUrl": "https://www.indiacode.nic.in/", "tags": ["reservation", "state legislation"]
+  }
+]

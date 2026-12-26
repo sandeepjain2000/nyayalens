@@ -1,0 +1,101 @@
+[
+  {
+    "id": "res-pocso-section-7",
+    "title": "Purposive and narrow readings of Section 7 POCSO: the Nagpur Bench and the Supreme Court",
+    "type": "Comparative note",
+    "year": 2021,
+    "subjects": ["Child protection", "Statutory interpretation"],
+    "legislation": ["Protection of Children from Sexual Offences Act, 2012", "Indian Penal Code, 1860"],
+    "courtIds": ["bhc-nagpur", "sci"],
+    "caseIds": ["attorney-general-v-satish"],
+    "summary": "Two January 2021 Nagpur Bench judgments reached a narrow reading of \"sexual assault\"; the Supreme Court reversed both in November 2021. The pair shows how the same text can be read through different interpretive tools.",
+    "body": [
+      "The Nagpur Bench decided Criminal Appeal No. 161 of 2020 (19 January 2021) and Criminal Appeal No. 445 of 2020 (15 January 2021). In the first, it required stricter proof because of the stringent punishment and treated the act as outraging modesty under Section 354 IPC. In the second, it applied ejusdem generis to the words \"any other act\" in Section 7.",
+      "The Supreme Court held that Section 7 uses touch and physical contact interchangeably, that a skin-to-skin requirement would produce an absurd result, and that the rule of lenity does not apply where there is no ambiguity (paras 32-33, 38-39, 41).",
+      "Questions for further study: how binding Indian precedents on ejusdem generis and lenity were handled by each court, and whether the reasoning about severity of punishment has been addressed in later decisions."
+    ],
+    "basis": ["Supreme Court judgment of 18 November 2021 (paragraph references in the AI evaluation report)", "Worked example: evaluation of Attorney General for India v. Satish"]
+  },
+  {
+    "id": "res-section-138-jurisdiction",
+    "title": "Where does a cheque-dishonour complaint lie? Magistrates at Nagpur and Aurangabad",
+    "type": "Insight",
+    "year": 2014,
+    "subjects": ["Procedure", "Negotiable instruments"],
+    "legislation": ["Negotiable Instruments Act, 1881", "Code of Criminal Procedure, 1973"],
+    "courtIds": ["jmfc-nagpur", "jmfc-aurangabad", "bhc-aurangabad", "sci"],
+    "caseIds": ["dashrath-rupsingh-rathod"],
+    "summary": "A batch of Maharashtra appeals produced a Supreme Court rule that the forum is ordinarily where the cheque is dishonoured, not where it is presented or where notice is sent.",
+    "body": [
+      "At Nagpur the JMFC acquitted for want of territorial jurisdiction and the High Court ordered the complaints returned. At Aurangabad the High Court's Aurangabad Bench set aside the issue of process. The Supreme Court dismissed the appeals in both strands.",
+      "The decision turns on when the offence is committed and on Section 177 CrPC. Because the rule concerns where a complaint may be filed, statutory amendments after 2014 matter for anyone applying it. A 2015 amendment is reported but not verified in this dataset."
+    ],
+    "basis": ["Supreme Court judgment of 1 August 2014 (paras 23-25 read; central holding located but paragraph number not captured)"]
+  },
+  {
+    "id": "res-slp-outcomes",
+    "title": "Reading what a Supreme Court order means: the outcomes tracked across Maharashtra matters",
+    "type": "Observation",
+    "year": 2026,
+    "subjects": ["Appellate procedure", "Case tracking"],
+    "legislation": ["Constitution of India"],
+    "courtIds": ["sci", "bhc-nagpur", "bhc-unspecified"],
+    "caseIds": ["param-bir-singh-cbi-inquiry", "attorney-general-v-satish", "gn-saibaba-uapa-gadchiroli", "mumbai-train-blasts-2006"],
+    "summary": "The ten tracked matters include a petition dismissed with brief reasons, appeals decided after leave, a set-aside-and-remand, and an interim stay. Each means something different for the High Court judgment below.",
+    "body": [
+      "In Param Bir Singh the Supreme Court dismissed the petitions with brief reasons on 8 April 2021. That leaves the High Court's direction in place but says nothing about the truth of the allegations.",
+      "In the Nagpur POCSO matter, leave was granted, the appeals were allowed and the High Court judgments were set aside. In the UAPA matter from Gadchiroli, the Supreme Court first suspended an acquittal, then set it aside and remanded to a different Bench. In the 2006 train blasts case, the Supreme Court stayed the High Court's acquittal on 24 July 2025 without deciding the appeal.",
+      "NyayaLens tags each Supreme Court event with one of these outcome types and does not treat dismissal of a petition as approval of the High Court's legal reasoning."
+    ],
+    "basis": ["Timeline events in the five case records named above", "Case Tracker outcome legend"]
+  },
+  {
+    "id": "res-constitutional-challenges",
+    "title": "Constitutional challenges that crossed from the Bombay High Court to the Supreme Court: dance bars and Maratha reservation",
+    "type": "Comparative note",
+    "year": 2021,
+    "subjects": ["Constitutional law", "Reservation", "Article 19(1)(g)"],
+    "legislation": ["Constitution of India", "Bombay Police Act, 1951", "Maharashtra SEBC Act, 2018"],
+    "courtIds": ["bhc-unspecified", "sci"],
+    "caseIds": ["indian-hotel-and-restaurant-association-dance-bars", "maratha-reservation-jaishri-patil"],
+    "summary": "In the dance bar litigation the Supreme Court upheld the High Court's striking down of the prohibition in 2013. In the Maratha reservation matter the High Court upheld the Act (with a reduced quota) and the Supreme Court struck it down in 2021.",
+    "body": [
+      "Dance bars: the Bombay High Court declared Section 33A of the Bombay Police Act ultra vires Articles 14 and 19(1)(g) on 12 April 2006. The Supreme Court upheld that outcome in July 2013. Maharashtra legislated again; the Supreme Court upheld the 2016 Act in January 2019 while striking down certain provisions.",
+      "Maratha reservation: the High Court upheld the SEBC Act on 27 June 2019 but held 16% not justifiable. A five-Judge Constitution Bench held on 5 May 2021 that the 50% ceiling in Indra Sawhney remains good law and the Act did not fall within the exceptions.",
+      "The two matters show opposite directions at the appellate stage, and in the dance bar matter a legislature responding to a judgment by re-enacting restrictions."
+    ],
+    "basis": ["Case records for both matters", "Supreme Court judgment of 5 May 2021 (paras 1-7 read)"]
+  },
+  {
+    "id": "res-video-conferencing",
+    "title": "Presence and evidence: Section 273 CrPC and video conferencing",
+    "type": "Insight",
+    "year": 2003,
+    "subjects": ["Evidence", "Criminal procedure"],
+    "legislation": ["Code of Criminal Procedure, 1973"],
+    "courtIds": ["bhc-unspecified", "sci"],
+    "caseIds": ["state-of-maharashtra-v-praful-desai"],
+    "summary": "The Bombay High Court read Section 273 CrPC to require physical presence; the Supreme Court recognised video conferencing as a valid method of recording witness evidence in 2003.",
+    "body": [
+      "The Supreme Court framed the issue as whether, in a criminal trial, evidence can be recorded by video conferencing, and noted that the High Court had held that it cannot, on an interpretation of Section 273 CrPC.",
+      "Since 1 July 2024 the Bharatiya Nagarik Suraksha Sanhita has replaced the CrPC. The corresponding provision shown in this dataset is indicative and should be confirmed on India Code. Later procedural rules on video conferencing are not covered here."
+    ],
+    "basis": ["Supreme Court judgment of 1 April 2003, opening passage", "Drishti Judiciary and SSRN case notes"]
+  },
+  {
+    "id": "res-retrospective-tax",
+    "title": "When Parliament answers a judgment: the Vodafone ruling and legislative follow-up",
+    "type": "Observation",
+    "year": 2012,
+    "subjects": ["Tax", "Legislative response"],
+    "legislation": ["Income-tax Act, 1961"],
+    "courtIds": ["bhc-unspecified", "sci"],
+    "caseIds": ["vodafone-international-holdings"],
+    "summary": "The Supreme Court reversed the Bombay High Court in January 2012; secondary sources report retrospective legislation soon after and a withdrawal of retrospective taxation in 2021.",
+    "body": [
+      "The Bombay High Court ruled for the Revenue in September 2010. The Supreme Court held on 20 January 2012 that the law as it then stood did not reach the transaction.",
+      "The legislative steps that followed are reported by secondary sources but have not been checked against India Code for this record, so they are flagged as unverified on the case timeline."
+    ],
+    "basis": ["Lexology and Taxguru summaries; Supreme Court judgment listing"]
+  }
+]

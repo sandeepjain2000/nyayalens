@@ -1,0 +1,58 @@
+{
+  "id": "mumbai-train-blasts-2006",
+  "title": "State of Maharashtra v. the twelve accused in the 11 July 2006 Mumbai local train blasts case",
+  "shortTitle": "2006 Mumbai train blasts (Special Court, Bombay HC, Supreme Court stay)",
+  "caseNumber": "Appeals before the Bombay High Court and the Supreme Court (numbers not captured)",
+  "caseNumbers": [
+    { "courtId": "special-mumbai", "number": "Number not captured", "role": "Trial before the Special Court (verdict in 2015)" },
+    { "courtId": "bhc-unspecified", "number": "Number not captured", "role": "Appeals and confirmation of death sentences (judgment of 21 July 2025)" },
+    { "courtId": "sci", "number": "Number not captured", "role": "State's challenge; interim order of 24 July 2025" }
+  ],
+  "domain": "Criminal",
+  "category": "Terrorism and organised crime",
+  "state": "Maharashtra",
+  "districts": ["Mumbai"],
+  "originCourtId": "special-mumbai",
+  "courtIds": ["special-mumbai", "bhc-unspecified", "sci"],
+  "petitioners": ["State of Maharashtra"],
+  "respondents": ["Twelve accused persons (names not listed in this record)"],
+  "filingDate": null,
+  "decisionDate": "2025-07-24",
+  "status": "Pending (appeal / stay)",
+  "statusDetail": "The Supreme Court stayed the High Court judgment on 24 July 2025; the accused were not required to return to prison. No final Supreme Court decision was found in the sources checked on 7 December 2026. Check the Supreme Court's case status for current information.",
+  "acts": ["Maharashtra Control of Organised Crime Act, 1999"],
+  "provisionIds": ["mcoca-1999"],
+  "keywords": ["MCOCA", "acquittal", "stay of acquittal", "precedent", "Special Court", "7/11"],
+  "judges": [],
+  "summary": "A Special Court at Mumbai convicted twelve men in 2015 in the 11 July 2006 serial train blasts case, sentencing five to death and seven to life imprisonment. On 21 July 2025 the Bombay High Court acquitted all twelve. On 24 July 2025 the Supreme Court stayed the High Court judgment, said it would not be treated as a precedent in pending MCOCA trials, and directed that the accused need not go back to prison until the case is finally decided.",
+  "issues": [
+    "Whether the convictions under the special law could be sustained on the evidence.",
+    "Whether an interim stay of an appellate acquittal should carry the effect of barring its use as precedent."
+  ],
+  "hasAnalysis": false,
+  "sources": [
+    { "id": "tb-hindu", "label": "The Hindu: Supreme Court stays Mumbai blasts verdict; convicts need not surrender (24 July 2025)", "url": "https://www.thehindu.com/news/national/supreme-court-stays-mumbai-blasts-case-verdict-says-convicts-need-not-surrender/article69849486.ece", "publisher": "The Hindu", "kind": "news" },
+    { "id": "tb-wire", "label": "The Wire: What was stayed by the Supreme Court in the 7/11 order", "url": "https://m.thewire.in/article/law/supreme-court-mumbai-711-train-blasts-stay-bombay-high-court-mcoca", "publisher": "The Wire", "kind": "news" },
+    { "id": "tb-frontline", "label": "Frontline: 7/11 Mumbai blasts, life after 19 years in prison", "url": "https://frontline.thehindu.com/social-issues/social-justice/mumbai-train-blasts-life-after-prison-muslims/article71341044.ece", "publisher": "Frontline", "kind": "news" },
+    { "id": "tb-ie", "label": "Indian Express: Supreme Court stays Bombay HC verdict acquitting all 12 accused", "url": "https://indianexpress.com/article/india/2006-mumbai-train-blasts-acquittal-maharashtra-govt-supreme-court-convicts-10145973/", "publisher": "The Indian Express", "kind": "news" }
+  ],
+  "verification": {
+    "level": "partly-verified",
+    "checkedOn": "2026-12-07",
+    "notes": [
+      "The dates of the High Court judgment (21 July 2025) and the Supreme Court's interim order (24 July 2025), the number of accused and the 2015 Special Court sentences come from several independent news reports.",
+      "No judgment or order text was read for this record. Treat this entry as a status pointer, not a source for the reasoning of any court."
+    ],
+    "unverified": [
+      "Case numbers, Bench compositions and the date of the Special Court verdict within 2015.",
+      "Reasoning of the High Court and the exact wording of the Supreme Court's order.",
+      "Any development after the 2025 stay."
+    ]
+  },
+  "timeline": [
+    { "id": "tb-e1", "courtId": "special-mumbai", "date": "2006-07-11", "datePrecision": "day", "kind": "incident", "title": "Serial blasts on Mumbai local trains", "detail": "The case concerns the 11 July 2006 serial train blasts in Mumbai (The Wire).", "sourceIds": ["tb-wire"], "verified": true },
+    { "id": "tb-e2", "courtId": "special-mumbai", "date": "2015", "datePrecision": "year", "kind": "trial-judgment", "title": "Special Court: convictions", "detail": "Per Frontline, a 2015 Special Court ruling sentenced five of the accused to death and seven to life imprisonment.", "sourceIds": ["tb-frontline"], "verified": true },
+    { "id": "tb-e3", "courtId": "bhc-unspecified", "date": "2025-07-21", "datePrecision": "day", "kind": "final-judgment", "title": "Bombay High Court: all twelve acquitted", "detail": "The High Court overturned the Special Court's ruling and acquitted all twelve accused (The Wire; Frontline).", "outcome": "appeal-allowed", "outcomeNote": "Convictions set aside by the High Court.", "sourceIds": ["tb-wire", "tb-frontline"], "verified": true },
+    { "id": "tb-e4", "courtId": "sci", "date": "2025-07-24", "datePrecision": "day", "kind": "interim-order", "title": "Supreme Court stays the High Court judgment", "detail": "The Supreme Court stayed the operation of the High Court judgment, including its use as judicial precedent in pending MCOCA trials, but said the twelve would not have to go back to prison until the case is finally decided (The Hindu; Times of India; Indian Express).", "outcome": "other", "outcomeNote": "Interim stay; no final decision found in the sources checked.", "sourceIds": ["tb-hindu", "tb-ie"], "verified": true }
+  ]
+}
