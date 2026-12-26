@@ -18,20 +18,21 @@ async function loadRemote() {
     const bundled = new Set(BUNDLED_CASES.map((x) => x.id))
     const cases = r.cases.filter((x) => !bundled.has(x.id) && x.record?.id === x.id).map((x) => x.record)
     const ids = new Set(cases.map((x) => x.id))
-    const analyses = r.analyses.filter((x) => ids.has(x.case_id)).map(toEvaluation)
+    const names = new Map(cases.map((x) => [x.id, x.shortTitle || x.title]))
+    const analyses = r.analyses.filter((x) => ids.has(x.case_id)).map((x) => toEvaluation(x, names.get(x.case_id) ?? x.case_id))
     return { cases, analyses }
   } catch { return { cases: [], analyses: [] } }
 }
 export const refreshRemote = () => { cache = null }
 const remote = () => (cache ??= loadRemote())
 
-function toEvaluation(a: DbAnalysis): Evaluation {
+function toEvaluation(a: DbAnalysis, caseName: string): Evaluation {
   const obs = (Array.isArray(a.content) ? a.content : a.content.observations ?? []).map((o) => ({
     ...o, paragraph: o.paragraph ? { judgmentId: '', paras: o.paragraph.paras, via: o.paragraph.via } : null,
     provisionIds: o.provisionIds ?? [], precedentIds: o.precedentIds ?? [], sourceIds: o.sourceIds ?? [],
   }))
   return {
-    id: `ai-${a.id}`, caseId: a.case_id, judgmentIds: [], title: 'AI-assisted evaluation (administrator-reviewed draft)', status: 'ai-generated',
+    id: `ai-${a.id}`, caseId: a.case_id, judgmentIds: [], title: `AI evaluation: ${caseName}`, status: 'ai-generated',
     preparedBy: `${a.model} (AI), published after administrator review`, preparedOn: a.created_at.slice(0, 10),
     method: 'Generated from the judgment text by a language model. Paragraph references were machine-checked against the text; ones that could not be found were removed.',
     background: [], issues: [], statuteIds: [], constitutionalIds: [], precedentIds: [], observations: obs,
