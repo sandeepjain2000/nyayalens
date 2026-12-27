@@ -3,18 +3,20 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { DISCLAIMER, Logo } from './ui'
 import { RegionSwitcher } from './RegionSwitcher'
 import { AuthButton } from '../auth/AuthButton'
+import { ACCOUNT_FEATURES_ENABLED } from '../lib/features'
 
-const NAV = [
+const ALL_NAV = [
   { to: '/', label: 'Home', end: true },
   { to: '/search', label: 'Search Judgments' },
   { to: '/tracker', label: 'Case Tracker' },
   { to: '/analysis', label: 'AI Analysis' },
-  { to: '/ask', label: 'Ask NyayaLens' },
-  { to: '/community', label: 'Community Discussions' },
+  { to: '/ask', label: 'Ask NyayaLens', account: true },
+  { to: '/community', label: 'Community Discussions', account: true },
   { to: '/resources', label: 'Legal Resources' },
   { to: '/research', label: 'Research & Insights' },
   { to: '/about', label: 'About NyayaLens' },
-]
+] as { to: string; label: string; end?: boolean; account?: boolean }[]
+const NAV = ALL_NAV.filter((n) => ACCOUNT_FEATURES_ENABLED || !n.account)
 
 export function Layout() {
   const [open, setOpen] = useState(false)
@@ -41,7 +43,7 @@ export function Layout() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
           <Link to="/" aria-label="NyayaLens home"><Logo /></Link>
           <div className="flex items-center gap-3">
-            <AuthButton />
+            {ACCOUNT_FEATURES_ENABLED && <AuthButton />}
             <button type="button" className="btn btn-ghost lg:hidden" aria-expanded={open} aria-controls="mobile-nav" onClick={() => setOpen((o) => !o)}>
               {open ? 'Close' : 'Menu'}
             </button>
@@ -73,17 +75,17 @@ export function Layout() {
             <div>
               <p className="eyebrow !text-gold-300">Explore</p>
               <ul className="mt-3 space-y-1.5 text-sm">
-                {NAV.slice(1, 5).map((n) => <li key={n.to}><Link className="hover:text-white" to={n.to}>{n.label}</Link></li>)}
+                {NAV.slice(1, NAV.length - 4).map((n) => <li key={n.to}><Link className="hover:text-white" to={n.to}>{n.label}</Link></li>)}
               </ul>
             </div>
             <div>
               <p className="eyebrow !text-gold-300">Platform</p>
               <ul className="mt-3 space-y-1.5 text-sm">
-                {NAV.slice(5).map((n) => <li key={n.to}><Link className="hover:text-white" to={n.to}>{n.label}</Link></li>)}
+                {NAV.slice(NAV.length - 4).map((n) => <li key={n.to}><Link className="hover:text-white" to={n.to}>{n.label}</Link></li>)}
               </ul>
             </div>
           </div>
-          <p className="mt-8 text-sm"><Link className="hover:text-white" to="/privacy">Privacy policy</Link><span className="mx-2 text-gold-100/40">·</span><Link className="hover:text-white" to="/terms">Terms of service</Link><span className="mx-2 text-gold-100/40">·</span><Link className="hover:text-white" to="/community/guidelines">Community guidelines</Link></p>
+          <p className="mt-8 text-sm"><Link className="hover:text-white" to="/privacy">Privacy policy</Link><span className="mx-2 text-gold-100/40">·</span><Link className="hover:text-white" to="/terms">Terms of service</Link></p>
           <p className="mt-4 border-t border-gold-100/15 pt-5 text-xs text-gold-100/60">
             Not affiliated with, or endorsed by, any court or government body. Judgments are linked to their public sources; NyayaLens does not republish them.
           </p>

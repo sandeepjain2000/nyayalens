@@ -60,7 +60,7 @@ export default function Analysis() {
         <div className="mb-10 rounded-sm border border-gold-400/70 bg-gold-100 p-5 text-sm leading-relaxed">
           <p className="font-semibold text-navy-900">What exists today</p>
           <p className="mt-1">
-            Reports labelled <strong>Worked example</strong> were drafted with AI assistance, and their paragraph references were read against the judgment by hand. Reports labelled <strong>AI-generated, machine-checked</strong> were produced by the NyayaLens AI pipeline from the real judgment text: every paragraph number and quotation was checked mechanically against that text, but <strong>no lawyer has reviewed them</strong>, and for very long judgments only the opening and closing portions were read (each report says so). The AI is not run live when you open a page; reports are generated ahead of time and published. Reports an administrator publishes through the AI window are labelled separately.
+            Reports labelled <strong>Worked example</strong> were drafted with AI assistance, and their paragraph references were read against the judgment by hand. Reports labelled <strong>AI-generated, machine-checked</strong> were produced by the NyayaLens AI pipeline from the real judgment text: every cited paragraph number and quotation was checked mechanically to confirm it exists in that text (this does <strong>not</strong> confirm that the passage supports the AI's point, and some observations cite no paragraph at all), and <strong>no lawyer has reviewed them</strong>, and for very long judgments only the opening and closing portions were read (each report says so). The AI is not run live when you open a page; reports are generated ahead of time and published. Reports an administrator publishes through the AI window are labelled separately.
           </p>
         </div>
 
@@ -136,3 +136,4 @@ export default function Analysis() {
     </>
   )
 }
+

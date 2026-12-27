@@ -14,6 +14,7 @@
 var NL = {
   ROOT_NAME: 'NyayaLens',
   MAX_FILE_BYTES: 40 * 1024 * 1024,   // refuse anything larger (UrlFetch response limit is 50 MB)
+  UPLOAD_MAX_BYTES: 15 * 1024 * 1024, // manual uploads; keep in step with MAX_UPLOAD_BYTES in the Worker (worker/src/ai.ts)
   OCR_MAX_BYTES: 10 * 1024 * 1024,    // Google Docs conversion limit for OCR
   BATCH_SECONDS: 270,                 // stop a batch before the 6 minute execution limit
   FETCH_PAUSE_MS: 1500,               // politeness delay between requests to a source

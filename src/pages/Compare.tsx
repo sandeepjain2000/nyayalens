@@ -79,10 +79,11 @@ export default function Compare() {
         <section className="card p-4 text-sm">
           <p className="label">The question to put to the AI</p>
           <p className="reading !text-[1.02rem]">What exactly changed in the legal reasoning, and what authorities justified the change?</p>
-          <p className="mt-2 text-muted">The AI window answers from the structured records on this site. <Link className="font-semibold text-navy-700 underline decoration-gold-400" to="/ask">Open Ask NyayaLens</Link> (needs the backend to be switched on).</p>
+          <p className="mt-2 text-muted">An AI research assistant that answers such questions from the records on this site is coming soon.</p>
         </section>
         <Disclaimer compact />
       </Container>
     </>
   )
 }
+

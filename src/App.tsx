@@ -24,6 +24,8 @@ import AiWindow from './ai/AiWindow'
 import CaseLibrary from './admin/CaseLibrary'
 import Storage from './admin/Storage'
 import AuthCallback from './auth/AuthCallback'
+import ComingSoon from './pages/ComingSoon'
+import { ACCOUNT_FEATURES_ENABLED } from './lib/features'
 
 export default function App() {
   return (
@@ -41,14 +43,26 @@ export default function App() {
         <Route path="resources" element={<Resources />} />
         <Route path="research" element={<Research />} />
         <Route path="auth/callback" element={<AuthCallback />} />
-        <Route path="ask" element={<AiWindow />} />
-        <Route path="community" element={<CommunityHome />} />
-        <Route path="community/new" element={<DiscussionNew />} />
-        <Route path="community/d/:id" element={<DiscussionView />} />
-        <Route path="community/guidelines" element={<Guidelines />} />
-        <Route path="account" element={<Account />} />
-        <Route path="notifications" element={<Notifications />} />
-        <Route path="moderation" element={<Moderation />} />
+        {ACCOUNT_FEATURES_ENABLED ? (
+          <>
+            <Route path="ask" element={<AiWindow />} />
+            <Route path="community" element={<CommunityHome />} />
+            <Route path="community/new" element={<DiscussionNew />} />
+            <Route path="community/d/:id" element={<DiscussionView />} />
+            <Route path="community/guidelines" element={<Guidelines />} />
+            <Route path="account" element={<Account />} />
+            <Route path="notifications" element={<Notifications />} />
+            <Route path="moderation" element={<Moderation />} />
+          </>
+        ) : (
+          <>
+            <Route path="ask" element={<ComingSoon title="Ask NyayaLens" />} />
+            <Route path="community/*" element={<ComingSoon title="Community Discussions" />} />
+            <Route path="account" element={<ComingSoon title="Your account" />} />
+            <Route path="notifications" element={<ComingSoon title="Notifications" />} />
+            <Route path="moderation" element={<ComingSoon title="Moderation" />} />
+          </>
+        )}
         <Route path="admin/cases" element={<CaseLibrary />} />
         <Route path="admin/storage" element={<Storage />} />
         <Route path="privacy" element={<Privacy />} />

@@ -3,20 +3,20 @@ import { REGIONS, REGION_IDS } from '../lib/regions'
 import { useDocumentTitle } from '../lib/hooks'
 import { Container, Disclaimer, PageHeader, SectionTitle } from '../components/ui'
 
-const STATUS: { feature: string; state: 'Works today' | 'Works on sample data' | 'Needs configuration' | 'Needs a backend'; note: string }[] = [
+const STATUS: { feature: string; state: 'Works today' | 'Works on sample data' | 'Needs configuration' | 'Needs a backend' | 'Coming soon'; note: string }[] = [
   { feature: 'Navigation, responsive layout, accessibility basics', state: 'Works today', note: 'All pages work on desktop, tablet and mobile widths.' },
   { feature: 'Judgment search and filters', state: 'Works on sample data', note: 'Runs in the browser over 13 real, source-linked cases (8 in Maharashtra, 5 in California), each with an AI evaluation. It is not an index of all judgments.' },
   { feature: 'Case detail pages', state: 'Works on sample data', note: 'Every page lists what was verified and what was not.' },
   { feature: 'Interactive case tracker and timelines', state: 'Works on sample data', note: 'Filter by court level; expand entries; unverified entries are marked.' },
   { feature: 'Provision pages with version dates', state: 'Works on sample data', note: 'Paraphrases and dates for the provisions the cases rely on. Not a statute database.' },
-  { feature: 'AI evaluation reports', state: 'Works on sample data', note: 'Two worked examples with checked paragraph references. They are not generated live.' },
-  { feature: 'Sign-in with Google, community discussions, moderation', state: 'Needs configuration', note: 'Built and tested against a local SQLite copy of the schema. Switches on when the administrator deploys the API Worker and connects its Turso database (docs/SETUP.md). Until then these pages say so and nothing is simulated.' },
-  { feature: 'Ask NyayaLens and administrator case ingestion (DeepSeek)', state: 'Needs configuration', note: 'Runs in the API Worker so no key reaches the browser. Cases are added one at a time by an administrator after a preview; AI-written fields are never marked verified automatically.' },
+  { feature: 'AI evaluation reports', state: 'Works on sample data', note: 'Reports drafted ahead of time with AI. Two are labelled worked examples, whose paragraph references were read against the judgment by hand. The others are AI-generated: the code confirms that a cited paragraph number or quotation exists in the judgment text, not that it supports the point made. No lawyer has reviewed them, and they are not generated live.' },
+  { feature: 'Sign-in with Google, community discussions, moderation', state: 'Coming soon', note: 'Coming soon. These features are not open to the public yet.' },
+  { feature: 'Ask NyayaLens and administrator case ingestion (DeepSeek)', state: 'Coming soon', note: 'Coming soon. Not open to the public yet.' },
   { feature: 'Private Google Drive archive of source documents', state: 'Needs configuration', note: 'Apps Script automation is written but has not been run against a Google account yet.' },
   { feature: 'Retrieval from eCourts / Supreme Court sources', state: 'Needs a backend', note: 'Only from allow-listed public hosts and only where the sources\' access policies permit. No bulk crawling.' },
   { feature: 'Vector search, saved research, server-side PDF export', state: 'Needs a backend', note: 'The data layer is already separated from the interface to allow this. Print-to-PDF works today on report pages.' },]
 
-const tone = { 'Works today': 'border-ok text-ok', 'Works on sample data': 'border-gold-600 text-gold-600', 'Needs configuration': 'border-navy-700 text-navy-700', 'Needs a backend': 'border-muted text-muted' } as const
+const tone = { 'Works today': 'border-ok text-ok', 'Works on sample data': 'border-gold-600 text-gold-600', 'Coming soon': 'border-navy-700 text-navy-700', 'Needs configuration': 'border-navy-700 text-navy-700', 'Needs a backend': 'border-muted text-muted' } as const
 
 export default function About() {
   useDocumentTitle('About NyayaLens')
@@ -72,7 +72,7 @@ export default function About() {
               <li>Each case page lists what was checked against a source and what was not. Entries not checked are marked on the timeline.</li>
               <li>Court names, case numbers, dates and benches appear only where a source states them; otherwise the record says “not captured”.</li>
               <li>Statutory entries are paraphrases with a link to India Code. Mappings from the Code of Criminal Procedure and Indian Penal Code to the BNSS and BNS are marked indicative.</li>
-              <li>Observations in evaluation reports are labelled verified fact, legal interpretation or AI observation, with a paragraph reference where one was read.</li>
+              <li>Observations in evaluation reports are labelled verified fact, legal interpretation or AI observation. Some carry a paragraph reference and quotation; others are broader AI opinion without one. "Checked" means only that the cited paragraph number or quotation exists in the judgment text, not that it supports the AI's point. Verify against the original judgment.</li>
             </ul>
           </div>
           <div>
@@ -99,3 +99,4 @@ export default function About() {
     </>
   )
 }
+

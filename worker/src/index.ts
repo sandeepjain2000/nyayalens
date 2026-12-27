@@ -3,7 +3,7 @@
 //   GET  /auth/google/start, /auth/google/callback     Google sign-in (the only provider)
 //   POST /api/<method>                                  JSON in, JSON out; Authorization: Bearer <session token>
 //   POST /sync                                          Apps Script metadata sync, authenticated by a shared secret header
-import { aiHandlers } from './ai.ts'
+import { MAX_UPLOAD_BYTES, aiHandlers } from './ai.ts'
 import { authExchange, authLogout, googleCallback, googleStart, sessionUser } from './auth.ts'
 import { catalogueHandlers, serviceRecordJob, serviceSetStatus, serviceUpsertDocument } from './catalogue.ts'
 import { communityHandlers } from './community.ts'
@@ -15,6 +15,8 @@ const handlers: Record<string, (c: Ctx) => Promise<unknown>> = {
   'auth.exchange': authExchange,
 }
 const MAX_BODY = 400_000
+// drive.upload carries a PDF as base64 (4/3 of the file size) plus a little metadata; only administrators get this limit.
+const MAX_UPLOAD_BODY = Math.ceil((MAX_UPLOAD_BYTES * 4) / 3) + 20_000
 
 function allowedOrigins(env: Env): string[] {
   const list = [...(env.ALLOWED_ORIGINS ?? '').split(',').map((s) => s.trim()).filter(Boolean)]
@@ -37,9 +39,11 @@ function corsHeaders(env: Env, req: Request): Record<string, string> {
 const json = (status: number, data: unknown, extra: Record<string, string> = {}) =>
   new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...extra } })
 
-async function readBody(req: Request): Promise<Record<string, unknown>> {
+async function readBody(req: Request, limit = MAX_BODY): Promise<Record<string, unknown>> {
+  const declared = Number(req.headers.get('Content-Length') ?? 0)
+  if (declared > limit) throw new ApiError(413, 'bad_request', 'Request too large')
   const text = await req.text()
-  if (text.length > MAX_BODY) throw new ApiError(413, 'bad_request', 'Request too large')
+  if (text.length > limit) throw new ApiError(413, 'bad_request', 'Request too large')
   if (!text) return {}
   try { const j = JSON.parse(text); if (typeof j === 'object' && j !== null && !Array.isArray(j)) return j as Record<string, unknown> } catch { /* fall through */ }
   throw new ApiError(400, 'bad_request', 'Invalid JSON')
@@ -70,8 +74,11 @@ export async function handleRequest(req: Request, env: Env, db: Db): Promise<Res
     if (req.method === 'POST' && m) {
       const method = m[1]
       const bearer = /^Bearer (.+)$/.exec(req.headers.get('Authorization') ?? '')?.[1] ?? ''
-      const body = await readBody(req)
-      const ctx: Ctx = { db, env, user: await sessionUser(db, bearer), ip: req.headers.get('CF-Connecting-IP') ?? '', body }
+      const user = await sessionUser(db, bearer)
+      const isUpload = method === 'drive.upload'
+      if (isUpload && !(user && user.account_status === 'active' && user.role === 'admin')) throw new ApiError(user ? 403 : 401, user ? 'not_allowed' : 'not_authenticated')
+      const body = await readBody(req, isUpload ? MAX_UPLOAD_BODY : MAX_BODY)
+      const ctx: Ctx = { db, env, user, ip: req.headers.get('CF-Connecting-IP') ?? '', body }
       if (method === 'auth.logout') return json(200, await authLogout(ctx, bearer), cors)
       const h = handlers[method]
       if (!h) throw new ApiError(404, 'not_found', 'Unknown method')

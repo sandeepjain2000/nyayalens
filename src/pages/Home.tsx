@@ -37,20 +37,20 @@ export default function Home() {
   return (
     <>
       <section className="paper grain relative overflow-hidden border-b border-rule">
-        <Container className="relative z-10 grid gap-10 py-12 sm:py-16 lg:grid-cols-[1.35fr_1fr] lg:items-center">
+        <Container className="relative z-10 grid gap-10 py-6 sm:py-16 lg:grid-cols-[1.35fr_1fr] lg:items-center">
           <div>
             <p className="eyebrow rise">{info.eyebrow}</p>
-            <h1 className="rise rise-2 mt-4 text-[2.35rem] font-medium leading-[1.05] text-navy-900 sm:text-[3.6rem]">
+            <h1 className="rise rise-2 mt-2 text-[1.9rem] font-medium leading-[1.1] text-navy-900 sm:mt-4 sm:text-[3.6rem]">
               Understanding Justice Through <span className="italic text-gold-600">Independent</span> Legal Analysis
             </h1>
-            <p className="rise rise-3 mt-5 max-w-2xl text-lg leading-relaxed text-muted">
+            <p className="rise rise-3 mt-3 hidden max-w-2xl text-lg sm:mt-5 sm:block leading-relaxed text-muted">
               NyayaLens uses Artificial Intelligence to examine judicial decisions against constitutional provisions, applicable legislation, legal precedents and established principles of jurisprudence.
             </p>
-            <div className="rise rise-4 mt-8"><SearchPanel /></div>
-            <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-1 text-sm text-muted">
+            <div className="rise rise-4 mt-4 sm:mt-8"><SearchPanel /></div>
+            <ul className="mt-5 hidden flex-wrap gap-x-6 sm:flex gap-y-1 text-sm text-muted">
               <li><span className="font-semibold text-navy-800">{cases?.length ?? '…'}</span> real cases tracked in {info.short}</li>
               <li><span className="font-semibold text-navy-800">{courtCount || '…'}</span> courts across 3 levels</li>
-              <li><span className="font-semibold text-navy-800">{evals?.length ?? '…'}</span> worked AI evaluations</li>
+              <li><span className="font-semibold text-navy-800">{evals?.length ?? '…'}</span> AI evaluations</li>
               <li><span className="font-semibold text-navy-800">{provisions?.length ?? '…'}</span> provisions with version dates</li>
             </ul>
           </div>
@@ -62,7 +62,7 @@ export default function Home() {
 
       <Container className="py-16">
         <SectionTitle eyebrow="Judicial analysis" title="Six lenses on a judgment">
-          NyayaLens evaluates a decision, it does not summarise it. Every observation is typed as a verified fact, a legal interpretation or an AI observation, and carries its paragraph and source.
+          NyayaLens evaluates a decision, it does not summarise it. Every observation is typed as a verified fact, a legal interpretation or an AI observation. Many cite a paragraph and a quotation from the judgment; those that do not are broader AI opinion.
         </SectionTitle>
         <div className="grid gap-px overflow-hidden rounded-sm border border-rule bg-rule sm:grid-cols-2 lg:grid-cols-3">
           {([

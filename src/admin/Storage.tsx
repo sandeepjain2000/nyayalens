@@ -4,6 +4,7 @@ import { useAuth } from '../auth/AuthContext'
 import { call, friendlyError } from '../lib/backend'
 import { useDocumentTitle } from '../lib/hooks'
 import { NeedsBackend, SignInPrompt, ago } from '../community/shared'
+import { UploadDocument } from './UploadDocument'
 
 interface Config { root_folder_id: string | null; owner_label: string | null; apps_script_status: string; last_collection_at: string | null; last_sync_at: string | null; notes: string | null }
 interface Job { id: string; kind: string; status: string; attempts: number; last_error: string | null; created_at: string }
@@ -48,7 +49,7 @@ function Body() {
 
   return (
     <Container className="space-y-8 py-8">
-      <p className="rounded-sm border border-rule bg-paper-2 p-3 text-sm">Documents live in a <strong>private</strong> Google Drive folder owned by whichever Google account deployed the Apps Script. Nothing here is a credential: the shared secret and the Apps Script URL are Supabase secrets. To move to another account, redeploy the script there, update the two secrets, set the new root folder id below and run the connection test. See docs/SETUP.md.</p>
+      <p className="rounded-sm border border-rule bg-paper-2 p-3 text-sm">Documents live in a <strong>private</strong> Google Drive folder owned by whichever Google account deployed the Apps Script. Nothing here is a credential: the shared secret and the Apps Script URL are Worker secrets. To move to another account, redeploy the script there, update the two secrets, set the new root folder id below and run the connection test.</p>
       {msg && <p role={msg.ok ? 'status' : 'alert'} className={`text-sm ${msg.ok ? 'text-ok' : 'text-warn'}`}>{msg.text}</p>}
       {!cfg ? <Loading /> : (
         <form onSubmit={save} className="card grid gap-3 p-4 sm:grid-cols-2" aria-label="Storage configuration">
@@ -59,6 +60,8 @@ function Body() {
           <div className="flex flex-wrap gap-2 sm:col-span-2"><button className="btn">Save</button><button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void driveAction('ping')}>{busy === 'ping' ? 'Testing…' : 'Test connection'}</button><button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void driveAction('init_folders')}>{busy === 'init_folders' ? 'Creating…' : 'Create folder structure'}</button></div>
         </form>
       )}
+      <section><h2 className="text-xl text-navy-900">Upload a document by hand</h2>
+        <div className="mt-3"><UploadDocument onStored={() => void load()} /></div></section>
       <section><h2 className="text-xl text-navy-900">Stored documents</h2>
         {docs.length === 0 ? <p className="mt-2 text-sm text-muted">None yet.</p> : <ul className="mt-3 space-y-2 text-sm">{docs.map((d) => <li key={d.id} className="card p-3">{d.case_title ?? 'Untitled'} · {d.court ?? '—'} · {d.document_type ?? '—'} · {ago(d.created_at)}</li>)}</ul>}</section>
       <section><h2 className="text-xl text-navy-900">Recent jobs</h2>

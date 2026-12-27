@@ -49,7 +49,7 @@ export function SearchPanel({ initialQ = '', initialField = 'any' as SearchField
           <button type="submit" className="btn btn-gold w-full sm:w-auto">Search judgments</button>
         </div>
       </div>
-      <p className="mt-3 text-xs text-muted">
+      <p className="mt-3 hidden text-xs text-muted sm:block">
         Searches the bundled research dataset. Court, district, judge, Act, date range and status filters are on the results page.
       </p>
     </form>

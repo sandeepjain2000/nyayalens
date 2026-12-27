@@ -11,6 +11,7 @@ import { useRegion } from '../lib/RegionContext'
 import { REGION_IDS, REGIONS } from '../lib/regions'
 import type { RegionId } from '../types'
 import { NeedsBackend, SignInPrompt } from '../community/shared'
+import { UploadDocument } from '../admin/UploadDocument'
 
 // ---------------------------------------------------------------- types returned by the Edge Functions
 interface FieldStatus { [k: string]: 'found' | 'not-found' | 'not-checked' }
@@ -91,6 +92,7 @@ function Admin() {
   const [analysisSaved, setAnalysisSaved] = useState(false)
   const [driveFileId, setDriveFileId] = useState<string | null>(null)
   const [extracted, setExtracted] = useState<{ text: string; chars: number; truncated: boolean } | null>(null)
+  const [showUpload, setShowUpload] = useState(false)
   const note = (s: string) => setLog((l) => [...l, s])
   const run = async (label: string, fn: () => Promise<void>) => { setBusy(label); setErr(null); try { await fn() } catch (e) { setErr(friendlyError(e)) } finally { setBusy(null) } }
   const src = { url: url.trim() || undefined, pastedText: pasted.trim() || undefined }
@@ -135,7 +137,7 @@ function Admin() {
     await call('admin.saveAnalysis', { caseId: savedId, documentId: null, model: analysis.model, content: { observations: analysis.observations }, refs: [], dropped: analysis.dropped })
     setAnalysisSaved(true); note('Analysis saved as a DRAFT. Publish it from the Case library after reading it.')
   })
-  const reset = () => { setStep('input'); setIdent(null); setDraft(null); setJson(''); setSavedId(null); setLog([]); setAnalysis(null); setAnalysisSaved(false); setErr(null); setDriveFileId(null); setExtracted(null) }
+  const reset = () => { setStep('input'); setIdent(null); setDraft(null); setJson(''); setSavedId(null); setLog([]); setAnalysis(null); setAnalysisSaved(false); setErr(null); setDriveFileId(null); setExtracted(null); setShowUpload(false) }
 
   return (
     <div className="space-y-5">
@@ -191,10 +193,17 @@ function Admin() {
           <p className="text-sm">Saved case <span className="mono">{savedId}</span>. <Link className="font-semibold text-navy-700 underline" to="/admin/cases">Open the Case library</Link> to publish, link related cases or archive.</p>
           <div className="flex flex-wrap gap-2">
             {url.trim() && <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void store()}>Store source document in Drive</button>}
+            {!driveFileId && <button type="button" className="btn btn-ghost" aria-expanded={showUpload} onClick={() => setShowUpload((s) => !s)}>{showUpload ? 'Hide upload' : 'Upload the PDF by hand'}</button>}
             {driveFileId && !extracted && <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void extract()}>Extract text from the stored document</button>}
             {(extracted || url.trim() || pasted.trim()) && <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void analyze()}>{extracted ? 'Run AI analysis on the extracted text' : 'Run AI analysis'}</button>}
             <button type="button" className="btn btn-ghost" onClick={reset}>Add another case</button>
           </div>
+          {showUpload && !driveFileId && (() => {
+            const rec = draft?.record as Record<string, unknown> | undefined
+            const s = (v: unknown) => (typeof v === 'string' ? v : '')
+            return <UploadDocument defaults={{ caseId: savedId, caseTitle: s(rec?.title), caseNumber: s(rec?.caseNumber), judgmentDate: s(rec?.decisionDate), court: ident?.candidates[0]?.court ?? '', region, sourceUrl: url.trim() }}
+              onStored={(id, dup) => { setDriveFileId(id); setShowUpload(false); note(dup ? 'Uploaded file was already stored in Drive (not duplicated).' : 'Uploaded file stored in Drive and recorded in the catalogue.') }} />
+          })()}
           {analysis && (
             <div className="card space-y-2 p-4 text-sm">
               <p>{analysis.observations.length} observations. {analysis.observations.filter((o) => o.paragraph).length} with paragraph references confirmed in the text; {analysis.dropped} discarded; {analysis.downgraded} downgraded from "verified fact".</p>

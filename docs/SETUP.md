@@ -97,6 +97,8 @@ The free Workers plan allows a generous number of requests per day and a short C
 
 **Source sites:** only allow-listed court and government hosts are fetched, with a delay between requests. A login, CAPTCHA or refusal is reported and never bypassed.
 
+**Manual upload (when a source refuses automated downloads):** some court sites block Google Apps Script (supremecourt.gov answers 403). Download the PDF in your own browser, then use **Upload a document by hand** on *Document storage*, or **Upload the PDF by hand** after saving a case in the AI window. PDF only, up to 15 MB. The public source address is required and is recorded with the file; the register marks it `user-uploaded`. The same content uploaded twice is detected by its SHA-256 hash and not stored again. After changing `Config.gs`, `Store.gs` or `WebApp.gs`, redeploy: Deploy > Manage deployments > edit (pencil) > Version: **New version** > Deploy. The web app URL stays the same.
+
 ## 8. Smoke test, in order
 
 1. Open the site: the header shows **Continue with Google**. Sign in; choose a display name (Account page).

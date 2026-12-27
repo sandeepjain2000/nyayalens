@@ -24,8 +24,7 @@ export function NeedsBackend({ children, feature = 'This feature' }: { children:
     <Container className="py-16">
       <Empty title={`${feature} is not switched on for this deployment`}>
         <p className="mx-auto max-w-xl text-left">
-          Community discussions, sign-in and the AI window need the NyayaLens API (a Cloudflare Worker with a Turso database), which has not been configured for this site. The rest of NyayaLens works without it.
-          The administrator can switch these features on by following <strong>docs/SETUP.md</strong>. Nothing here is simulated: no discussions or accounts exist until the backend is connected.
+          This feature is not available yet. The rest of NyayaLens works as usual.
         </p>
       </Empty>
     </Container>

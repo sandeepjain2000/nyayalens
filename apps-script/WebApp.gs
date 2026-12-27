@@ -37,6 +37,14 @@ function doPost(e) {
         if (out.ok) setStatus_('authorised', true);
         return json_(out);
       }
+      case 'store_upload': {
+        var ujob = recordJob_('store', 'running', { checkpoint: { url: String(req.sourceUrl).slice(0, 200), upload: true } });
+        var uout;
+        try { uout = storeUpload_(req); } catch (err) { uout = { ok: false, error: 'exception: ' + String(err).slice(0, 160), retryable: true }; }
+        if (ujob && ujob.jobId) recordJob_('store', uout.ok ? 'done' : 'failed', { jobId: ujob.jobId, error: uout.ok ? null : uout.error });
+        if (uout.ok) setStatus_('authorised', true);
+        return json_(uout);
+      }
       case 'extract_text': {
         var id = String(req.driveFileId || '');
         if (!/^[A-Za-z0-9_-]{10,120}$/.test(id)) return json_({ ok: false, error: 'bad_file_id' });
